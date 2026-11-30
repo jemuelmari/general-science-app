@@ -105,3 +105,35 @@ Sinusunod nito ang Section at Set filter ng page.
 - **"Grade sa ECR" sa preview.** Kinokompute gamit ang mismong formulas at weights ng file, kasama ang mga score sa ECR na wala sa app. Pula kapag iba ito sa grade sa app.
 - **Pagpares ng pangalan.** Kapag iba ang pagkakasulat ng pangalan (hal. "MA." sa ECR, "Maria" sa app), hindi na ito idinadagdag bilang bagong learner. Inaalok itong ipares sa pangalang nasa ECR (may "(posible)" kapag pareho ang apelyido).
 - Mas mahigpit ang name matching: hindi na tumutugma kapag blangko ang first name sa app.
+
+---
+
+## Sync Center — Pull All Pending (2026-11-16)
+
+- Dati, bawat nakuhang record ay sabay-sabay na ipinapadala sa cloud (hal. 205 na sabay). Isa-isa lang ang kaya ng backend, kaya maraming "Server busy" at isang pulang toast kada record.
+- Ngayon, pinagsasama ang mga record kada estudyante: isang padala lang bawat estudyante, isa-isa, may progress ("Saving to the cloud gradebook... 12 / 40").
+- Kapag "Server busy", naghihintay at umuulit hanggang 3 beses.
+- Kapag na-save na sa cloud, minamarkahang "used" ang mga attempt para hindi na maulit sa susunod na pull. Ang hindi pa na-save ay nananatili at uulitin sa susunod na pindot.
+- Isang summary na lang sa dulo, kasama ang listahan ng hindi pa na-save.
+
+---
+
+## Retake code mula sa teacher, kahit walang request (2026-11-16) · Code.gs v1.13.0
+
+- **Retake Requests → "🎟️ Give a retake code"**: pumili ng section, estudyante, term at test, tapos Generate code. Kapag may hindi pa nagagamit na code ang estudyante para sa test na iyon, iyon din ang ibibigay. Kapag may pending request, iyon ang aaprubahan.
+- **Code.gs v1.13.0**: bagong teacher-only action na `issueRetakeCode`.
+- **Student Dashboard**: lumalabas ang lagayan ng code kahit walang bagsak na score (absent, na-lock dahil sa tab switch). Inayos din ang pagpili ng request: dati, ang unang request lang ang tinitingnan, kaya kapag bumagsak ulit pagkatapos gumamit ng code, "Code Applied" pa rin ang lumalabas at hindi na makapag-request.
+
+---
+
+## v1.3.3 — Term Exam ayon sa least learned + Paper Answers (2026-11-30) · Code.gs v1.14.0
+
+**Ang problema:** Buong term na (6 items × 10 competencies) ang `te.json`, pero ang TOS Generator ay gumagamit pa rin ng lumang "Top 5 least learned + Weeks 9–10." Ang Answer Key ay kumukuha ng tanong ayon sa numero, kaya 26 ang mismatch at hindi tugma ang TOS sa mismong exam.
+
+**Ang ayos:**
+- **TE pool:** 10 tanong bawat competency (6 LOTS + 4 HOTS) sa Terms 1, 2 at 3 (+40 bagong tanong bawat term). Ang orihinal na 60 ang "default."
+- **Finalize TE (TOS Generator):** ang Top 5 least learned mula sa ST1 + ST2 (lahat ng section) ay tig-8 items, ang iba ay tig-4. 60 items, 42 LOTS / 18 HOTS. Naka-save sa cloud (sheet `ExamBlueprints`). Iisang listahan ang ginagamit ng online TE, Printable Exam (Set A/B), TOS, Answer Key at Item Analysis, kaya 0 mismatch. May Unfinalize.
+- **TOS:** may ★ "Least learned #n" sa row (pati sa Word). May paalala sa Answer Key na ang naka-print na Set A/B ay may sariling key sa Printable Exam.
+- **Paper Answers (bagong page):** i-type ang mga letra ng bawat estudyante (Set A/B), kusang iche-check, ise-save kasama ang sagot kada item (lalabas sa Item Analysis). Ang hindi pumasa ay naka-lock sa online na bersyon. May draft na nananatili sa device kung hindi pa na-save.
+- **Code.gs v1.14.0:** getExamBlueprint / saveExamBlueprint / clearExamBlueprint.
+- Score Entry at Diagnostics: 60 pa rin ang bilang ng items ng TE.

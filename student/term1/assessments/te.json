@@ -14,7 +14,75 @@
     "GENSCI-11-T1-W10-C1"
   ],
   "items": 60,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+  "revision": "2026-11 rev3 — TE pool: 10 items per competency (6 LOTS + 4 HOTS); the 60 for each class are chosen by the teacher's Finalize TE (least learned get 8, others 4)",
+  "defaultIds": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7",
+    "q8",
+    "q9",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22",
+    "q23",
+    "q24",
+    "q25",
+    "q26",
+    "q27",
+    "q28",
+    "q29",
+    "q30",
+    "q31",
+    "q32",
+    "q33",
+    "q34",
+    "q35",
+    "q36",
+    "q37",
+    "q38",
+    "q39",
+    "q40",
+    "q41",
+    "q42",
+    "q43",
+    "q44",
+    "q45",
+    "q46",
+    "q47",
+    "q48",
+    "q49",
+    "q50",
+    "q51",
+    "q52",
+    "q53",
+    "q54",
+    "q55",
+    "q56",
+    "q57",
+    "q58",
+    "q59",
+    "q60"
+  ],
+  "pool": {
+    "perCompetency": 10,
+    "leastLearned": 5,
+    "leastItems": 8,
+    "otherItems": 4
+  },
   "questions": [
     {
       "id": "q1",
@@ -795,6 +863,526 @@
       "correct": "12 kWh",
       "competency": "GENSCI-11-T1-W10-C1",
       "bloomLevel": "Applying"
+    },
+    {
+      "id": "q61",
+      "text": "Why does a rice cooker switch to \"warm\" by itself when the rice is done?",
+      "options": [
+        "A sensor detects the temperature rise after the water is gone",
+        "A timer always stops the cooking after exactly thirty minutes pass",
+        "The rice pushes a spring once it has fully expanded",
+        "The pot becomes lighter, which flips the switch off"
+      ],
+      "correct": "A sensor detects the temperature rise after the water is gone",
+      "competency": "GENSCI-11-T1-W1-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q62",
+      "text": "A fisherman uses a GPS phone app to return to a good fishing spot. Which life area does physics improve here?",
+      "options": [
+        "Health and safety",
+        "Work productivity",
+        "Household comfort",
+        "Leisure only"
+      ],
+      "correct": "Work productivity",
+      "competency": "GENSCI-11-T1-W1-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q63",
+      "text": "Seatbelts and airbags both protect passengers in a crash. What do they have in common?",
+      "options": [
+        "Both add more mass so the car stops much faster",
+        "Both push the passenger forward so the body absorbs the shock",
+        "Both increase the stopping time so the force is smaller",
+        "Both remove the passenger's momentum in an instant"
+      ],
+      "correct": "Both increase the stopping time so the force is smaller",
+      "competency": "GENSCI-11-T1-W1-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q64",
+      "text": "A barangay must choose between streetlights or a new basketball court for night safety. Which choice is BEST supported?",
+      "options": [
+        "Basketball court — exercise makes people safer at night",
+        "Basketball court — courts are cheaper to maintain than many street lamps",
+        "Streetlights — but only because they make the area look nicer",
+        "Streetlights — light helps people see hazards and prevents crimes"
+      ],
+      "correct": "Streetlights — light helps people see hazards and prevents crimes",
+      "competency": "GENSCI-11-T1-W1-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q65",
+      "text": "Which quantity describes how fast an object spins?",
+      "options": [
+        "Angular velocity",
+        "Linear displacement",
+        "Mass",
+        "Distance traveled"
+      ],
+      "correct": "Angular velocity",
+      "competency": "GENSCI-11-T1-W2-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q66",
+      "text": "Which is an example of translational motion?",
+      "options": [
+        "A ceiling fan spinning in place",
+        "A jeepney moving straight along a road",
+        "A wheel turning on a fixed axle",
+        "A merry-go-round turning in place in a park"
+      ],
+      "correct": "A jeepney moving straight along a road",
+      "competency": "GENSCI-11-T1-W2-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q67",
+      "text": "A bicycle wheel turns 2 revolutions every second. What is its angular velocity in rad/s?",
+      "options": [
+        "2π rad/s",
+        "π rad/s",
+        "4π rad/s",
+        "8π rad/s"
+      ],
+      "correct": "4π rad/s",
+      "competency": "GENSCI-11-T1-W2-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q68",
+      "text": "A child sits near the center of a merry-go-round and another sits at the edge. Which statement is TRUE?",
+      "options": [
+        "Both move at the same linear speed since they turn together",
+        "The center child has a larger angular speed than the edge child",
+        "The edge child turns more times per minute than the child near the center",
+        "Both have the same angular speed, but the edge child moves faster"
+      ],
+      "correct": "Both have the same angular speed, but the edge child moves faster",
+      "competency": "GENSCI-11-T1-W2-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q69",
+      "text": "What is the efficiency of a machine?",
+      "options": [
+        "Useful output work divided by input work",
+        "Output force divided by the input force",
+        "Input work multiplied by the output work",
+        "Time taken to finish the work"
+      ],
+      "correct": "Useful output work divided by input work",
+      "competency": "GENSCI-11-T1-W3-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q70",
+      "text": "Why is no real machine 100% efficient?",
+      "options": [
+        "Machines always create a little extra energy",
+        "Some energy is lost as heat due to friction",
+        "Machines make the load heavier than before",
+        "Machines only work when no force is applied"
+      ],
+      "correct": "Some energy is lost as heat due to friction",
+      "competency": "GENSCI-11-T1-W3-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q71",
+      "text": "A 30 N force is applied 0.5 m from a door's hinge. What torque is produced?",
+      "options": [
+        "60 N·m",
+        "30.5 N·m",
+        "15 N·m",
+        "0.017 N·m"
+      ],
+      "correct": "15 N·m",
+      "competency": "GENSCI-11-T1-W3-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q72",
+      "text": "A student's pulley system lifts a load easily but its efficiency drops when the rope is dry and rough. What is the BEST explanation?",
+      "options": [
+        "The load becomes heavier when the rope is rough",
+        "Rough ropes reduce the mechanical advantage to zero",
+        "Dry ropes store energy and release it later",
+        "More friction turns more input work into heat"
+      ],
+      "correct": "More friction turns more input work into heat",
+      "competency": "GENSCI-11-T1-W3-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q73",
+      "text": "Which principle states that pressure applied to an enclosed fluid is transmitted equally in all directions?",
+      "options": [
+        "Pascal's principle",
+        "Archimedes' principle",
+        "Newton's first law",
+        "Bernoulli's principle"
+      ],
+      "correct": "Pascal's principle",
+      "competency": "GENSCI-11-T1-W4-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q74",
+      "text": "Why are hydraulic systems filled with liquid instead of air?",
+      "options": [
+        "Liquids are lighter than air, so systems weigh less",
+        "Liquids are hard to compress, so pressure passes on fully",
+        "Air is far too expensive to keep sealed inside a closed system",
+        "Liquids create new energy when they are squeezed"
+      ],
+      "correct": "Liquids are hard to compress, so pressure passes on fully",
+      "competency": "GENSCI-11-T1-W4-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q75",
+      "text": "A hydraulic lift has a small piston of 0.01 m² and a large piston of 0.5 m². What force on the small piston lifts a 10,000 N car?",
+      "options": [
+        "500 N",
+        "2,000 N",
+        "200 N",
+        "50 N"
+      ],
+      "correct": "200 N",
+      "competency": "GENSCI-11-T1-W4-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q76",
+      "text": "A mechanic says a hydraulic jack lets you lift a car with less force AND less distance moved. Which judgment is BEST?",
+      "options": [
+        "Correct — hydraulics reduce both force and distance at once",
+        "Wrong — a hydraulic jack always needs more force than lifting the car by hand",
+        "Correct — the liquid adds its own energy to the lifting",
+        "Partly wrong — force is less, but the small piston must move farther"
+      ],
+      "correct": "Partly wrong — force is less, but the small piston must move farther",
+      "competency": "GENSCI-11-T1-W4-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q77",
+      "text": "What happens when light bends as it passes from air into water?",
+      "options": [
+        "Refraction",
+        "Reflection",
+        "Diffraction",
+        "Absorption"
+      ],
+      "correct": "Refraction",
+      "competency": "GENSCI-11-T1-W5-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q78",
+      "text": "How do optical fibers carry internet signals over long distances?",
+      "options": [
+        "Electricity flows through the glass core",
+        "Light reflects inside the fiber again and again",
+        "Sound waves travel through the thin glass",
+        "The fiber glows and lights up the signal along the whole cable"
+      ],
+      "correct": "Light reflects inside the fiber again and again",
+      "competency": "GENSCI-11-T1-W5-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q79",
+      "text": "A hospital uses a light-based tool to see inside a patient's stomach through a thin tube. Which property of light does it use?",
+      "options": [
+        "Diffraction of light around large organs",
+        "Absorption of light by the stomach walls",
+        "Total internal reflection in optical fibers",
+        "Refraction of light by the doctor's eyeglasses"
+      ],
+      "correct": "Total internal reflection in optical fibers",
+      "competency": "GENSCI-11-T1-W5-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q80",
+      "text": "Laser light can travel to the Moon and back with little spreading, but a flashlight beam spreads out quickly. What explains this?",
+      "options": [
+        "Flashlights give off a much brighter and stronger light than lasers",
+        "Laser light travels faster than flashlight light",
+        "Flashlight light has no wavelength at all",
+        "Laser light is concentrated in a narrow, parallel beam"
+      ],
+      "correct": "Laser light is concentrated in a narrow, parallel beam",
+      "competency": "GENSCI-11-T1-W5-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q81",
+      "text": "Which property of sound determines its pitch?",
+      "options": [
+        "Frequency",
+        "Amplitude",
+        "Speed",
+        "Medium"
+      ],
+      "correct": "Frequency",
+      "competency": "GENSCI-11-T1-W6-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q82",
+      "text": "Why do recording studios cover their walls with foam panels?",
+      "options": [
+        "Foam makes sounds travel through walls faster",
+        "Foam absorbs sound so echoes are reduced",
+        "Foam reflects sound back to the microphone",
+        "Foam raises the pitch"
+      ],
+      "correct": "Foam absorbs sound so echoes are reduced",
+      "competency": "GENSCI-11-T1-W6-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q83",
+      "text": "A ship sends a sonar pulse and hears the echo 2 s later. Sound in water travels 1,500 m/s. How deep is the sea floor?",
+      "options": [
+        "3,000 m",
+        "750 m",
+        "1,500 m",
+        "6,000 m"
+      ],
+      "correct": "1,500 m",
+      "competency": "GENSCI-11-T1-W6-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q84",
+      "text": "A school plans to reduce noise from a busy road. Which plan is MOST effective?",
+      "options": [
+        "Paint the classrooms a lighter color so the students stay calm and quiet",
+        "Open all windows so the noise can pass right through",
+        "Use louder speakers in class to cover the road noise",
+        "Plant thick trees and build a wall between the road and rooms"
+      ],
+      "correct": "Plant thick trees and build a wall between the road and rooms",
+      "competency": "GENSCI-11-T1-W6-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q85",
+      "text": "Which disease did Pasteur develop a vaccine for, saving a bitten boy in 1885?",
+      "options": [
+        "Rabies",
+        "Measles",
+        "Polio",
+        "Dengue"
+      ],
+      "correct": "Rabies",
+      "competency": "GENSCI-11-T1-W7-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q86",
+      "text": "What does pasteurization do to milk?",
+      "options": [
+        "Freezes it to stop all chemical changes",
+        "Heats it to kill most harmful microbes",
+        "Adds chemicals that keep it from spoiling",
+        "Removes the fat"
+      ],
+      "correct": "Heats it to kill most harmful microbes",
+      "competency": "GENSCI-11-T1-W7-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q87",
+      "text": "A carinderia owner wants soup to stay safe for longer. Based on Pasteur's work, what should she do?",
+      "options": [
+        "Leave it uncovered so that fresh air can reach the soup all day long",
+        "Add more salt and keep the soup warm all day",
+        "Boil it well, cover it and keep it cold until serving",
+        "Stir it often while it sits at room temperature"
+      ],
+      "correct": "Boil it well, cover it and keep it cold until serving",
+      "competency": "GENSCI-11-T1-W7-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q88",
+      "text": "Before Pasteur, many believed maggots came from rotting meat itself. What evidence BEST disproves this?",
+      "options": [
+        "Rotting meat smells worse and worse after many days on the table",
+        "Maggots grow faster in warmer weather",
+        "Cooked meat spoils more slowly than raw",
+        "Meat kept covered from flies never develops maggots"
+      ],
+      "correct": "Meat kept covered from flies never develops maggots",
+      "competency": "GENSCI-11-T1-W7-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q89",
+      "text": "Which agency regulates the safety of food, drugs and cosmetics in the Philippines?",
+      "options": [
+        "FDA",
+        "DTI",
+        "DENR",
+        "PAGASA"
+      ],
+      "correct": "FDA",
+      "competency": "GENSCI-11-T1-W8-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q90",
+      "text": "Why does bleach help remove stains and kill germs?",
+      "options": [
+        "It is a sticky solvent that holds the dirt and dye in one place on cloth",
+        "It is a strong oxidizer that breaks down dyes and microbes",
+        "It cools fabric so stains stop spreading",
+        "It adds color that covers the stains completely"
+      ],
+      "correct": "It is a strong oxidizer that breaks down dyes and microbes",
+      "competency": "GENSCI-11-T1-W8-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q91",
+      "text": "A label says a cleaner contains sodium hypochlorite. What should you NEVER mix it with?",
+      "options": [
+        "Plain tap water",
+        "Liquid hand soap",
+        "Ammonia-based cleaners",
+        "Cold rinse water from a faucet"
+      ],
+      "correct": "Ammonia-based cleaners",
+      "competency": "GENSCI-11-T1-W8-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q92",
+      "text": "Two dishwashing liquids cost the same. One has DENR-approved biodegradable surfactants; the other has phosphates. Which is the BETTER choice?",
+      "options": [
+        "The phosphate one — phosphates help fish in lakes grow",
+        "Either one — chemicals in soap never reach rivers",
+        "The phosphate one — it is always safer for the skin",
+        "The biodegradable one — it causes less water pollution"
+      ],
+      "correct": "The biodegradable one — it causes less water pollution",
+      "competency": "GENSCI-11-T1-W8-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q93",
+      "text": "Which energy change happens in a flashlight battery when it is used?",
+      "options": [
+        "Chemical energy to electrical energy",
+        "Electrical energy to chemical energy",
+        "Light energy to chemical energy",
+        "Heat energy to nuclear energy"
+      ],
+      "correct": "Chemical energy to electrical energy",
+      "competency": "GENSCI-11-T1-W9-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q94",
+      "text": "Why does food cook faster in a pressure cooker?",
+      "options": [
+        "Higher pressure lowers the boiling point of water",
+        "Higher pressure raises the boiling point of water",
+        "The lid traps light energy inside the pot",
+        "The steam adds chemical energy to the food"
+      ],
+      "correct": "Higher pressure raises the boiling point of water",
+      "competency": "GENSCI-11-T1-W9-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q95",
+      "text": "A solar lamp charges by day and lights up at night. Which sequence shows its energy changes?",
+      "options": [
+        "Chemical → light → heat → electrical → light",
+        "Electrical → light → chemical → heat → sound → light",
+        "Light → electrical → chemical → electrical → light",
+        "Heat → chemical → light → electrical → light"
+      ],
+      "correct": "Light → electrical → chemical → electrical → light",
+      "competency": "GENSCI-11-T1-W9-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q96",
+      "text": "A student says rusting nails and burning paper show only physics, not chemistry. Which judgment is BEST?",
+      "options": [
+        "Correct — both involve heat and flames, which are topics in physics only",
+        "Correct — nothing new forms when nails rust or paper burns",
+        "Wrong — rusting is physics, but burning paper is chemistry",
+        "Wrong — both form new substances, so they are chemical changes"
+      ],
+      "correct": "Wrong — both form new substances, so they are chemical changes",
+      "competency": "GENSCI-11-T1-W9-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q97",
+      "text": "Which pair correctly matches a term topic to a real-life example?",
+      "options": [
+        "Torque — using a long wrench to loosen a bolt",
+        "Hydraulics — a guitar string vibrating in air",
+        "Light — a jeepney braking on a wet road",
+        "Sound — a car lifted by a hydraulic jack"
+      ],
+      "correct": "Torque — using a long wrench to loosen a bolt",
+      "competency": "GENSCI-11-T1-W10-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q98",
+      "text": "A 10 W LED is used 5 hours a day for 30 days. How much energy does it use?",
+      "options": [
+        "15 kWh",
+        "1.5 kWh",
+        "0.15 kWh",
+        "150 kWh"
+      ],
+      "correct": "1.5 kWh",
+      "competency": "GENSCI-11-T1-W10-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q99",
+      "text": "A household's electric bill went up after buying an old secondhand refrigerator. Which explanation BEST links physics and energy use?",
+      "options": [
+        "Older refrigerators always make food colder than new ones",
+        "The refrigerator creates new energy that adds to the bill",
+        "Its worn parts are less efficient, so it uses more energy",
+        "Secondhand appliances use energy only when they are opened"
+      ],
+      "correct": "Its worn parts are less efficient, so it uses more energy",
+      "competency": "GENSCI-11-T1-W10-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q100",
+      "text": "Your class must design a low-cost tool that helps a farmer lift a heavy sack. Which design BEST applies the term's physics?",
+      "options": [
+        "A thin rope tied directly to the sack with no pulley",
+        "A short handle fixed far away from both the heavy sack and the pivot point",
+        "A heavier sack so it is easier to roll on the ground",
+        "A long lever on a strong pivot placed close to the sack"
+      ],
+      "correct": "A long lever on a strong pivot placed close to the sack",
+      "competency": "GENSCI-11-T1-W10-C1",
+      "bloomLevel": "Creating"
     }
   ]
 }

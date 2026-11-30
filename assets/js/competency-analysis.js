@@ -52,7 +52,17 @@ const CompetencyAnalysis = (() => {
 
   async function loadBank(term, id) {
     const k = term + '/' + id;
-    if (!_banks[k]) _banks[k] = _json('student/' + term + '/assessments/' + id + '.json');
+    if (!_banks[k]) {
+      _banks[k] = _json('student/' + term + '/assessments/' + id + '.json').then(function (bank) {
+        // Term Exam pool: analyze the 60 questions the class actually took
+        if (typeof ExamBlueprint !== 'undefined') return ExamBlueprint.apply(bank, term, id);
+        if (bank && Array.isArray(bank.defaultIds)) {
+          const keep = new Set(bank.defaultIds.map(String));
+          return Object.assign({}, bank, { pool: bank.questions, questions: bank.questions.filter(function (q) { return keep.has(String(q.id)); }) });
+        }
+        return bank;
+      });
+    }
     return _banks[k];
   }
 
@@ -95,7 +105,7 @@ const CompetencyAnalysis = (() => {
     for (const id of ids) {
       let bank;
       try { bank = await loadBank(term, id); } catch (e) { continue; }
-      const byId = _bankIndex(bank);
+      const byId = _bankIndex(bank.pool ? { questions: bank.pool } : bank);
       students.forEach(s => {
         const rec = _record(s, term, id);
         if (!rec || !Array.isArray(rec.itemResults) || !rec.itemResults.length) return;

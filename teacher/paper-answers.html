@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paper Answers — General Science</title>
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-aa6f34f" />
+  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-aa6f34f" />
+  <style>
+    .pa-form { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:14px; align-items:end; }
+    .pa-form label { display:block; font-size:0.8rem; font-weight:600; color:#37474f; margin-bottom:6px; }
+    .pa-form select { width:100%; padding:10px 12px; }
+    .pa-help { background:#e8f5e9; border-radius:10px; padding:12px 14px; font-size:0.86rem; color:#1b5e20; line-height:1.6; }
+    .pa-table { width:100%; border-collapse:collapse; font-size:0.86rem; }
+    .pa-table th, .pa-table td { border-bottom:1px solid #e0e0e0; padding:8px; text-align:left; vertical-align:top; }
+    .pa-table th { background:#f5f7fa; color:#37474f; font-weight:600; position:sticky; top:0; z-index:1; }
+    .pa-ans { width:100%; min-width:500px; padding:7px 9px; border:1.5px solid #cfd8dc; border-radius:6px; font-family:Consolas,"Courier New",monospace; font-size:0.88rem; letter-spacing:0.04em; text-transform:uppercase; }
+    .pa-ans.ok { border-color:#2e7d32; background:#f1f8e9; }
+    .pa-ans.bad { border-color:#c62828; background:#ffebee; }
+    .pa-set { padding:6px; border:1.5px solid #cfd8dc; border-radius:6px; }
+    .pa-meta { font-size:0.75rem; color:#607d8b; margin-top:4px; font-family:Consolas,monospace; word-break:break-all; }
+    .pa-meta .w { color:#c62828; font-weight:700; }
+    .num { text-align:center; white-space:nowrap; }
+    .tag { display:inline-block; padding:2px 8px; border-radius:10px; font-size:0.72rem; font-weight:700; }
+    .tag-paper { background:#e8f5e9; color:#1b5e20; } .tag-online { background:#e3f2fd; color:#0d47a1; } .tag-over { background:#f3e5f5; color:#6a1b9a; }
+    .tag-pass { background:#e8f5e9; color:#2e7d32; } .tag-fail { background:#ffebee; color:#c62828; } .tag-none { background:#eceff1; color:#78909c; }
+    .pa-actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:16px 0; }
+    tr.saved td { background:#f1f8e9; }
+    tr.dirty td { background:#fffde7; }
+    .pa-status { font-size:0.86rem; }
+  </style>
+</head>
+<body>
+  <header class="app-header teacher-header">
+    <div class="container flex-between">
+      <div>
+        <h1>📝 Paper Answers</h1>
+        <span class="version">v1.0.0</span>
+      </div>
+      <nav class="teacher-nav">
+        <a href="../instructor.html">🏠 Dashboard</a>
+        <a href="../classrecord.html">📊 Class Record</a>
+        <a href="print-exam.html">🖨️ Print Exam</a>
+        <a href="item-analysis.html">🔬 Item Analysis</a>
+        <button id="btn-logout">🚪 Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:24px;padding-bottom:64px;">
+    <div class="card" style="padding:24px;margin-bottom:20px;">
+      <div class="pa-help">
+        <b>Para sa exam na sinagutan sa papel</b> — i-type ang sagot ng bawat estudyante para lumabas sa <b>Item Analysis</b>, Most/Least Learned at Class Record, gaya ng online.<br>
+        1) I-print ang exam sa <a href="print-exam.html">Print Exam</a> (Set A / Set B). Para sa Term Exam, i-<b>Finalize</b> muna sa TOS Generator. &nbsp;
+        2) I-type ang mga letra sa ayos ng answer sheet, hal. <code>ABDCA CBDAA …</code> (puwede ang space). Gamitin ang <code>-</code> para sa walang sagot. &nbsp;
+        3) Siguraduhing tama ang <b>Set</b> ng bawat papel, tapos pindutin ang <b>Save</b>.<br>
+        Ang hindi pumasa ay naka-lock sa online na bersyon ng test (kailangan ng retake code), para hindi mapalitan ang score sa papel.
+      </div>
+      <div class="pa-form" style="margin-top:18px;">
+        <div><label for="pa-term">Term</label>
+          <select id="pa-term" class="form-control"><option value="term1">Term 1</option><option value="term2" selected>Term 2</option><option value="term3">Term 3</option></select></div>
+        <div><label for="pa-asmt">Assessment</label>
+          <select id="pa-asmt" class="form-control">
+            <option value="quiz1">Quiz 1</option><option value="quiz2">Quiz 2</option><option value="quiz3">Quiz 3</option>
+            <option value="st1">Summative Test 1</option><option value="st2">Summative Test 2</option><option value="te" selected>Term Exam</option>
+          </select></div>
+        <div><label for="pa-section">Section</label>
+          <select id="pa-section" class="form-control"></select></div>
+        <div><label for="pa-show">Show</label>
+          <select id="pa-show" class="form-control">
+            <option value="all">All students</option><option value="todo">Not yet encoded</option><option value="paper">Already encoded</option>
+          </select></div>
+      </div>
+      <div id="pa-key" style="margin-top:14px;"></div>
+    </div>
+
+    <div class="card" style="padding:20px;">
+      <div class="pa-actions">
+        <button id="pa-save" class="btn btn-primary" disabled>💾 Save</button>
+        <span id="pa-status" class="pa-status text-muted">⏳ Loading students…</span>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="pa-table">
+          <thead><tr><th>#</th><th>Learner</th><th>Set</th><th style="min-width:320px;">Answers (letters)</th><th class="num">Score</th><th>Now in the cloud</th></tr></thead>
+          <tbody id="pa-body"><tr><td colspan="6" class="text-muted">⏳ Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="../config.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/app.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/store.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/security.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/sync.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-cloud.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/randomize.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/exam-blueprint.js?v=1.0.0"></script>
+  <script>
+    (function () {
+      'use strict';
+      var $ = function (id) { return document.getElementById(id); };
+      var esc = function (v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+      var LETTERS = 'ABCD';
+      var PASS = (typeof CONFIG !== 'undefined' && CONFIG.PASSING_PERCENT) || 70;
+      var students = [];
+      var banks = {};          // term/id -> bank (Term Exam: finalized 60)
+      var rows = [];           // current table rows
+      var saving = false;
+
+      var bucketOf = function (id) { return /^quiz/.test(id) ? 'quizzes' : /^st/.test(id) ? 'st' : 'te'; };
+      var defaultSet = function (section) { return (CONFIG.SET_ASSIGNMENT && CONFIG.SET_ASSIGNMENT[section]) || 'A'; };
+      var nameOf = function (s) { return (s.lastName || '') + ', ' + (s.firstName || '') + (s.middleName ? ' ' + String(s.middleName).charAt(0) + '.' : ''); };
+
+      function keyFingerprint(qs) {   // same as quiz-engine.js (_keyFingerprint)
+        var lines = (qs || []).map(function (q) { return String(q.id) + '=' + String(q.correct); }).sort();
+        var h = 5381, str = lines.join('\n');
+        for (var i = 0; i < str.length; i++) h = ((h * 33) ^ str.charCodeAt(i)) >>> 0;
+        return h.toString(36);
+      }
+
+      async function getBank(term, id) {
+        var k = term + '/' + id;
+        if (banks[k]) return banks[k];
+        var res = await fetch('../student/' + term + '/assessments/' + id + '.json?v=' + Date.now());
+        if (!res.ok) throw new Error('Hindi ma-load ang ' + id + '.json');
+        var bank = await res.json();
+        bank = await ExamBlueprint.apply(bank, term, id, { fresh: true });
+        var sets = {};
+        ['A', 'B'].forEach(function (L) { sets[L] = Randomize.generateSet(bank, term + '-' + id, L); });
+        banks[k] = { bank: bank, sets: sets, keyRev: keyFingerprint(bank.questions) };
+        return banks[k];
+      }
+
+      /* ---------- drafts (typed but not yet saved) survive a reload ---------- */
+      var draftKey = function () { return 'gsa_paper_draft_' + $('pa-term').value + '_' + $('pa-asmt').value; };
+      function loadDrafts() { try { return JSON.parse(localStorage.getItem(draftKey()) || '{}'); } catch (e) { return {}; } }
+      function saveDraft(lrn, val) {
+        try { var d = loadDrafts(); if (val) d[lrn] = val; else delete d[lrn]; localStorage.setItem(draftKey(), JSON.stringify(d)); } catch (e) { /* ignore */ }
+      }
+
+      /** Letters typed -> { letters, invalid } (spaces, commas, dots ignored; - or X = blank) */
+      function parse(text) {
+        var clean = String(text || '').toUpperCase().replace(/[\s,.;:|\/]+/g, '');
+        var letters = [], invalid = [];
+        for (var i = 0; i < clean.length; i++) {
+          var ch = clean.charAt(i);
+          if (LETTERS.indexOf(ch) !== -1) letters.push(ch);
+          else if (ch === '-' || ch === 'X' || ch === '_' || ch === '0') letters.push('-');
+          else { invalid.push(ch); letters.push('?'); }
+        }
+        return { letters: letters, invalid: invalid };
+      }
+
+      function grade(row) {
+        var b = banks[$('pa-term').value + '/' + $('pa-asmt').value];
+        var set = b.sets[row.set];
+        var p = parse(row.input.value);
+        var n = set.questions.length;
+        var answers = {};
+        p.letters.forEach(function (L, i) {
+          if (i >= n) return;
+          var k = LETTERS.indexOf(L);
+          answers[i] = k >= 0 && k < set.questions[i].options.length ? set.questions[i].options[k] : null;
+        });
+        var result = Randomize.scoreAttempt(answers, set);
+        var wrong = result.itemResults.filter(function (r) { return !r.correct; }).map(function (r) { return r.index + 1; });
+        return { p: p, n: n, result: result, wrong: wrong, valid: p.letters.length === n && !p.invalid.length };
+      }
+
+      function paint(row) {
+        var g = grade(row);
+        row.g = g;
+        var meta = row.tr.querySelector('.pa-meta');
+        var scoreCell = row.tr.querySelector('.pa-score');
+        var empty = !row.input.value.trim();
+        row.input.className = 'pa-ans' + (empty ? '' : g.valid ? ' ok' : ' bad');
+        if (empty) { meta.innerHTML = ''; scoreCell.innerHTML = '—'; }
+        else {
+          var msg = g.p.letters.length + ' / ' + g.n + ' items';
+          if (g.p.letters.length !== g.n) msg = '<span class="w">' + msg + (g.p.letters.length < g.n ? ' — kulang ' + (g.n - g.p.letters.length) : ' — sobra ' + (g.p.letters.length - g.n)) + '</span>';
+          if (g.p.invalid.length) msg += ' · <span class="w">hindi letra: ' + esc(g.p.invalid.join(' ')) + '</span>';
+          var blanks = g.p.letters.filter(function (x) { return x === '-'; }).length;
+          if (blanks) msg += ' · ' + blanks + ' blangko';
+          if (g.wrong.length && g.valid) msg += ' · mali: ' + g.wrong.slice(0, 25).join(', ') + (g.wrong.length > 25 ? '…' : '');
+          meta.innerHTML = msg;
+          var pct = g.result.percent;
+          scoreCell.innerHTML = g.valid
+            ? '<strong>' + g.result.correct + '/' + g.n + '</strong><br><span class="tag ' + (pct >= PASS ? 'tag-pass' : 'tag-fail') + '">' + pct + '%</span>'
+            : '<span class="text-muted" title="Ayusin muna ang bilang ng letra">—</span>';
+        }
+        row.dirty = !empty && (row.input.value !== row.savedValue || row.set !== row.savedSet);
+        row.tr.className = row.saved && !row.dirty ? 'saved' : row.dirty ? 'dirty' : '';
+        updateSaveButton();
+      }
+
+      function updateSaveButton() {
+        var ready = rows.filter(function (r) { return r.dirty && r.g && r.g.valid; }).length;
+        var bad = rows.filter(function (r) { return r.dirty && r.g && !r.g.valid; }).length;
+        $('pa-save').disabled = saving || !ready;
+        $('pa-save').textContent = '💾 Save' + (ready ? ' (' + ready + ')' : '');
+        if (!saving) $('pa-status').innerHTML = (ready ? ready + ' handa nang i-save.' : '') + (bad ? ' <span style="color:#c62828;">' + bad + ' ang may mali sa bilang o letra.</span>' : '');
+      }
+
+      function cloudCell(rec) {
+        if (!rec) return '<span class="tag tag-none">wala pa</span>';
+        if (rec.override) return '<span class="tag tag-over">SCORE ENTRY</span> ' + esc(rec.score) + '/' + esc(rec.total) +
+          '<div class="pa-meta" style="color:#6a1b9a;">Naka-score sa Score Entry ito — tanggalin doon para ang papel na ito ang gamitin.</div>';
+        var src = rec.source === 'paper' ? '<span class="tag tag-paper">PAPER</span>' : '<span class="tag tag-online">ONLINE</span>';
+        return src + ' ' + esc(rec.score) + '/' + esc(rec.total) + (rec.set ? ' · Set ' + esc(rec.set) : '');
+      }
+
+      async function render() {
+        var term = $('pa-term').value, id = $('pa-asmt').value, sec = $('pa-section').value, show = $('pa-show').value;
+        $('pa-body').innerHTML = '<tr><td colspan="6" class="text-muted">⏳ Loading test…</td></tr>';
+        var b;
+        try { b = await getBank(term, id); }
+        catch (e) { $('pa-body').innerHTML = '<tr><td colspan="6" style="color:#c62828;">⚠️ ' + esc(e.message) + '</td></tr>'; return; }
+
+        var keyLine = function (L) {
+          return b.sets[L].questions.map(function (q, i) { return LETTERS.charAt(q.options.indexOf(q.correct)); })
+            .join('').replace(/(.{5})/g, '$1 ').trim();
+        };
+        $('pa-key').innerHTML =
+          (b.bank.poolSize ? (b.bank.blueprint
+            ? '<div class="pa-help" style="background:#e3f2fd;color:#0d47a1;">🔒 Finalized Term Exam (' + esc(new Date(b.bank.blueprint.savedAt || b.bank.blueprint.createdAt).toLocaleString()) + ') · ' + b.bank.questions.length + ' items</div>'
+            : '<div class="pa-help" style="background:#fff3e0;color:#e65100;">⚠️ Hindi pa naka-finalize ang Term Exam — default na 60 tanong ang ginagamit dito. Kung ang naka-print mong exam ay mula sa na-finalize na TE, i-finalize muna sa TOS Generator (gamit ang parehong listahan) bago mag-encode.</div>') : '') +
+          '<details style="margin-top:10px;"><summary style="cursor:pointer;font-size:0.85rem;color:#37474f;">Tingnan ang answer key (para i-check na tugma sa naka-print)</summary>' +
+          '<div class="pa-meta" style="font-size:0.85rem;color:#263238;margin-top:6px;">Set A: ' + keyLine('A') + '<br>Set B: ' + keyLine('B') + '</div></details>';
+
+        var drafts = loadDrafts();
+        var list = students.filter(function (s) { return !sec || s.section === sec; })
+          .sort(function (a, b2) { return nameOf(a).localeCompare(nameOf(b2)); });
+        rows = [];
+        var tbody = $('pa-body');
+        tbody.innerHTML = '';
+        var shown = 0;
+        list.forEach(function (s) {
+          var rec = TeacherCloud.getRecord((s.progress && s.progress.scores) || {}, term, id);
+          var isPaper = !!(rec && rec.source === 'paper' && rec.paperAnswers);
+          if (show === 'todo' && isPaper) return;
+          if (show === 'paper' && !isPaper) return;
+          shown++;
+          var tr = document.createElement('tr');
+          var set0 = isPaper && rec.set ? rec.set : defaultSet(s.section);
+          tr.innerHTML = '<td>' + shown + '</td>' +
+            '<td><strong>' + esc(nameOf(s)) + '</strong><div class="pa-meta">' + esc(s.lrn) + ' · ' + esc(s.section || '') + '</div></td>' +
+            '<td><select class="pa-set"><option value="A">A</option><option value="B">B</option></select></td>' +
+            '<td><input class="pa-ans" type="text" autocomplete="off" spellcheck="false" placeholder="ABDCA CBDAA …" /><div class="pa-meta"></div></td>' +
+            '<td class="num pa-score">—</td>' +
+            '<td>' + cloudCell(rec) + '</td>';
+          tbody.appendChild(tr);
+          var row = { s: s, tr: tr, input: tr.querySelector('.pa-ans'), setSel: tr.querySelector('.pa-set'), set: set0,
+            savedValue: isPaper ? rec.paperAnswers : '', savedSet: isPaper ? rec.set : set0, saved: isPaper, dirty: false };
+          row.setSel.value = set0;
+          row.input.value = drafts[s.lrn] ? drafts[s.lrn].answers : (isPaper ? rec.paperAnswers : '');
+          if (drafts[s.lrn] && drafts[s.lrn].set) { row.set = drafts[s.lrn].set; row.setSel.value = row.set; }
+          row.input.addEventListener('input', function () { saveDraft(s.lrn, { answers: row.input.value, set: row.set }); paint(row); });
+          row.input.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') { e.preventDefault(); var i = rows.indexOf(row); if (rows[i + 1]) rows[i + 1].input.focus(); }
+          });
+          row.setSel.addEventListener('change', function () { row.set = row.setSel.value; saveDraft(s.lrn, { answers: row.input.value, set: row.set }); paint(row); });
+          rows.push(row);
+          paint(row);
+        });
+        if (!shown) tbody.innerHTML = '<tr><td colspan="6" class="text-muted">Walang estudyante na tugma sa filter.</td></tr>';
+        updateSaveButton();
+      }
+
+      function delay(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+      async function push(lrn, progressJSON, tries) {
+        tries = tries || 0;
+        try {
+          var res = await Sync.backendPost({ action: 'syncStudentProgress', lrn: lrn, progressJSON: progressJSON, studentInfo: {} });
+          if (res && res.ok) return res;
+          throw new Error((res && res.error) || 'Backend error');
+        } catch (e) {
+          if (tries >= 3 || !/busy|timeout|too long|network|fetch/i.test(String(e.message))) throw e;
+          await delay(2500 * (tries + 1));
+          return push(lrn, progressJSON, tries + 1);
+        }
+      }
+
+      async function save() {
+        var term = $('pa-term').value, id = $('pa-asmt').value;
+        var b = banks[term + '/' + id];
+        var todo = rows.filter(function (r) { return r.dirty && r.g && r.g.valid; });
+        if (!todo.length) return;
+        if (b.bank.poolSize && !b.bank.blueprint &&
+          !confirm('Hindi pa naka-finalize ang Term Exam. Ise-save ito gamit ang default na 60 tanong. Ituloy?')) return;
+        saving = true; $('pa-save').disabled = true;
+        var ok = 0, failed = [];
+        for (var i = 0; i < todo.length; i++) {
+          var row = todo[i];
+          $('pa-status').textContent = '⏳ Saving ' + (i + 1) + ' / ' + todo.length + '…';
+          var g = grade(row);
+          var now = new Date().toISOString();
+          var letters = g.p.letters.join('');
+          var rec = {
+            score: g.result.correct, total: g.n, percent: g.result.percent, passed: g.result.percent >= PASS,
+            itemResults: g.result.itemResults, set: row.set, timestamp: now, keyRev: b.keyRev,
+            source: 'paper', paperAnswers: letters.replace(/(.{5})/g, '$1 ').trim(), enteredBy: 'Teacher'
+          };
+          var scores = {}; scores[term] = {}; scores[term][bucketOf(id)] = {}; scores[term][bucketOf(id)][id] = rec;
+          var progressJSON = { scores: scores };
+          // A paper score below passing locks the online copy of the test (retake needs a code)
+          if (!rec.passed) { progressJSON.locks = {}; progressJSON.locks[term + '_' + id] = { lockedAt: now, reason: 'paper', score: rec.percent }; }
+          try {
+            await push(row.s.lrn, progressJSON);
+            ok++;
+            row.saved = true; row.savedValue = row.input.value = rec.paperAnswers; row.savedSet = row.set;
+            saveDraft(row.s.lrn, null);
+            // keep the local copy in step so the table shows it without a reload
+            var sc = row.s.progress = row.s.progress || {}; sc.scores = sc.scores || {};
+            sc.scores[term] = sc.scores[term] || {}; sc.scores[term][bucketOf(id)] = sc.scores[term][bucketOf(id)] || {};
+            sc.scores[term][bucketOf(id)][id] = rec;
+            row.tr.lastElementChild.innerHTML = cloudCell(rec);
+            paint(row);
+          } catch (e) {
+            failed.push(nameOf(row.s) + ' (' + e.message + ')');
+          }
+        }
+        saving = false;
+        updateSaveButton();
+        $('pa-status').innerHTML = '✅ ' + ok + ' na-save.' + (failed.length ? ' <span style="color:#c62828;">Hindi na-save (' + failed.length + '): ' + esc(failed.join('; ')) + ' — pindutin ulit ang Save.</span>' : '');
+        APP.toast(failed.length ? '⚠️ ' + failed.length + ' hindi na-save' : '✅ ' + ok + ' na-save', failed.length ? 'warning' : 'success', 4000);
+      }
+
+      TeacherAuthBoot.ready(async function (auth) {
+        if (!auth.isAuthenticated()) { window.location.replace('../teacher-login.html'); return; }
+        $('btn-logout').addEventListener('click', function () { auth.logout(); });
+        $('pa-section').innerHTML = '<option value="">All sections</option>' + (CONFIG.SECTIONS || []).map(function (s) { return '<option value="' + esc(s) + '">' + esc(s) + '</option>'; }).join('');
+        if ((CONFIG.SECTIONS || []).length) $('pa-section').value = CONFIG.SECTIONS[0];
+        ['pa-term', 'pa-asmt', 'pa-section', 'pa-show'].forEach(function (x) {
+          $(x).addEventListener('change', function () {
+            if (rows.some(function (r) { return r.dirty; }) && !confirm('May hindi pa na-save. Naka-draft ito sa device na ito. Lumipat pa rin?')) return;
+            render();
+          });
+        });
+        $('pa-save').addEventListener('click', save);
+        window.addEventListener('beforeunload', function (e) { if (saving) { e.preventDefault(); e.returnValue = ''; } });
+        try {
+          students = await TeacherCloud.fetchStudents({ withItems: true });
+          $('pa-status').textContent = students.length + ' students loaded.';
+          render();
+        } catch (e) {
+          $('pa-status').innerHTML = '<span style="color:#c62828;">⚠️ ' + esc(e.message) + '</span>';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

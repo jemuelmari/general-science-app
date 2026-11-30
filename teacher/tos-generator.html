@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TOS Generator — Teacher · General Science</title>
-  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-81f64ec" />
-  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-81f64ec" />
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-aa6f34f" />
+  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-aa6f34f" />
   <style>
     .tos-filters { display:flex; gap:12px; flex-wrap:wrap; align-items:end; background:#fff; padding:18px; border-radius:14px; box-shadow:0 2px 8px rgba(0,0,0,0.05); margin-bottom:20px; }
     .tos-filters .form-group { min-width:180px; flex:1; margin-bottom:0; }
@@ -155,6 +155,7 @@
     </div>
 
     <div id="te-banner"></div>
+    <div id="te-final"></div>
 
     <div class="tos-tabs" id="tos-tabs" style="display:none;">
       <button class="tos-tab active" data-tab="tos">📐 Table of Specification</button>
@@ -205,20 +206,21 @@
   </footer>
   
   <!-- Binago ang cache-busting version para sa tos-engine.js -->
-  <script src="../config.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/app.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/version-sync.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/store.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/ui-helpers.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/mastery-scales.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/sync.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/competency-analysis.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/tos-engine.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/teacher-auth.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/teacher-cloud.js?v=1.3.0-81f64ec"></script>
-  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-81f64ec"></script>
+  <script src="../config.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/app.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/version-sync.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/store.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/ui-helpers.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/mastery-scales.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/sync.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/competency-analysis.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/exam-blueprint.js?v=1.0.0"></script>
+  <script src="../assets/js/tos-engine.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-cloud.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-aa6f34f"></script>
   <script src="https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js"></script>
-  <script src="tos-word.js?v=1.3.0-81f64ec"></script>
+  <script src="tos-word.js?v=1.3.0"></script>
   <script>
     (function() {
       'use strict';
@@ -307,7 +309,7 @@
         var term = document.getElementById('filter-term').value;
         var banner = document.getElementById('te-banner');
 
-        if (assessment !== 'te') { banner.innerHTML = ''; return; }
+        if (assessment !== 'te') { banner.innerHTML = ''; document.getElementById('te-final').innerHTML = ''; return; }
 
         var students = sectionStudents();
         var st1Count = 0, st2Count = 0;
@@ -356,7 +358,8 @@
 
         try {
           var stRanking = [];
-          if (assessment === 'te') stRanking = await computeSTRanking(term);
+          // One Term Exam for the whole class: rank least learned from ALL sections
+          if (assessment === 'te') stRanking = await TOSEngine.computeAllCompetencyMPS(cloudStudents, term);
 
           var result = await TOSEngine.generateTOS({
             term: term,
@@ -367,7 +370,9 @@
           });
 
           currentTOS = result;
+          window.__currentTOS = result;   // read by automated checks
           renderTOSDoc(result);
+          renderTEFinal(result);
 
           // Compute MLL once per (term, section) and cache
           try {
@@ -395,6 +400,81 @@
           btn.disabled = false;
           btn.textContent = '📐 Generate TOS';
         }
+      }
+
+      /* ============================================================
+         FINALIZE TERM EXAM (pool → the 60 questions of this class)
+         ============================================================ */
+      function renderTEFinal(tos) {
+        var box = document.getElementById('te-final');
+        if (!tos || tos.assessment !== 'te' || !tos.teBlueprint) { box.innerHTML = ''; return; }
+        var t = tos.teBlueprint, bp = t.blueprint || {};
+        var least = (bp.least || []).map(function (r, i) {
+          var row = tos.rows.find(function (x) { return x.code === r.code; }) || {};
+          var pct = r.mps != null ? Math.round((r.mps <= 1 ? r.mps * 100 : r.mps) * 10) / 10 + '%' : '';
+          return '<li><strong>' + escapeHtml(row.shortLabel || r.code) + '</strong> — ' + pct + ' MPS · ' + (row.items || '') + ' items</li>';
+        }).join('');
+        var mix = (bp.lots != null ? bp.lots : '') + ' LOTS / ' + (bp.hots != null ? bp.hots : '') + ' HOTS';
+        if (t.finalized) {
+          box.innerHTML = '<div class="tos-alert success"><span style="font-size:1.2rem;">🔒</span><div style="flex:1;">' +
+            '<strong>Naka-finalize ang Term Exam</strong> (' + escapeHtml(new Date(bp.savedAt || bp.createdAt).toLocaleString()) + ') · ' + tos.totalItems + ' items · ' + mix +
+            '<div style="margin-top:4px;">Ito ang mga tanong na lalabas sa online TE, sa Printable Exam, sa Answer Key at sa Item Analysis.</div>' +
+            (least ? '<div style="margin-top:6px;">Least learned na dinagdagan ng items:</div><ol style="margin:4px 0 0 18px;padding:0;">' + least + '</ol>' : '') +
+            '<button id="btn-te-unfinalize" class="btn btn-outline" style="margin-top:10px;padding:6px 14px;font-size:0.8rem;">🔓 Unfinalize</button>' +
+            '</div></div>';
+          document.getElementById('btn-te-unfinalize').onclick = unfinalizeTE;
+        } else {
+          box.innerHTML = '<div class="tos-alert warn"><span style="font-size:1.2rem;">📝</span><div style="flex:1;">' +
+            '<strong>DRAFT — hindi pa naka-finalize ang Term Exam.</strong> ' + tos.totalItems + ' items · ' + mix +
+            '<div style="margin-top:4px;">Mula sa ' + t.poolSize + ' tanong, pinili ang 60: ' +
+            (least ? 'ang Top ' + (bp.least || []).length + ' least learned (ST1 + ST2, lahat ng section) ay may tig-' + ((bp.rule && bp.rule.leastItems) || 8) + ' items, ang iba ay mas kaunti.' : 'wala pang ST data, kaya pantay ang hatian.') +
+            ' Pindutin ang <strong>Finalize TE</strong> para ito na ang gamitin ng lahat: online TE, Printable Exam, Answer Key at Item Analysis.</div>' +
+            (least ? '<ol style="margin:6px 0 0 18px;padding:0;">' + least + '</ol>' : '') +
+            '<div style="margin-top:6px;">Tip: i-finalize kapag naka-sync na ang ST1 at ST2 ng lahat, at bago mag-print o magbukas ng TE.</div>' +
+            '<button id="btn-te-finalize" class="btn btn-primary" style="margin-top:10px;padding:6px 14px;font-size:0.85rem;">✅ Finalize TE</button>' +
+            '</div></div>';
+          document.getElementById('btn-te-finalize').onclick = finalizeTE;
+        }
+      }
+
+      function teTakers(term) {
+        return cloudStudents.filter(function (s) {
+          var rec = TeacherCloud.getRecord((s.progress && s.progress.scores) || {}, term, 'te');
+          return rec && rec.score != null && !rec.override;
+        }).length;
+      }
+
+      async function finalizeTE() {
+        var tos = currentTOS;
+        if (!tos || !tos.teBlueprint || tos.teBlueprint.finalized) return;
+        var takers = teTakers(tos.term);
+        if (!confirm('I-finalize ang Term Exam gamit ang ' + tos.totalItems + ' items na ito?\n\n' +
+          (takers ? '⚠️ ' + takers + ' estudyante ang may TE score na. Ang mga susunod na kukuha ay makakakuha ng ibang set ng tanong.\n\n' : '') +
+          'Pagkatapos nito, i-print ulit ang exam sa Printable Exam Copies.')) return;
+        var btn = document.getElementById('btn-te-finalize');
+        btn.disabled = true; btn.textContent = '⏳ Saving…';
+        try {
+          await ExamBlueprint.save(tos.term, 'te', tos.teBlueprint.blueprint);
+          APP.toast('✅ Naka-finalize na ang Term Exam', 'success', 4000);
+          await generateTOS();
+        } catch (e) {
+          APP.toast('❌ ' + e.message, 'danger', 7000);
+          btn.disabled = false; btn.textContent = '✅ Finalize TE';
+        }
+      }
+
+      async function unfinalizeTE() {
+        var tos = currentTOS;
+        if (!tos) return;
+        var takers = teTakers(tos.term);
+        if (!confirm('I-unfinalize ang Term Exam?\n\n' +
+          (takers ? '⚠️ ' + takers + ' estudyante ang may TE score na sa mga tanong na ito. Kapag nag-finalize ulit, puwedeng magbago ang mga tanong at hindi na tugma ang naka-print na exam.\n\n' : '') +
+          'Babalik sa draft ang TOS, at ang default na 60 tanong ang lalabas hangga\'t hindi ka nagfi-finalize ulit.')) return;
+        try {
+          await ExamBlueprint.clear(tos.term, 'te');
+          APP.toast('Unfinalized', 'info', 3000);
+          await generateTOS();
+        } catch (e) { APP.toast('❌ ' + e.message, 'danger', 7000); }
       }
 
       /* ============================================================
@@ -466,6 +546,7 @@
             '<td class="competency-cell">' +
               '<div style="font-size:0.68rem;color:#0d47a1;font-weight:700;margin-bottom:2px;">' + r.code + sourceTag + '</div>' +
               r.description +
+              (r.leastLearnedRank ? '<div style="font-size:0.68rem;color:#c62828;font-weight:700;margin-top:2px;">★ Least learned #' + r.leastLearnedRank + ' (ST1 + ST2)</div>' : '') +
             '</td>' +
             '<td class="num">' + r.hours + '</td>' +
             '<td class="num">' + r.weightPercent + '%</td>' +
@@ -730,8 +811,12 @@
             ' competency mismatch(es) detected</strong><div style="margin-top:4px;">Questions tagged with a competency different from their TOS row. Check the DevTools console for details.</div></div></div>';
         }
 
+        var keyNote = '<div class="tos-alert" style="background:#e3f2fd;border-left:4px solid #1565c0;color:#0d47a1;margin-bottom:16px;"><span>ℹ️</span><div>' +
+          'Ito ang answer key ayon sa ayos ng TOS (master copy). Para sa naka-print na <strong>Set A / Set B</strong>, iba ang ayos ng mga tanong at choices — gamitin ang answer key sa <strong>Printable Exam Copies</strong>.' +
+          (tos.teBlueprint && !tos.teBlueprint.finalized ? '<div style="margin-top:4px;color:#c62828;"><strong>Draft pa lang ito.</strong> Magbabago ang mga tanong hangga\'t hindi pa pinipindot ang Finalize TE.</div>' : '') +
+          '</div></div>';
         var html =
-          mismatchBanner +
+          mismatchBanner + keyNote +
           '<div class="card">' +
             '<div class="card-header"><span class="card-title">✅ Answer Key · ' + tos.totalItems + ' items</span></div>' +
             '<div class="tos-answer-key">';

@@ -90,7 +90,7 @@ const TosWord = (() => {
     tos.rows.forEach((r) => {
       const range = r.itemFrom === r.itemTo ? String(r.itemFrom) : r.itemFrom + '–' + r.itemTo;
       rows.push(new D.TableRow({ cantSplit: true, children: [
-        cell([para([run(r.code, { bold: true, size: 15, color: '0D47A1' })]), para(run(r.description))], { left: true, w: W[0] }),
+        cell([para([run(r.code, { bold: true, size: 15, color: '0D47A1' })]), para(run(r.description))].concat(r.leastLearnedRank ? [para(run('★ Least learned #' + r.leastLearnedRank + ' (ST1 + ST2)', { bold: true, size: 14, color: 'C62828' }))] : []), { left: true, w: W[0] }),
         cell(r.hours, { w: W[1] }), cell(r.weightPercent + '%', { w: W[2] }), cell(r.items, { bold: true, w: W[3] })]
         .concat(BLOOMS.map((b, k) => cell((r.bloomDistribution || {})[b] || 0, { w: W[4 + k] })))
         .concat([cell(range, { w: W[10] })]) }));

@@ -449,7 +449,11 @@ const Diagnostics = (() => {
           continue;
         }
 
-        if (data.questions.length !== asmt.items) {
+        if (Array.isArray(data.defaultIds)) {
+          // Term Exam pool: 60 are chosen from it (Finalize TE)
+          if (data.defaultIds.length !== asmt.items) warn(cat, path, 'Expected ' + asmt.items + ' default items, got ' + data.defaultIds.length);
+          else pass(cat, path, asmt.items + ' items from a pool of ' + data.questions.length);
+        } else if (data.questions.length !== asmt.items) {
           warn(cat, path, 'Expected ' + asmt.items + ' items, got ' + data.questions.length);
         } else {
           pass(cat, path, data.questions.length + ' items');

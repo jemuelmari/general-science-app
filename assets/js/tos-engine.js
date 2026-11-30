@@ -558,6 +558,54 @@ const TOSEngine = (() => {
   }
 
   /* ============================================================
+     TERM EXAM FROM THE POOL (finalized or draft)
+     ============================================================ */
+  async function generateTEFromPool(opts, termData, pool) {
+    var bp = opts.blueprint !== undefined ? opts.blueprint : await ExamBlueprint.get(opts.term, 'te', { fresh: true });
+    var finalized = !!(bp && Array.isArray(bp.ids) && bp.ids.length);
+    var chosen = finalized ? bp : ExamBlueprint.build(pool, opts.stRanking || []);
+    var bank = await ExamBlueprint.apply(pool, opts.term, 'te', { blueprint: chosen });
+    var total = bank.questions.length;
+    var leastSet = {};
+    (chosen.least || []).forEach(function (r, i) { leastSet[r.code] = i + 1; });
+
+    var count = {};
+    bank.questions.forEach(function (q) { count[q.competency] = (count[q.competency] || 0) + 1; });
+    var order = [];
+    bank.questions.forEach(function (q) { if (order.indexOf(q.competency) === -1) order.push(q.competency); });
+
+    var rows = order.map(function (code) {
+      var c = termData.competencies.find(function (x) { return x.code === code; }) || { code: code, description: code, hours: 0, weeks: [] };
+      var items = count[code];
+      return {
+        code: c.code, description: c.description, shortLabel: c.shortLabel, hours: c.hours, weeks: c.weeks,
+        bloomLevels: c.bloomLevels, termExamPriority: c.termExamPriority,
+        weightPercent: Math.round(items / total * 10000) / 100, rawItems: items, items: items,
+        leastLearnedRank: leastSet[code] || null
+      };
+    });
+    rows = distributeBlooms(rows);
+    rows = assignItemNumbers(rows);
+    rows = alignBloomsToBank(rows, bank);
+    rows.forEach(function (r) { r.leastLearnedRank = leastSet[r.code] || null; });
+
+    var akResult = buildAnswerKey(rows, bank);
+    var nLeast = (chosen.least || []).length;
+    return {
+      term: opts.term,
+      termTitle: termData.title,
+      assessment: 'te',
+      coverage: 'Weeks 1–10' + (nLeast ? ' · Top ' + nLeast + ' least learned (ST1 + ST2): ' + (chosen.rule && chosen.rule.leastItems || 8) + ' items each' : ''),
+      totalItems: total,
+      rows: rows,
+      totals: computeTotals(rows),
+      answerKey: akResult.key,
+      answerKeyMismatches: akResult.mismatches,
+      teBlueprint: { finalized: finalized, blueprint: chosen, poolSize: pool.questions.length }
+    };
+  }
+
+  /* ============================================================
      MAIN ENTRY POINT
      ============================================================ */
   async function generateTOS(opts) {
@@ -575,6 +623,13 @@ const TOSEngine = (() => {
       competencies = getCompetenciesForST2(termData);
       coverage = 'Weeks 5–8';
     } else if (opts.assessment === 'te') {
+      // v2: te.json is a pool (10 per competency). The TOS describes the 60 questions
+      // the teacher finalized, or a draft of them from the current ST1 + ST2 ranking.
+      var teBank = null;
+      try { teBank = await loadQuestionBank(opts.term, 'te'); } catch (e) { teBank = null; }
+      if (teBank && typeof ExamBlueprint !== 'undefined' && ExamBlueprint.isPool(teBank)) {
+        return generateTEFromPool(opts, termData, teBank);
+      }
       competencies = getCompetenciesForTE(termData, opts.stRanking || []);
       coverage = 'Top 5 Least Learned (ST1+ST2) + Weeks 9–10';
     } else {

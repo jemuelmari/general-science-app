@@ -3,6 +3,7 @@
    Version: 1.0.9
    App: General Science
    Changelog:
+     v1.3.3 — Term Exam pool + Finalize TE (least learned 8 items, others 4), Paper Answers page.
      v1.3.2 — Fill DepEd ECR checked against the actual GenSci ECR: keeps the teacher's own scores, auto-detects columns, ECR-exact preview, manual name pairing.
      v1.3.1 — DepEd ECR alignment: ECR transmutation table + term grade, Fill DepEd ECR,
               DepEd-format Item Analysis, TOS → Word (.docx).
@@ -17,7 +18,7 @@
 
 const CONFIG = {
   APP_NAME: 'General Science',
-  VERSION: '1.3.2',
+  VERSION: '1.3.3',
   GRADE_LEVEL: 11,
   SECTIONS: ['ACADEMIC A', 'ACADEMIC B'],
   TERMS: ['term1', 'term2', 'term3'],

@@ -14,7 +14,75 @@
     "GENSCI-11-T2-W10-C1"
   ],
   "items": 60,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+  "revision": "2026-11 rev3 — TE pool: 10 items per competency (6 LOTS + 4 HOTS); the 60 for each class are chosen by the teacher's Finalize TE (least learned get 8, others 4)",
+  "defaultIds": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7",
+    "q8",
+    "q9",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22",
+    "q23",
+    "q24",
+    "q25",
+    "q26",
+    "q27",
+    "q28",
+    "q29",
+    "q30",
+    "q31",
+    "q32",
+    "q33",
+    "q34",
+    "q35",
+    "q36",
+    "q37",
+    "q38",
+    "q39",
+    "q40",
+    "q41",
+    "q42",
+    "q43",
+    "q44",
+    "q45",
+    "q46",
+    "q47",
+    "q48",
+    "q49",
+    "q50",
+    "q51",
+    "q52",
+    "q53",
+    "q54",
+    "q55",
+    "q56",
+    "q57",
+    "q58",
+    "q59",
+    "q60"
+  ],
+  "pool": {
+    "perCompetency": 10,
+    "leastLearned": 5,
+    "leastItems": 8,
+    "otherItems": 4
+  },
   "questions": [
     {
       "id": "q1",
@@ -795,6 +863,526 @@
       "correct": "Mangrove replanting plus community-run fish sanctuaries",
       "competency": "GENSCI-11-T2-W10-C1",
       "bloomLevel": "Creating"
+    },
+    {
+      "id": "q61",
+      "text": "Why does an antacid tablet fizz when it is dropped into stomach acid or vinegar?",
+      "options": [
+        "It is a carbonate that releases CO₂ with acid",
+        "It is a metal that releases hydrogen with acid",
+        "It decomposes into oxygen once it gets wet",
+        "It burns slowly as it reacts with the water"
+      ],
+      "correct": "It is a carbonate that releases CO₂ with acid",
+      "competency": "GENSCI-11-T2-W1-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q62",
+      "text": "Hydrogen peroxide is poured on a wound and bubbles appear as it breaks into water and oxygen. Which reaction type is this?",
+      "options": [
+        "Combustion, because a gas is given off very quickly",
+        "Decomposition, because one compound breaks apart",
+        "Acid on metal, because many bubbles of gas form",
+        "Acid on carbonate, since the bubbles are carbon dioxide"
+      ],
+      "correct": "Decomposition, because one compound breaks apart",
+      "competency": "GENSCI-11-T2-W1-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q63",
+      "text": "A charcoal grill in a closed garage makes people dizzy, while the same grill outdoors does not. What BEST explains the difference?",
+      "options": [
+        "Charcoal burns hotter in a closed room",
+        "Outdoor wind carries away the carbon dioxide made",
+        "Low oxygen indoors causes incomplete combustion",
+        "Closed rooms trap the smoke but not any of the gas"
+      ],
+      "correct": "Low oxygen indoors causes incomplete combustion",
+      "competency": "GENSCI-11-T2-W1-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q64",
+      "text": "A student claims that rusting and burning are the same reaction type because both use oxygen. Which judgment is BEST?",
+      "options": [
+        "Correct — both are combustion since they use oxygen and release heat and light",
+        "Wrong — rusting needs only water, so oxygen plays no part in the reaction at all",
+        "Wrong — burning is only a physical change, while rusting is a chemical change",
+        "Partly right — both react with oxygen, but rusting is slow and gives no flame"
+      ],
+      "correct": "Partly right — both react with oxygen, but rusting is slow and gives no flame",
+      "competency": "GENSCI-11-T2-W1-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q65",
+      "text": "What are the products of cellular respiration?",
+      "options": [
+        "Carbon dioxide, water and energy",
+        "Glucose, oxygen and energy",
+        "Oxygen, water and glucose",
+        "Carbon dioxide, glucose and light"
+      ],
+      "correct": "Carbon dioxide, water and energy",
+      "competency": "GENSCI-11-T2-W2-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q66",
+      "text": "How are photosynthesis and cellular respiration related?",
+      "options": [
+        "Both use light energy to make glucose inside every cell",
+        "The products of one are the reactants of the other",
+        "Both release oxygen for animals",
+        "The two reactions happen only in the cells of green plants"
+      ],
+      "correct": "The products of one are the reactants of the other",
+      "competency": "GENSCI-11-T2-W2-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q67",
+      "text": "To balance H₂ + O₂ → H₂O, which coefficients should be used?",
+      "options": [
+        "H₂ + O₂ → 2H₂O",
+        "2H₂ + 2O₂ → 2H₂O",
+        "2H₂ + O₂ → 2H₂O",
+        "H₂ + 2O₂ → H₂O"
+      ],
+      "correct": "2H₂ + O₂ → 2H₂O",
+      "competency": "GENSCI-11-T2-W2-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q68",
+      "text": "During a long run, a runner's leg muscles start to burn and tire. Which BEST explains this using cell reactions?",
+      "options": [
+        "Muscles have run out of glucose and stop working",
+        "Muscles make too much oxygen during hard work",
+        "Muscles start photosynthesis when they get tired",
+        "Muscles lack enough oxygen and make lactic acid"
+      ],
+      "correct": "Muscles lack enough oxygen and make lactic acid",
+      "competency": "GENSCI-11-T2-W2-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q69",
+      "text": "In a solution, what do you call the substance present in the greater amount?",
+      "options": [
+        "Solvent",
+        "Solute",
+        "Suspension",
+        "Precipitate"
+      ],
+      "correct": "Solvent",
+      "competency": "GENSCI-11-T2-W3-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q70",
+      "text": "Why is a glass of salt water called a homogeneous mixture?",
+      "options": [
+        "Its particles settle at the bottom over time",
+        "Its composition is the same all throughout",
+        "Its parts can be seen clearly by the eye",
+        "Its salt turns into a new kind of substance"
+      ],
+      "correct": "Its composition is the same all throughout",
+      "competency": "GENSCI-11-T2-W3-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q71",
+      "text": "A nurse prepares 500 mL of IV fluid with 4.5 g of salt. What is the concentration in g per 100 mL?",
+      "options": [
+        "4.5 g per 100 mL",
+        "9.0 g per 100 mL",
+        "0.9 g per 100 mL",
+        "0.45 g per 100 mL"
+      ],
+      "correct": "0.9 g per 100 mL",
+      "competency": "GENSCI-11-T2-W3-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q72",
+      "text": "Pechay watered with salty water wilted, but pechay watered with tap water stayed firm. What conclusion BEST fits?",
+      "options": [
+        "Salt water gave the plant too many nutrients",
+        "Tap water contained more dissolved salt",
+        "Salt water made the soil hold more water",
+        "Salt water drew water out of the plant cells"
+      ],
+      "correct": "Salt water drew water out of the plant cells",
+      "competency": "GENSCI-11-T2-W3-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q73",
+      "text": "What does the flame GHS pictogram mean?",
+      "options": [
+        "The substance is flammable",
+        "The substance is corrosive",
+        "The substance is toxic",
+        "The substance is explosive"
+      ],
+      "correct": "The substance is flammable",
+      "competency": "GENSCI-11-T2-W4-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q74",
+      "text": "Why should you add acid to water and not water to acid when diluting?",
+      "options": [
+        "Adding acid to water makes the acid much stronger",
+        "Adding water to acid can boil and splash suddenly",
+        "Water poured into acid changes it into a base",
+        "Acid will not dissolve when water is poured in"
+      ],
+      "correct": "Adding water to acid can boil and splash suddenly",
+      "competency": "GENSCI-11-T2-W4-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q75",
+      "text": "A classmate splashes a cleaning chemical into her eye. What should be done FIRST?",
+      "options": [
+        "Cover the eye with a dry cloth and wait for the nurse",
+        "Put vinegar in the eye to cancel it",
+        "Rinse the eye with running water for 15 minutes",
+        "Rub the eye gently with a tissue to wipe the chemical out"
+      ],
+      "correct": "Rinse the eye with running water for 15 minutes",
+      "competency": "GENSCI-11-T2-W4-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q76",
+      "text": "A store sells muriatic acid refilled in used soft-drink bottles. Which judgment is BEST?",
+      "options": [
+        "Safe — the bottles are sealed tightly after every refill, so nothing leaks",
+        "Safe — it is a common household cleaner",
+        "Unsafe only for small children, since adults already know what is inside",
+        "Unsafe — it may be mistaken for a drink and lacks hazard labels"
+      ],
+      "correct": "Unsafe — it may be mistaken for a drink and lacks hazard labels",
+      "competency": "GENSCI-11-T2-W4-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q77",
+      "text": "What is the basic unit of structure and function in living things?",
+      "options": [
+        "Cell",
+        "Atom",
+        "Organ",
+        "Organism"
+      ],
+      "correct": "Cell",
+      "competency": "GENSCI-11-T2-W5-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q78",
+      "text": "Why do the digestive and circulatory systems need to work together?",
+      "options": [
+        "The heart breaks food down before the intestines absorb it",
+        "Digested nutrients must be carried by blood to cells",
+        "Blood makes our digestive enzymes",
+        "The stomach pumps blood to all other parts of the body"
+      ],
+      "correct": "Digested nutrients must be carried by blood to cells",
+      "competency": "GENSCI-11-T2-W5-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q79",
+      "text": "A person runs up the stairs and starts breathing faster. Which systems are working together?",
+      "options": [
+        "Digestive and excretory systems together",
+        "Skeletal and muscular systems",
+        "Respiratory and circulatory systems",
+        "Reproductive and endocrine systems together"
+      ],
+      "correct": "Respiratory and circulatory systems",
+      "competency": "GENSCI-11-T2-W5-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q80",
+      "text": "Cactus leaves are reduced to spines, while gabi leaves are broad and flat. What BEST explains this difference?",
+      "options": [
+        "Cactus spines make more food from sunlight than broad leaves do",
+        "Spines help the cactus make more food",
+        "Both shapes happened by chance and do not affect plant survival",
+        "Each leaf shape fits the water supply where the plant lives"
+      ],
+      "correct": "Each leaf shape fits the water supply where the plant lives",
+      "competency": "GENSCI-11-T2-W5-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q81",
+      "text": "Which organelle releases energy from glucose through cellular respiration?",
+      "options": [
+        "Mitochondrion",
+        "Ribosome",
+        "Nucleolus",
+        "Chromosome"
+      ],
+      "correct": "Mitochondrion",
+      "competency": "GENSCI-11-T2-W6-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q82",
+      "text": "A red blood cell is placed in pure water. What will most likely happen to it?",
+      "options": [
+        "It shrinks as water moves out of the cell",
+        "It swells and may burst as water enters",
+        "It stays the same since water cannot enter",
+        "It divides into two smaller blood cells"
+      ],
+      "correct": "It swells and may burst as water enters",
+      "competency": "GENSCI-11-T2-W6-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q83",
+      "text": "Muscle cells contain many more mitochondria than skin cells. What does this suggest?",
+      "options": [
+        "Muscle cells store more fat than skin cells",
+        "Skin cells need more glucose",
+        "Muscle cells need more ATP for their work",
+        "Skin cells divide less because they lack ATP"
+      ],
+      "correct": "Muscle cells need more ATP for their work",
+      "competency": "GENSCI-11-T2-W6-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q84",
+      "text": "A student says that cells get energy by eating glucose whole, like we eat food. Which judgment is BEST?",
+      "options": [
+        "Correct — cells swallow glucose and use it directly as energy",
+        "Incorrect — cells get energy only from sunlight, not glucose",
+        "Correct — glucose is the same as ATP once inside the cell",
+        "Incorrect — cells break glucose down step by step to make ATP"
+      ],
+      "correct": "Incorrect — cells break glucose down step by step to make ATP",
+      "competency": "GENSCI-11-T2-W6-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q85",
+      "text": "Which tissue carries water and minerals from the roots to the leaves?",
+      "options": [
+        "Xylem",
+        "Phloem",
+        "Pith",
+        "Epidermis"
+      ],
+      "correct": "Xylem",
+      "competency": "GENSCI-11-T2-W7-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q86",
+      "text": "Why do leaves have many stomata on their underside?",
+      "options": [
+        "To absorb water from the soil directly through the leaf",
+        "To take in CO₂ and let out water vapor and oxygen",
+        "To store sugar made in the day",
+        "To carry minerals down toward the roots of the whole plant"
+      ],
+      "correct": "To take in CO₂ and let out water vapor and oxygen",
+      "competency": "GENSCI-11-T2-W7-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q87",
+      "text": "White carnations are placed in water with blue dye. After a day, the petals turn blue. Which tissue moved the dye?",
+      "options": [
+        "Phloem, carrying sugar down from the petals",
+        "Stomata, from the air",
+        "Xylem, carrying water up from the stem",
+        "Root hairs, which grow out of the cut stem"
+      ],
+      "correct": "Xylem, carrying water up from the stem",
+      "competency": "GENSCI-11-T2-W7-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q88",
+      "text": "Plants wilt faster on a hot, dry, windy afternoon than on a cool, still morning. What BEST explains this?",
+      "options": [
+        "Roots stop absorbing water in wind",
+        "Phloem carries water out of the leaves on hot, dry afternoons",
+        "Stomata stay tightly closed all day when the air is hot and dry",
+        "Transpiration speeds up while water uptake cannot keep up"
+      ],
+      "correct": "Transpiration speeds up while water uptake cannot keep up",
+      "competency": "GENSCI-11-T2-W7-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q89",
+      "text": "Which gland is known as the body's temperature control center?",
+      "options": [
+        "Hypothalamus",
+        "Thyroid",
+        "Pancreas",
+        "Adrenal gland"
+      ],
+      "correct": "Hypothalamus",
+      "competency": "GENSCI-11-T2-W8-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q90",
+      "text": "How does a vaccine protect a person from a disease?",
+      "options": [
+        "It kills all of the germs already living in the body",
+        "It trains the immune system to make memory cells",
+        "It replaces old white blood cells",
+        "It makes the body produce many more red blood cells"
+      ],
+      "correct": "It trains the immune system to make memory cells",
+      "competency": "GENSCI-11-T2-W8-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q91",
+      "text": "A person shivers and gets goosebumps on a cold morning. What is the body trying to do?",
+      "options": [
+        "Lose its extra heat so the body cools down very quickly",
+        "Fight germs that entered the skin",
+        "Produce and keep heat to keep body temperature steady",
+        "Increase sweating to remove the excess water in the body"
+      ],
+      "correct": "Produce and keep heat to keep body temperature steady",
+      "competency": "GENSCI-11-T2-W8-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q92",
+      "text": "A person with a damaged pancreas has very high blood sugar. Which BEST explains this?",
+      "options": [
+        "The stomach absorbs extra sugar from every meal eaten",
+        "The liver stops storing sugar",
+        "The kidneys add more sugar back into the blood stream",
+        "Too little insulin is made to move sugar into cells"
+      ],
+      "correct": "Too little insulin is made to move sugar into cells",
+      "competency": "GENSCI-11-T2-W8-C1",
+      "bloomLevel": "Analyzing"
+    },
+    {
+      "id": "q93",
+      "text": "What is the long-term pattern of weather in a place called?",
+      "options": [
+        "Climate",
+        "Weather",
+        "Season",
+        "Monsoon"
+      ],
+      "correct": "Climate",
+      "competency": "GENSCI-11-T2-W9-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q94",
+      "text": "Why does sea level rise as the Earth warms?",
+      "options": [
+        "More rain falls on oceans than on land",
+        "Ice melts and warmer water expands",
+        "Typhoons push more water toward the shore",
+        "Coral reefs push water up"
+      ],
+      "correct": "Ice melts and warmer water expands",
+      "competency": "GENSCI-11-T2-W9-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q95",
+      "text": "Mangrove forests in a coastal town are cut for fishponds. What will most likely happen during the next storm surge?",
+      "options": [
+        "Fewer typhoons will form near the coastline",
+        "The sea level will drop",
+        "More flooding and erosion reach the town",
+        "More fish will grow in the reefs near the shore"
+      ],
+      "correct": "More flooding and erosion reach the town",
+      "competency": "GENSCI-11-T2-W9-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q96",
+      "text": "A town plans to fight climate change only by building a higher seawall. Which evaluation is BEST?",
+      "options": [
+        "It fully solves climate change for the whole town",
+        "It reduces emissions but does not protect the coast",
+        "It is useless since seawalls cannot stop flooding",
+        "It helps adaptation but does not reduce emissions"
+      ],
+      "correct": "It helps adaptation but does not reduce emissions",
+      "competency": "GENSCI-11-T2-W9-C1",
+      "bloomLevel": "Evaluating"
+    },
+    {
+      "id": "q97",
+      "text": "What do you call actions that reduce greenhouse gas emissions?",
+      "options": [
+        "Mitigation",
+        "Adaptation",
+        "Evacuation",
+        "Rehabilitation"
+      ],
+      "correct": "Mitigation",
+      "competency": "GENSCI-11-T2-W10-C1",
+      "bloomLevel": "Remembering"
+    },
+    {
+      "id": "q98",
+      "text": "Why is protecting forests both mitigation and adaptation?",
+      "options": [
+        "Forests make the rain stop falling whenever a typhoon passes",
+        "Forests store carbon and protect land from floods and slides",
+        "Forests produce fossil fuels that people can dig up and use later",
+        "Forests raise the air temperature so that crops can grow faster"
+      ],
+      "correct": "Forests store carbon and protect land from floods and slides",
+      "competency": "GENSCI-11-T2-W10-C1",
+      "bloomLevel": "Understanding"
+    },
+    {
+      "id": "q99",
+      "text": "A family wants to lower its carbon footprint at home. Which action helps MOST?",
+      "options": [
+        "Leaving lights on all night so that bulbs last longer",
+        "Burning dry leaves in the yard instead of composting them",
+        "Switching to LED bulbs and unplugging unused appliances",
+        "Using more plastic bags so that the family uses less paper"
+      ],
+      "correct": "Switching to LED bulbs and unplugging unused appliances",
+      "competency": "GENSCI-11-T2-W10-C1",
+      "bloomLevel": "Applying"
+    },
+    {
+      "id": "q100",
+      "text": "A coastal barangay's population doubled, and its fish catch fell sharply. Which explanation is MOST likely?",
+      "options": [
+        "The fish moved far inland because of the extra people",
+        "The bigger population caused stronger typhoons at sea",
+        "The sea became much colder as more people settled there",
+        "More fishers and pollution put pressure on fish stocks"
+      ],
+      "correct": "More fishers and pollution put pressure on fish stocks",
+      "competency": "GENSCI-11-T2-W10-C1",
+      "bloomLevel": "Analyzing"
     }
   ]
 }

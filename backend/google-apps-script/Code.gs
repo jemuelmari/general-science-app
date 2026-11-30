@@ -1,7 +1,14 @@
 /* ============================================================
    Code.gs — Google Apps Script backend for General Science App
-   Version: 1.12.1 (Grade integrity hardening)
+   Version: 1.14.0 (Finalized Term Exam)
    ------------------------------------------------------------
+   Changelog v1.14.0:
+     - ADDED getExamBlueprint (anyone) / saveExamBlueprint / clearExamBlueprint (teacher):
+       the 60 Term Exam questions the teacher finalized from the TE pool
+       (least learned from ST1 + ST2 get more items). Sheet: ExamBlueprints.
+   Changelog v1.13.0:
+     - ADDED issueRetakeCode (teacher only): retake code for a student and a test
+       without a student request. Reuses an open request / unused code.
    Changelog v1.12.1:
      - Answer-key check is version-aware: attempts carry a key fingerprint
        (quiz-engine) and are key-checked only against the SAME version of the
@@ -101,6 +108,7 @@ const CONFIG = {
   PT_UNLOCK_REQUESTS_SHEET: 'PTUnlockRequests',
   STUDENTS_MASTER_SHEET: 'StudentsMaster',
   SCORE_OVERRIDES_SHEET: 'ScoreOverrides',
+  EXAM_BLUEPRINTS_SHEET: 'ExamBlueprints',
 
   PT_DRIVE_FOLDER_ID: '1ecTB98tuU6mVElteVVKJavQRv2xgz21t',
 
@@ -158,19 +166,19 @@ var QUIET_ACTIONS = { getDataVersion: true, pullStudentProgress: true };
 var WRITE_ACTIONS = {
   syncStudentProgress: true, pushAttempt: true, markUsedBulk: true, archiveUsed: true,
   pushLock: true, deleteLock: true, pushUnlock: true, markUnlockApplied: true, revokeUnlock: true,
-  requestRetake: true, approveRetake: true, cancelRequest: true, redeemUnlockCode: true,
+  requestRetake: true, approveRetake: true, cancelRequest: true, redeemUnlockCode: true, issueRetakeCode: true,
   setTermAccess: true, uploadPT: true, savePTGrade: true, markPTLegacy: true,
   requestPTReupload: true, approvePTReupload: true, redeemPTReuploadCode: true,
-  saveScoreOverride: true, deleteScoreOverride: true
+  saveScoreOverride: true, deleteScoreOverride: true, saveExamBlueprint: true, clearExamBlueprint: true
 };
 
 // Actions that delete rows or write by row number: run one at a time.
 // (Never list an action that already takes the script lock itself.)
 var LOCKED_ACTIONS = {
   pushAttempt: true, markUsedBulk: true, archiveUsed: true, deleteLock: true,
-  savePTGrade: true, markPTLegacy: true, approveRetake: true, cancelRequest: true,
+  savePTGrade: true, markPTLegacy: true, approveRetake: true, cancelRequest: true, issueRetakeCode: true,
   approvePTReupload: true, registerSyncCode: true, deleteSyncCode: true,
-  saveScoreOverride: true, deleteScoreOverride: true
+  saveScoreOverride: true, deleteScoreOverride: true, saveExamBlueprint: true, clearExamBlueprint: true
 };
 
 // Actions that need the teacher token (checked before the handler runs).
@@ -178,7 +186,8 @@ var TEACHER_ACTIONS = {
   setTermAccess: true, savePTGrade: true, markPTLegacy: true, deleteLock: true,
   markUsedBulk: true, archiveUsed: true, deleteSyncCode: true, pullAttempts: true,
   listPTFiles: true, pullLocks: true, getSyncStatus: true, pullAllPending: true,
-  saveScoreOverride: true, pullScoreOverrides: true, deleteScoreOverride: true
+  saveScoreOverride: true, pullScoreOverrides: true, deleteScoreOverride: true, issueRetakeCode: true,
+  saveExamBlueprint: true, clearExamBlueprint: true
 };
 
 function doPost(e) {
@@ -229,7 +238,7 @@ function _dispatch(action, body) {
       case 'deleteSyncCode':         response = deleteSyncCode(body); break;
       case 'getTermAccess':          response = getTermAccess(body); break;
       case 'setTermAccess':          response = setTermAccess(body); break;
-      case 'health':                 response = { ok: true, message: 'GSA backend is running', version: '1.12.1', time: new Date().toISOString() }; break;
+      case 'health':                 response = { ok: true, message: 'GSA backend is running', version: '1.13.0', time: new Date().toISOString() }; break;
       case 'pushAttempt':            response = pushAttempt(body); break;
       case 'pullAttempts':           response = pullAttempts(body); break;
       case 'markUsedBulk':           response = markUsedBulk(body); break;
@@ -248,6 +257,10 @@ function _dispatch(action, body) {
       case 'getStudentRequests':     response = getStudentRequests(body); break;
       case 'getUnlockRequests':      response = getUnlockRequests(body); break;
       case 'approveRetake':          response = approveRetake(body); break;
+      case 'issueRetakeCode':        response = issueRetakeCode(body); break;
+      case 'getExamBlueprint':       response = getExamBlueprint(body); break;
+      case 'saveExamBlueprint':      response = saveExamBlueprint(body); break;
+      case 'clearExamBlueprint':     response = clearExamBlueprint(body); break;
       case 'cancelRequest':          response = cancelRequest(body); break;
       case 'redeemUnlockCode':       response = redeemUnlockCode(body); break;
       case 'uploadPT':               response = uploadPT(body); break;
@@ -271,7 +284,7 @@ function _dispatch(action, body) {
 
 function doGet(e) {
   var action = e.parameter.action;
-  if (action === 'ping') return respond({ ok: true, service: 'GSA Sync Backend', version: '1.12.1', time: new Date().toISOString() });
+  if (action === 'ping') return respond({ ok: true, service: 'GSA Sync Backend', version: '1.13.0', time: new Date().toISOString() });
   if (action === 'count') {
     var sheet = getOrCreateSheet(CONFIG.SYNC_CODES_SHEET);
     return respond({ ok: true, totalCodes: Math.max(0, sheet.getLastRow() - 1) });
@@ -1710,6 +1723,99 @@ function approveRetake(body) {
     }
   }
   return { ok: false, error: 'Request not found' };
+}
+
+/** Teacher gives a retake code directly, without a student request (absent, device problem,
+    locked by a tab switch, retake after remediation). Reuses an open request for the same test. */
+function issueRetakeCode(body) {
+  requireTeacherToken(body.token);
+  var lrn = _lrnKey(body.lrn), term = String(body.term || ''), assessment = String(body.assessment || '');
+  if (!lrn || !term || !assessment) return { ok: false, error: 'Missing fields' };
+  if (CONFIG.VALID_TERMS.indexOf(term) === -1) return { ok: false, error: 'Invalid term' };
+  if (CONFIG.VALID_ASSESSMENTS.indexOf(assessment) === -1) return { ok: false, error: 'Invalid assessment' };
+  var sheet = getOrCreateSheet(CONFIG.REQUESTS_SHEET);
+  var data = sheet.getDataRange().getValues();
+  var now = new Date();
+  for (var i = 1; i < data.length; i++) {
+    if (_lrnKey(data[i][1]) !== lrn || data[i][4] !== term || data[i][5] !== assessment) continue;
+    var st = String(data[i][10]);
+    var fresh = !data[i][13] || new Date(data[i][13]).getTime() > now.getTime();
+    if (st === 'approved' && data[i][11] && fresh) {
+      return { ok: true, existing: true, requestId: data[i][0], unlockCode: data[i][11], codeExpiresAt: data[i][13] };
+    }
+    if (st === 'pending' || (st === 'approved' && !fresh)) {
+      if (st === 'approved') { sheet.getRange(i + 1, 11).setValue('cancelled'); continue; }
+      return approveRetake({ token: body.token, requestId: String(data[i][0]) });
+    }
+  }
+  var code = generateUniqueCode(sheet, 8, 'RTK-');
+  var expiresAt = new Date(now.getTime() + CONFIG.REQUEST_CODE_EXPIRY_DAYS * 24 * 60 * 60 * 1000);
+  var requestId = 'REQ-' + lrn + '-' + term + '-' + assessment + '-' + now.getTime();
+  sheet.appendRow([requestId, lrn, _cleanName(body.studentName || '').replace(/,$/, ''), _cleanName(body.section || ''), term, assessment,
+    'teacher-issued', 0, 0, now.toISOString(), 'approved', code, now.toISOString(), expiresAt.toISOString(), '']);
+  return { ok: true, requestId: requestId, unlockCode: code, codeGeneratedAt: now.toISOString(), codeExpiresAt: expiresAt.toISOString() };
+}
+
+/* ===== FINALIZED TERM EXAM (v1.14.0) ===== */
+var EXAM_BLUEPRINT_HEADERS = ['savedAt','term','assessment','status','blueprintJSON','savedBy'];
+
+function _blueprintSheet() {
+  var sh = getOrCreateSheet(CONFIG.EXAM_BLUEPRINTS_SHEET);
+  if (sh.getLastRow() === 0) sh.appendRow(EXAM_BLUEPRINT_HEADERS);
+  return sh;
+}
+
+function _validTermAsmt(body) {
+  var term = String(body.term || ''), asmt = String(body.assessment || '');
+  if (CONFIG.VALID_TERMS.indexOf(term) === -1) return null;
+  if (CONFIG.VALID_ASSESSMENTS.indexOf(asmt) === -1) return null;
+  return { term: term, asmt: asmt };
+}
+
+/** Latest finalized blueprint for a term/assessment, or null. Students read this too. */
+function getExamBlueprint(body) {
+  var t = _validTermAsmt(body);
+  if (!t) return { ok: false, error: 'Invalid term or assessment' };
+  var data = _blueprintSheet().getDataRange().getValues();
+  for (var i = data.length - 1; i >= 1; i--) {
+    if (String(data[i][1]) !== t.term || String(data[i][2]) !== t.asmt) continue;
+    if (String(data[i][3]) !== 'active') return { ok: true, blueprint: null };
+    try {
+      var bp = JSON.parse(String(data[i][4] || 'null'));
+      if (bp) bp.savedAt = _iso(data[i][0]);
+      return { ok: true, blueprint: bp };
+    } catch (e) { return { ok: true, blueprint: null }; }
+  }
+  return { ok: true, blueprint: null };
+}
+
+function saveExamBlueprint(body) {
+  requireTeacherToken(body.token);
+  var t = _validTermAsmt(body);
+  if (!t) return { ok: false, error: 'Invalid term or assessment' };
+  var bp = body.blueprint;
+  if (!bp || !Array.isArray(bp.ids) || !bp.ids.length || bp.ids.length > 200) return { ok: false, error: 'Invalid blueprint' };
+  var clean = {
+    ids: bp.ids.map(function (x) { return String(x).slice(0, 20); }),
+    least: Array.isArray(bp.least) ? bp.least.slice(0, 10) : [],
+    allocation: bp.allocation || {},
+    total: bp.ids.length, lots: Number(bp.lots) || 0, hots: Number(bp.hots) || 0,
+    rule: bp.rule || {}, createdAt: String(bp.createdAt || new Date().toISOString()).slice(0, 40)
+  };
+  var json = JSON.stringify(clean);
+  if (json.length > 45000) return { ok: false, error: 'Blueprint too large' };
+  var now = new Date().toISOString();
+  _blueprintSheet().appendRow([now, t.term, t.asmt, 'active', json, String(body.savedBy || 'Teacher').slice(0, 60)]);
+  clean.savedAt = now;
+  return { ok: true, blueprint: clean };
+}
+
+function clearExamBlueprint(body) {
+  requireTeacherToken(body.token);
+  var t = _validTermAsmt(body);
+  if (!t) return { ok: false, error: 'Invalid term or assessment' };
+  _blueprintSheet().appendRow([new Date().toISOString(), t.term, t.asmt, 'cleared', '', String(body.savedBy || 'Teacher').slice(0, 60)]);
+  return { ok: true };
 }
 
 function cancelRequest(body) {

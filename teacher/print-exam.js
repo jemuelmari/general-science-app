@@ -67,6 +67,12 @@ window.PrintExam = (function () {
         if (!bank || !Array.isArray(bank.questions) || !bank.questions.length) {
           throw new Error(id + '.json has no questions.');
         }
+        // Term Exam pool: only the 60 the teacher finalized (or the default 60)
+        if (typeof ExamBlueprint !== 'undefined') return await ExamBlueprint.apply(bank, term, id, { fresh: true });
+        if (Array.isArray(bank.defaultIds)) {
+          var keep = {}; bank.defaultIds.forEach(function (x) { keep[String(x)] = 1; });
+          bank = Object.assign({}, bank, { questions: bank.questions.filter(function (q) { return keep[String(q.id)]; }) });
+        }
         return bank;
       } catch (e) { lastErr = e; }
     }
