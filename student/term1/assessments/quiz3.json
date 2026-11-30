@@ -1,273 +1,576 @@
 {
-  "title": "Quiz 3 — Chemistry Discoveries & Applications",
-  "coverage": "Weeks 7–9",
-  "competencies": [
-    "GENSCI-11-T1-W7-C1",
-    "GENSCI-11-T1-W8-C1",
-    "GENSCI-11-T1-W9-C1"
-  ],
-  "items": 20,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "Louis Pasteur is best known for which scientific idea?",
-      "options": [
-        "Germ theory of disease",
-        "Theory of relativity",
-        "Theory of evolution",
-        "Atomic theory of matter"
-      ],
-      "correct": "Germ theory of disease",
-      "competency": "GENSCI-11-T1-W7-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q2",
-      "text": "Which old belief did Pasteur's swan-neck flask experiment disprove?",
-      "options": [
-        "Spontaneous generation",
-        "Conservation of energy",
-        "Cell theory of life",
-        "Law of definite proportions"
-      ],
-      "correct": "Spontaneous generation",
-      "competency": "GENSCI-11-T1-W7-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q3",
-      "text": "In the swan-neck flask, why did the boiled broth stay clear even though air could enter?",
-      "options": [
-        "Dust and microbes were trapped in the curved neck",
-        "The broth was too hot for any air to enter it",
-        "The glass of the flask slowly killed all the microbes",
-        "Oxygen in the air turned the broth into a solid"
-      ],
-      "correct": "Dust and microbes were trapped in the curved neck",
-      "competency": "GENSCI-11-T1-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "What does pasteurization do to milk?",
-      "options": [
-        "Heats it to kill most harmful microorganisms",
-        "Removes all of the fat and the water from it",
-        "Adds vitamins so the milk lasts much longer",
-        "Freezes it so microbes cannot grow at all"
-      ],
-      "correct": "Heats it to kill most harmful microorganisms",
-      "competency": "GENSCI-11-T1-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "How does a vaccine protect the body?",
-      "options": [
-        "It trains the immune system with a weakened germ",
-        "It kills every germ already inside the body",
-        "It replaces the immune system with stronger medicine",
-        "It makes the blood too acidic for germs to live"
-      ],
-      "correct": "It trains the immune system with a weakened germ",
-      "competency": "GENSCI-11-T1-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "Pasteurized milk left on the table overnight turned sour. What BEST explains this?",
-      "options": [
-        "Not every microbe is killed, so the survivors multiplied",
-        "Pasteurization adds bacteria that sour the milk on purpose",
-        "Heat from pasteurization made the milk chemically unstable",
-        "Pasteurized milk reacts with air to make lactic acid directly"
-      ],
-      "correct": "Not every microbe is killed, so the survivors multiplied",
-      "competency": "GENSCI-11-T1-W7-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q7",
-      "text": "A vendor says, \"Boiling milk for an hour is better than pasteurizing it.\" Which judgment is BEST?",
-      "options": [
-        "Partly true — it is safe, but taste and nutrients suffer",
-        "Fully true — longer heating is always the better method to use",
-        "False — boiling cannot kill any microbes in the milk",
-        "False — pasteurized milk contains no microbes at all"
-      ],
-      "correct": "Partly true — it is safe, but taste and nutrients suffer",
-      "competency": "GENSCI-11-T1-W7-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q8",
-      "text": "What is the active ingredient in household liquid bleach?",
-      "options": [
-        "Sodium hypochlorite",
-        "Sodium hydrogen carbonate",
-        "Sodium chloride",
-        "Sodium fluoride"
-      ],
-      "correct": "Sodium hypochlorite",
-      "competency": "GENSCI-11-T1-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q9",
-      "text": "Why does soap remove oily dirt that water alone cannot?",
-      "options": [
-        "Its molecules attract both oil and water",
-        "It raises the temperature of the water",
-        "It turns the oily dirt into crystals",
-        "It makes the oily dirt evaporate into the air"
-      ],
-      "correct": "Its molecules attract both oil and water",
-      "competency": "GENSCI-11-T1-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q10",
-      "text": "Which Philippine agency registers cosmetics such as shampoo and toothpaste?",
-      "options": [
-        "Food and Drug Administration",
-        "Department of Trade and Industry",
-        "Department of Environment and Natural Resources",
-        "Department of Science and Technology"
-      ],
-      "correct": "Food and Drug Administration",
-      "competency": "GENSCI-11-T1-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q11",
-      "text": "Why does fluoride in toothpaste help prevent cavities?",
-      "options": [
-        "It makes tooth enamel resist acid",
-        "It kills every germ in the mouth",
-        "It whitens teeth by bleaching them",
-        "It scrubs plaque off like sandpaper"
-      ],
-      "correct": "It makes tooth enamel resist acid",
-      "competency": "GENSCI-11-T1-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "What gas makes a cake rise when baking powder is used?",
-      "options": [
-        "Carbon dioxide (CO₂)",
-        "Oxygen (O₂)",
-        "Hydrogen (H₂)",
-        "Chlorine gas (Cl₂)"
-      ],
-      "correct": "Carbon dioxide (CO₂)",
-      "competency": "GENSCI-11-T1-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q13",
-      "text": "A bleach label says \"Do not mix with acids.\" Your toilet cleaner contains hydrochloric acid. What should you do?",
-      "options": [
-        "Use them on separate days and rinse well between",
-        "Mix them for a stronger cleaning solution",
-        "Mix them, but only if the bathroom window is wide open",
-        "Add water to the mixture to make it safe"
-      ],
-      "correct": "Use them on separate days and rinse well between",
-      "competency": "GENSCI-11-T1-W8-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q14",
-      "text": "A river near a laundry area has thick green algae and dying fish. Which chain of events BEST explains this?",
-      "options": [
-        "Phosphates feed algae; dead algae decay and use up oxygen",
-        "Soap bubbles block sunlight, so fish cannot see any food",
-        "Detergent makes the water too cold for fish to survive",
-        "Fragrance in the detergent poisons only the fish, not algae"
-      ],
-      "correct": "Phosphates feed algae; dead algae decay and use up oxygen",
-      "competency": "GENSCI-11-T1-W8-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q15",
-      "text": "What type of chemical reaction inside a battery produces an electric current?",
-      "options": [
-        "Redox (oxidation–reduction)",
-        "Neutralization (acid–base)",
-        "Combustion (burning in air)",
-        "Precipitation (solid forming)"
-      ],
-      "correct": "Redox (oxidation–reduction)",
-      "competency": "GENSCI-11-T1-W9-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q16",
-      "text": "In an aircon, how does the refrigerant cool the room?",
-      "options": [
-        "It absorbs heat as it evaporates inside",
-        "It produces cold by burning electricity",
-        "It releases cold air made from the fan",
-        "It freezes the room air into small ice"
-      ],
-      "correct": "It absorbs heat as it evaporates inside",
-      "competency": "GENSCI-11-T1-W9-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q17",
-      "text": "Which energy chain describes a jeepney engine?",
-      "options": [
-        "Chemical → heat → kinetic",
-        "Kinetic → chemical → light",
-        "Electrical → sound → heat",
-        "Light → electrical → chemical"
-      ],
-      "correct": "Chemical → heat → kinetic",
-      "competency": "GENSCI-11-T1-W9-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "Salt farmers in Pangasinan let seawater stand in shallow beds. How does salt form?",
-      "options": [
-        "The sun evaporates water and salt crystallizes",
-        "Seawater reacts with sand to make new salt",
-        "Wind blows salt crystals in from the sea",
-        "Rain adds more salt that settles at the bottom of the bed"
-      ],
-      "correct": "The sun evaporates water and salt crystallizes",
-      "competency": "GENSCI-11-T1-W9-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q19",
-      "text": "Toasting bread makes it brown and fragrant. Which statement uses BOTH physics and chemistry correctly?",
-      "options": [
-        "Heat transfer starts the Maillard browning reaction",
-        "The bread absorbs light and changes its color",
-        "The toaster sprays a coat of brown sugar onto the bread",
-        "Water in the bread turns brown when it boils away"
-      ],
-      "correct": "Heat transfer starts the Maillard browning reaction",
-      "competency": "GENSCI-11-T1-W9-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q20",
-      "text": "A barangay health center with frequent brownouts must keep vaccines cold. Which design BEST combines physics and chemistry?",
-      "options": [
-        "Solar-powered fridge with insulation and frozen gel packs",
-        "An electric fan blowing over an open plastic box of vaccines",
-        "A metal cabinet placed in direct sunlight beside a window",
-        "A cooler filled with warm water to keep the temperature even"
-      ],
-      "correct": "Solar-powered fridge with insulation and frozen gel packs",
-      "competency": "GENSCI-11-T1-W9-C1",
-      "bloomLevel": "Creating"
-    }
-  ]
+ "title": "Quiz 3 — Chemistry Discoveries & Applications",
+ "coverage": "Weeks 7–9",
+ "competencies": [
+  "GENSCI-11-T1-W7-C1",
+  "GENSCI-11-T1-W8-C1",
+  "GENSCI-11-T1-W9-C1"
+ ],
+ "items": 20,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Louis Pasteur is best known for which scientific idea?",
+   "options": [
+    "Germ theory of disease",
+    "Theory of relativity",
+    "Theory of evolution",
+    "Atomic theory of matter"
+   ],
+   "correct": "Germ theory of disease",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q2",
+   "text": "Which old belief did Pasteur's swan-neck flask experiment disprove?",
+   "options": [
+    "Spontaneous generation",
+    "Conservation of energy",
+    "Cell theory of life",
+    "Law of definite proportions"
+   ],
+   "correct": "Spontaneous generation",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q3",
+   "text": "In the swan-neck flask, why did the boiled broth stay clear even though air could enter?",
+   "options": [
+    "Dust and microbes were trapped in the curved neck",
+    "The broth was too hot for any air to enter it",
+    "The glass of the flask slowly killed all the microbes",
+    "Oxygen in the air turned the broth into a solid"
+   ],
+   "correct": "Dust and microbes were trapped in the curved neck",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "What does pasteurization do to milk?",
+   "options": [
+    "Heats it to kill most harmful microorganisms",
+    "Removes all of the fat and the water from it",
+    "Adds vitamins so the milk lasts much longer",
+    "Freezes it so microbes cannot grow at all"
+   ],
+   "correct": "Heats it to kill most harmful microorganisms",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "How does a vaccine protect the body?",
+   "options": [
+    "It trains the immune system with a weakened germ",
+    "It kills every germ already inside the body",
+    "It replaces the immune system with stronger medicine",
+    "It makes the blood too acidic for germs to live"
+   ],
+   "correct": "It trains the immune system with a weakened germ",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "Pasteurized milk left on the table overnight turned sour. What BEST explains this?",
+   "options": [
+    "Not every microbe is killed, so the survivors multiplied",
+    "Pasteurization adds bacteria that sour the milk on purpose",
+    "Heat from pasteurization made the milk chemically unstable",
+    "Pasteurized milk reacts with air to make lactic acid directly"
+   ],
+   "correct": "Not every microbe is killed, so the survivors multiplied",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q7",
+   "text": "A vendor says, \"Boiling milk for an hour is better than pasteurizing it.\" Which judgment is BEST?",
+   "options": [
+    "Partly true — it is safe, but taste and nutrients suffer",
+    "Fully true — longer heating is always the better method to use",
+    "False — boiling cannot kill any microbes in the milk",
+    "False — pasteurized milk contains no microbes at all"
+   ],
+   "correct": "Partly true — it is safe, but taste and nutrients suffer",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q8",
+   "text": "What is the active ingredient in household liquid bleach?",
+   "options": [
+    "Sodium hypochlorite",
+    "Sodium hydrogen carbonate",
+    "Sodium chloride",
+    "Sodium fluoride"
+   ],
+   "correct": "Sodium hypochlorite",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q9",
+   "text": "Why does soap remove oily dirt that water alone cannot?",
+   "options": [
+    "Its molecules attract both oil and water",
+    "It raises the temperature of the water",
+    "It turns the oily dirt into crystals",
+    "It makes the oily dirt evaporate into the air"
+   ],
+   "correct": "Its molecules attract both oil and water",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q10",
+   "text": "Which Philippine agency registers cosmetics such as shampoo and toothpaste?",
+   "options": [
+    "Food and Drug Administration",
+    "Department of Trade and Industry",
+    "Department of Environment and Natural Resources",
+    "Department of Science and Technology"
+   ],
+   "correct": "Food and Drug Administration",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q11",
+   "text": "Why does fluoride in toothpaste help prevent cavities?",
+   "options": [
+    "It makes tooth enamel resist acid",
+    "It kills every germ in the mouth",
+    "It whitens teeth by bleaching them",
+    "It scrubs plaque off like sandpaper"
+   ],
+   "correct": "It makes tooth enamel resist acid",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "What gas makes a cake rise when baking powder is used?",
+   "options": [
+    "Carbon dioxide (CO₂)",
+    "Oxygen (O₂)",
+    "Hydrogen (H₂)",
+    "Chlorine gas (Cl₂)"
+   ],
+   "correct": "Carbon dioxide (CO₂)",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q13",
+   "text": "A bleach label says \"Do not mix with acids.\" Your toilet cleaner contains hydrochloric acid. What should you do?",
+   "options": [
+    "Use them on separate days and rinse well between",
+    "Mix them for a stronger cleaning solution",
+    "Mix them, but only if the bathroom window is wide open",
+    "Add water to the mixture to make it safe"
+   ],
+   "correct": "Use them on separate days and rinse well between",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q14",
+   "text": "A river near a laundry area has thick green algae and dying fish. Which chain of events BEST explains this?",
+   "options": [
+    "Phosphates feed algae; dead algae decay and use up oxygen",
+    "Soap bubbles block sunlight, so fish cannot see any food",
+    "Detergent makes the water too cold for fish to survive",
+    "Fragrance in the detergent poisons only the fish, not algae"
+   ],
+   "correct": "Phosphates feed algae; dead algae decay and use up oxygen",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q15",
+   "text": "What type of chemical reaction inside a battery produces an electric current?",
+   "options": [
+    "Redox (oxidation–reduction)",
+    "Neutralization (acid–base)",
+    "Combustion (burning in air)",
+    "Precipitation (solid forming)"
+   ],
+   "correct": "Redox (oxidation–reduction)",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q16",
+   "text": "In an aircon, how does the refrigerant cool the room?",
+   "options": [
+    "It absorbs heat as it evaporates inside",
+    "It produces cold by burning electricity",
+    "It releases cold air made from the fan",
+    "It freezes the room air into small ice"
+   ],
+   "correct": "It absorbs heat as it evaporates inside",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q17",
+   "text": "Which energy chain describes a jeepney engine?",
+   "options": [
+    "Chemical → heat → kinetic",
+    "Kinetic → chemical → light",
+    "Electrical → sound → heat",
+    "Light → electrical → chemical"
+   ],
+   "correct": "Chemical → heat → kinetic",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "Salt farmers in Pangasinan let seawater stand in shallow beds. How does salt form?",
+   "options": [
+    "The sun evaporates water and salt crystallizes",
+    "Seawater reacts with sand to make new salt",
+    "Wind blows salt crystals in from the sea",
+    "Rain adds more salt that settles at the bottom of the bed"
+   ],
+   "correct": "The sun evaporates water and salt crystallizes",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q19",
+   "text": "Toasting bread makes it brown and fragrant. Which statement uses BOTH physics and chemistry correctly?",
+   "options": [
+    "Heat transfer starts the Maillard browning reaction",
+    "The bread absorbs light and changes its color",
+    "The toaster sprays a coat of brown sugar onto the bread",
+    "Water in the bread turns brown when it boils away"
+   ],
+   "correct": "Heat transfer starts the Maillard browning reaction",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q20",
+   "text": "A barangay health center with frequent brownouts must keep vaccines cold. Which design BEST combines physics and chemistry?",
+   "options": [
+    "Solar-powered fridge with insulation and frozen gel packs",
+    "An electric fan blowing over an open plastic box of vaccines",
+    "A metal cabinet placed in direct sunlight beside a window",
+    "A cooler filled with warm water to keep the temperature even"
+   ],
+   "correct": "Solar-powered fridge with insulation and frozen gel packs",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Creating"
+  },
+  {
+   "id": "r1-quiz3-01",
+   "text": "Louis Pasteur was trained as a",
+   "options": [
+    "chemist",
+    "lawyer",
+    "sculptor",
+    "ship captain"
+   ],
+   "correct": "chemist",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-02",
+   "text": "The old idea that living things come from non-living matter is called",
+   "options": [
+    "spontaneous generation",
+    "germ theory of disease",
+    "pasteurization",
+    "vaccination"
+   ],
+   "correct": "spontaneous generation",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-03",
+   "text": "In Pasteur's swan-neck flask experiment, the broth stayed clear because",
+   "options": [
+    "dust and microbes were trapped in the curved neck",
+    "the broth was sealed tightly with wax",
+    "the flask had no air inside it at all",
+    "the broth contained a strong poison"
+   ],
+   "correct": "dust and microbes were trapped in the curved neck",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-04",
+   "text": "When Pasteur tilted the flask so broth touched the neck, the broth",
+   "options": [
+    "became cloudy with microbes",
+    "stayed clear forever",
+    "turned into a solid",
+    "changed into yeast crystals"
+   ],
+   "correct": "became cloudy with microbes",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-05",
+   "text": "Germ theory states that many diseases are caused by",
+   "options": [
+    "microorganisms",
+    "bad air from swamps",
+    "imbalanced body fluids",
+    "cold weather alone"
+   ],
+   "correct": "microorganisms",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-06",
+   "text": "A family buys fresh carabao's milk from a farm. Applying Pasteur's work, what should they do first?",
+   "options": [
+    "Heat it to kill harmful microbes",
+    "Freeze it to make it sterile instantly",
+    "Add sugar to kill the bacteria",
+    "Leave it in the sun to dry"
+   ],
+   "correct": "Heat it to kill harmful microbes",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-07",
+   "text": "Why did Pasteur use a flask with an open, curved neck instead of a sealed flask?",
+   "options": [
+    "To let air in while keeping dust and microbes out",
+    "To keep air out so no microbes could form",
+    "To make the broth boil faster",
+    "To let microbes fall into the broth easily"
+   ],
+   "correct": "To let air in while keeping dust and microbes out",
+   "competency": "GENSCI-11-T1-W7-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-08",
+   "text": "The part of a label that lists what makes a product work is the",
+   "options": [
+    "active ingredients",
+    "net content",
+    "brand name",
+    "bar code number"
+   ],
+   "correct": "active ingredients",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-09",
+   "text": "In the Philippines, the agency that registers cosmetics, food and drugs is the",
+   "options": [
+    "FDA",
+    "DTI",
+    "DENR",
+    "DepEd"
+   ],
+   "correct": "FDA",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-10",
+   "text": "The agency that protects consumers from unfair trade and checks product standards is the",
+   "options": [
+    "DTI",
+    "FDA",
+    "DENR",
+    "PAGASA"
+   ],
+   "correct": "DTI",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-11",
+   "text": "The agency that oversees safe disposal of chemicals and protects the environment is the",
+   "options": [
+    "DENR",
+    "DTI",
+    "FDA",
+    "DOST"
+   ],
+   "correct": "DENR",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-12",
+   "text": "Soap removes grease because each soap particle has a",
+   "options": [
+    "water-loving head and an oil-loving tail",
+    "positive charge that repels oil",
+    "strong acid that melts grease",
+    "magnetic tail that pulls dirt away"
+   ],
+   "correct": "water-loving head and an oil-loving tail",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-13",
+   "text": "A muriatic acid bottle says \"Corrosive. Use gloves.\" What should you do when cleaning a toilet with it?",
+   "options": [
+    "Wear gloves and open windows for air",
+    "Mix it with bleach for a stronger effect",
+    "Use bare hands so you can feel the dirt",
+    "Pour it in a drink bottle for easy use"
+   ],
+   "correct": "Wear gloves and open windows for air",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-14",
+   "text": "Two dishwashing liquids cost the same, but only one has an FDA notification number. Which is the better choice?",
+   "options": [
+    "The one with a valid FDA notification number",
+    "The one with the brightest label color",
+    "The one with the longest product name",
+    "The one sold in an unmarked plastic bag"
+   ],
+   "correct": "The one with a valid FDA notification number",
+   "competency": "GENSCI-11-T1-W8-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-15",
+   "text": "In a battery, a redox reaction produces",
+   "options": [
+    "an electric current",
+    "a sound wave",
+    "a magnetic field only",
+    "a beam of light"
+   ],
+   "correct": "an electric current",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-16",
+   "text": "A refrigerator moves heat out because its refrigerant",
+   "options": [
+    "absorbs heat as it evaporates and releases it as it condenses",
+    "creates cold air from nothing inside the coils",
+    "freezes the heat inside the coils of the freezer",
+    "stops all molecular motion in the food it touches"
+   ],
+   "correct": "absorbs heat as it evaporates and releases it as it condenses",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-17",
+   "text": "Heat transfer through direct contact, like a pan on a stove, is",
+   "options": [
+    "conduction",
+    "convection",
+    "radiation",
+    "evaporation"
+   ],
+   "correct": "conduction",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-18",
+   "text": "The browning of meat and bread during cooking is due to the",
+   "options": [
+    "Maillard reaction",
+    "fermentation reaction",
+    "Pascal's principle",
+    "law of reflection"
+   ],
+   "correct": "Maillard reaction",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-19",
+   "text": "A water system pumps river water, lets it settle, filters it and adds chlorine. Which step uses mainly physics?",
+   "options": [
+    "Pumping the water uphill",
+    "Adding chlorine to kill germs",
+    "The chemical reaction of chlorine with water",
+    "The killing of bacteria by disinfectant"
+   ],
+   "correct": "Pumping the water uphill",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz3-20",
+   "text": "A car engine burns fuel and turns the wheels. Which describes the energy changes?",
+   "options": [
+    "Chemical energy → heat → mechanical energy",
+    "Mechanical energy → chemical energy → light",
+    "Light energy → sound → chemical energy",
+    "Electrical energy → nuclear energy → heat"
+   ],
+   "correct": "Chemical energy → heat → mechanical energy",
+   "competency": "GENSCI-11-T1-W9-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

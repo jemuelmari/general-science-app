@@ -1,404 +1,857 @@
 {
-  "title": "Summative Test 1 — Physics Foundations & Machines",
-  "coverage": "Weeks 1–4",
-  "competencies": [
-    "GENSCI-11-T1-W1-C1",
-    "GENSCI-11-T1-W2-C1",
-    "GENSCI-11-T1-W3-C1",
-    "GENSCI-11-T1-W4-C1"
-  ],
-  "items": 30,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "Which branch of science studies matter, energy, motion and force?",
-      "options": [
-        "Physics",
-        "Chemistry",
-        "Biology",
-        "Ecology"
-      ],
-      "correct": "Physics",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q2",
-      "text": "A refrigerator keeps food fresh by moving heat out of its compartment. Which area of life does this MAINLY improve?",
-      "options": [
-        "Household",
-        "Leisure and recreation",
-        "Work productivity",
-        "Transportation only"
-      ],
-      "correct": "Household",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q3",
-      "text": "Seat belts hold passengers in place when a car stops suddenly. Which physics idea explains why they are needed?",
-      "options": [
-        "Inertia keeps the body moving forward",
-        "Gravity pushes the body toward the seat",
-        "Friction makes the car stop more slowly",
-        "Air pressure pulls passengers backward"
-      ],
-      "correct": "Inertia keeps the body moving forward",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "Eyeglasses help a nearsighted student see the board clearly. Which property of light do they use?",
-      "options": [
-        "Refraction of light through a lens",
-        "Reflection of light from a mirror",
-        "Absorption of light by the dark glass",
-        "Emission of light from the frames"
-      ],
-      "correct": "Refraction of light through a lens",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "Which device in a hospital uses magnets and radio waves to make images of the body?",
-      "options": [
-        "MRI scanner",
-        "Stethoscope",
-        "Thermometer",
-        "Blood-pressure cuff"
-      ],
-      "correct": "MRI scanner",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q6",
-      "text": "Why do basketball shoes have rubber soles with deep grooves?",
-      "options": [
-        "To increase friction and prevent slipping",
-        "To reduce friction so players slide faster",
-        "To make the shoes lighter and more stylish",
-        "To absorb sound when the player is running"
-      ],
-      "correct": "To increase friction and prevent slipping",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q7",
-      "text": "A tricycle driver must stop on a wet road. Compared with a dry road, what should he do and why?",
-      "options": [
-        "Brake earlier, since less friction means a longer stop",
-        "Brake later, since the water adds more friction to the tires",
-        "Brake harder at the last second to stop instantly",
-        "Drive faster, since speed reduces sliding on water"
-      ],
-      "correct": "Brake earlier, since less friction means a longer stop",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q8",
-      "text": "A barangay must choose ONE project to improve safety at a busy school crossing. Which choice is BEST supported by physics?",
-      "options": [
-        "Speed humps, since slower cars stop in shorter distances",
-        "Brighter paint on the school gate, so it looks cleaner",
-        "A taller flagpole, so the school is easier for drivers to find",
-        "More trees by the road, so drivers feel cooler"
-      ],
-      "correct": "Speed humps, since slower cars stop in shorter distances",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q9",
-      "text": "What is the SI unit of angular displacement?",
-      "options": [
-        "Radian",
-        "Meter",
-        "Second",
-        "Newton"
-      ],
-      "correct": "Radian",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q10",
-      "text": "Which is an example of PURELY translational motion?",
-      "options": [
-        "A box sliding straight across a floor",
-        "A ceiling fan spinning in place",
-        "A wheel rolling down a long, steep ramp",
-        "A merry-go-round turning"
-      ],
-      "correct": "A box sliding straight across a floor",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q11",
-      "text": "A wheel rolls along the road without slipping. Which motion does it have?",
-      "options": [
-        "Both translational and rotational",
-        "Translational motion only",
-        "Rotational motion only",
-        "Neither, since all its forces are balanced"
-      ],
-      "correct": "Both translational and rotational",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "Which equation relates linear speed v to angular velocity ω?",
-      "options": [
-        "v = r × ω",
-        "v = ω ÷ r",
-        "v = r ÷ ω",
-        "v = r + ω"
-      ],
-      "correct": "v = r × ω",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q13",
-      "text": "Two children sit on a turning merry-go-round, one near the edge and one near the center. What do they have in common?",
-      "options": [
-        "The same angular velocity",
-        "The same linear speed",
-        "The same distance traveled",
-        "The same centripetal path"
-      ],
-      "correct": "The same angular velocity",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "How many radians are in one complete revolution?",
-      "options": [
-        "2π radians",
-        "π radians",
-        "π/2 radians",
-        "360 radians"
-      ],
-      "correct": "2π radians",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q15",
-      "text": "A bicycle wheel of radius 0.35 m turns at 10 rad/s. What is the bicycle's speed?",
-      "options": [
-        "3.5 m/s",
-        "0.035 m/s",
-        "28.6 m/s",
-        "35 m/s"
-      ],
-      "correct": "3.5 m/s",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q16",
-      "text": "A fan blade spins at a constant ω. Point X is 10 cm from the center; point Y is 30 cm. Which comparison is correct?",
-      "options": [
-        "Y moves 3 times as fast as X",
-        "X moves 3 times as fast as Y",
-        "X and Y move at the same speed",
-        "Y has 3 times the angular velocity"
-      ],
-      "correct": "Y moves 3 times as fast as X",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q17",
-      "text": "What is torque?",
-      "options": [
-        "The turning effect of a force",
-        "The weight of an object",
-        "The speed of a rotating body",
-        "The energy stored in a spring"
-      ],
-      "correct": "The turning effect of a force",
-      "competency": "GENSCI-11-T1-W3-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q18",
-      "text": "Why is a door handle placed far from the hinges?",
-      "options": [
-        "A longer lever arm gives more torque",
-        "It looks better near the door edge",
-        "It makes the whole door lighter to carry",
-        "It keeps the hinges from rusting"
-      ],
-      "correct": "A longer lever arm gives more torque",
-      "competency": "GENSCI-11-T1-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q19",
-      "text": "Which of these is a COMPOUND machine?",
-      "options": [
-        "Bicycle",
-        "Ramp",
-        "Wedge",
-        "Single fixed pulley"
-      ],
-      "correct": "Bicycle",
-      "competency": "GENSCI-11-T1-W3-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q20",
-      "text": "Why is no real machine 100% efficient?",
-      "options": [
-        "Some input energy is lost as heat from friction",
-        "Machines create new energy while working",
-        "Output work is always much greater than the input work",
-        "Machines run on force, not on energy"
-      ],
-      "correct": "Some input energy is lost as heat from friction",
-      "competency": "GENSCI-11-T1-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q21",
-      "text": "A worker uses a lever to lift a 600 N rock with a 150 N push. What is the mechanical advantage?",
-      "options": [
-        "4",
-        "0.25",
-        "450",
-        "750"
-      ],
-      "correct": "4",
-      "competency": "GENSCI-11-T1-W3-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q22",
-      "text": "Two wrenches loosen the same bolt. Wrench P is 20 cm long; wrench Q is 40 cm. With the same push at the handle end, what happens?",
-      "options": [
-        "Q gives twice the torque of P",
-        "P gives twice the torque of Q",
-        "Both give exactly equal torque",
-        "Q gives half the torque of P"
-      ],
-      "correct": "Q gives twice the torque of P",
-      "competency": "GENSCI-11-T1-W3-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q23",
-      "text": "Students must design a machine to lift a 20 kg sack of rice onto a truck with the least effort. Which design is BEST?",
-      "options": [
-        "A long ramp with a cart on oiled wheels",
-        "A short, steep ramp with no wheels at all",
-        "A single fixed pulley with a thin rope",
-        "A short lever with the pivot near the effort"
-      ],
-      "correct": "A long ramp with a cart on oiled wheels",
-      "competency": "GENSCI-11-T1-W3-C1",
-      "bloomLevel": "Creating"
-    },
-    {
-      "id": "q24",
-      "text": "What does Pascal's principle state?",
-      "options": [
-        "Pressure on an enclosed fluid is transmitted equally",
-        "Fluids always flow from a small pipe to a much larger pipe",
-        "Pressure in a fluid is greatest at the surface",
-        "Liquids can be squeezed into a smaller volume"
-      ],
-      "correct": "Pressure on an enclosed fluid is transmitted equally",
-      "competency": "GENSCI-11-T1-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q25",
-      "text": "Why does a hydraulic jack use oil rather than air?",
-      "options": [
-        "Liquids are nearly incompressible",
-        "Oil is lighter than air",
-        "Air is too expensive to use in a jack",
-        "Oil makes the jack much colder"
-      ],
-      "correct": "Liquids are nearly incompressible",
-      "competency": "GENSCI-11-T1-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q26",
-      "text": "Pressure is defined as which quantity?",
-      "options": [
-        "Force divided by area",
-        "Area divided by force",
-        "Force multiplied by area",
-        "Mass divided by volume"
-      ],
-      "correct": "Force divided by area",
-      "competency": "GENSCI-11-T1-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q27",
-      "text": "Why does a sharp knife cut better than a dull one with the same push?",
-      "options": [
-        "Smaller area gives greater pressure",
-        "A sharp blade is heavier than a dull one",
-        "A dull blade has less force per push",
-        "Smaller area gives smaller pressure"
-      ],
-      "correct": "Smaller area gives greater pressure",
-      "competency": "GENSCI-11-T1-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q28",
-      "text": "In a hydraulic lift, how does the large piston produce a large output force?",
-      "options": [
-        "Same pressure acts on a larger area",
-        "It pushes the oil faster than the small piston",
-        "It has a higher pressure than the small piston",
-        "It adds extra fluid from a hidden reservoir"
-      ],
-      "correct": "Same pressure acts on a larger area",
-      "competency": "GENSCI-11-T1-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q29",
-      "text": "A hydraulic press has a small piston of 0.01 m² and a large piston of 0.50 m². A 200 N force is applied. What is the output force?",
-      "options": [
-        "10,000 N",
-        "4 N",
-        "100 N",
-        "40,000 N"
-      ],
-      "correct": "10,000 N",
-      "competency": "GENSCI-11-T1-W4-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q30",
-      "text": "A car mechanic wants a jack that lifts a car with less effort. Which change helps MOST?",
-      "options": [
-        "Make the output piston's area much larger",
-        "Make both pistons exactly the same size",
-        "Replace the oil with air for a lighter jack",
-        "Make the output piston's area much smaller"
-      ],
-      "correct": "Make the output piston's area much larger",
-      "competency": "GENSCI-11-T1-W4-C1",
-      "bloomLevel": "Analyzing"
-    }
-  ]
+ "title": "Summative Test 1 — Physics Foundations & Machines",
+ "coverage": "Weeks 1–4",
+ "competencies": [
+  "GENSCI-11-T1-W1-C1",
+  "GENSCI-11-T1-W2-C1",
+  "GENSCI-11-T1-W3-C1",
+  "GENSCI-11-T1-W4-C1"
+ ],
+ "items": 30,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which branch of science studies matter, energy, motion and force?",
+   "options": [
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Ecology"
+   ],
+   "correct": "Physics",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q2",
+   "text": "A refrigerator keeps food fresh by moving heat out of its compartment. Which area of life does this MAINLY improve?",
+   "options": [
+    "Household",
+    "Leisure and recreation",
+    "Work productivity",
+    "Transportation only"
+   ],
+   "correct": "Household",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q3",
+   "text": "Seat belts hold passengers in place when a car stops suddenly. Which physics idea explains why they are needed?",
+   "options": [
+    "Inertia keeps the body moving forward",
+    "Gravity pushes the body toward the seat",
+    "Friction makes the car stop more slowly",
+    "Air pressure pulls passengers backward"
+   ],
+   "correct": "Inertia keeps the body moving forward",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "Eyeglasses help a nearsighted student see the board clearly. Which property of light do they use?",
+   "options": [
+    "Refraction of light through a lens",
+    "Reflection of light from a mirror",
+    "Absorption of light by the dark glass",
+    "Emission of light from the frames"
+   ],
+   "correct": "Refraction of light through a lens",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "Which device in a hospital uses magnets and radio waves to make images of the body?",
+   "options": [
+    "MRI scanner",
+    "Stethoscope",
+    "Thermometer",
+    "Blood-pressure cuff"
+   ],
+   "correct": "MRI scanner",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q6",
+   "text": "Why do basketball shoes have rubber soles with deep grooves?",
+   "options": [
+    "To increase friction and prevent slipping",
+    "To reduce friction so players slide faster",
+    "To make the shoes lighter and more stylish",
+    "To absorb sound when the player is running"
+   ],
+   "correct": "To increase friction and prevent slipping",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q7",
+   "text": "A tricycle driver must stop on a wet road. Compared with a dry road, what should he do and why?",
+   "options": [
+    "Brake earlier, since less friction means a longer stop",
+    "Brake later, since the water adds more friction to the tires",
+    "Brake harder at the last second to stop instantly",
+    "Drive faster, since speed reduces sliding on water"
+   ],
+   "correct": "Brake earlier, since less friction means a longer stop",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q8",
+   "text": "A barangay must choose ONE project to improve safety at a busy school crossing. Which choice is BEST supported by physics?",
+   "options": [
+    "Speed humps, since slower cars stop in shorter distances",
+    "Brighter paint on the school gate, so it looks cleaner",
+    "A taller flagpole, so the school is easier for drivers to find",
+    "More trees by the road, so drivers feel cooler"
+   ],
+   "correct": "Speed humps, since slower cars stop in shorter distances",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q9",
+   "text": "What is the SI unit of angular displacement?",
+   "options": [
+    "Radian",
+    "Meter",
+    "Second",
+    "Newton"
+   ],
+   "correct": "Radian",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q10",
+   "text": "Which is an example of PURELY translational motion?",
+   "options": [
+    "A box sliding straight across a floor",
+    "A ceiling fan spinning in place",
+    "A wheel rolling down a long, steep ramp",
+    "A merry-go-round turning"
+   ],
+   "correct": "A box sliding straight across a floor",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q11",
+   "text": "A wheel rolls along the road without slipping. Which motion does it have?",
+   "options": [
+    "Both translational and rotational",
+    "Translational motion only",
+    "Rotational motion only",
+    "Neither, since all its forces are balanced"
+   ],
+   "correct": "Both translational and rotational",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "Which equation relates linear speed v to angular velocity ω?",
+   "options": [
+    "v = r × ω",
+    "v = ω ÷ r",
+    "v = r ÷ ω",
+    "v = r + ω"
+   ],
+   "correct": "v = r × ω",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q13",
+   "text": "Two children sit on a turning merry-go-round, one near the edge and one near the center. What do they have in common?",
+   "options": [
+    "The same angular velocity",
+    "The same linear speed",
+    "The same distance traveled",
+    "The same centripetal path"
+   ],
+   "correct": "The same angular velocity",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "How many radians are in one complete revolution?",
+   "options": [
+    "2π radians",
+    "π radians",
+    "π/2 radians",
+    "360 radians"
+   ],
+   "correct": "2π radians",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q15",
+   "text": "A bicycle wheel of radius 0.35 m turns at 10 rad/s. What is the bicycle's speed?",
+   "options": [
+    "3.5 m/s",
+    "0.035 m/s",
+    "28.6 m/s",
+    "35 m/s"
+   ],
+   "correct": "3.5 m/s",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q16",
+   "text": "A fan blade spins at a constant ω. Point X is 10 cm from the center; point Y is 30 cm. Which comparison is correct?",
+   "options": [
+    "Y moves 3 times as fast as X",
+    "X moves 3 times as fast as Y",
+    "X and Y move at the same speed",
+    "Y has 3 times the angular velocity"
+   ],
+   "correct": "Y moves 3 times as fast as X",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q17",
+   "text": "What is torque?",
+   "options": [
+    "The turning effect of a force",
+    "The weight of an object",
+    "The speed of a rotating body",
+    "The energy stored in a spring"
+   ],
+   "correct": "The turning effect of a force",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q18",
+   "text": "Why is a door handle placed far from the hinges?",
+   "options": [
+    "A longer lever arm gives more torque",
+    "It looks better near the door edge",
+    "It makes the whole door lighter to carry",
+    "It keeps the hinges from rusting"
+   ],
+   "correct": "A longer lever arm gives more torque",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q19",
+   "text": "Which of these is a COMPOUND machine?",
+   "options": [
+    "Bicycle",
+    "Ramp",
+    "Wedge",
+    "Single fixed pulley"
+   ],
+   "correct": "Bicycle",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q20",
+   "text": "Why is no real machine 100% efficient?",
+   "options": [
+    "Some input energy is lost as heat from friction",
+    "Machines create new energy while working",
+    "Output work is always much greater than the input work",
+    "Machines run on force, not on energy"
+   ],
+   "correct": "Some input energy is lost as heat from friction",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q21",
+   "text": "A worker uses a lever to lift a 600 N rock with a 150 N push. What is the mechanical advantage?",
+   "options": [
+    "4",
+    "0.25",
+    "450",
+    "750"
+   ],
+   "correct": "4",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q22",
+   "text": "Two wrenches loosen the same bolt. Wrench P is 20 cm long; wrench Q is 40 cm. With the same push at the handle end, what happens?",
+   "options": [
+    "Q gives twice the torque of P",
+    "P gives twice the torque of Q",
+    "Both give exactly equal torque",
+    "Q gives half the torque of P"
+   ],
+   "correct": "Q gives twice the torque of P",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q23",
+   "text": "Students must design a machine to lift a 20 kg sack of rice onto a truck with the least effort. Which design is BEST?",
+   "options": [
+    "A long ramp with a cart on oiled wheels",
+    "A short, steep ramp with no wheels at all",
+    "A single fixed pulley with a thin rope",
+    "A short lever with the pivot near the effort"
+   ],
+   "correct": "A long ramp with a cart on oiled wheels",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Creating"
+  },
+  {
+   "id": "q24",
+   "text": "What does Pascal's principle state?",
+   "options": [
+    "Pressure on an enclosed fluid is transmitted equally",
+    "Fluids always flow from a small pipe to a much larger pipe",
+    "Pressure in a fluid is greatest at the surface",
+    "Liquids can be squeezed into a smaller volume"
+   ],
+   "correct": "Pressure on an enclosed fluid is transmitted equally",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q25",
+   "text": "Why does a hydraulic jack use oil rather than air?",
+   "options": [
+    "Liquids are nearly incompressible",
+    "Oil is lighter than air",
+    "Air is too expensive to use in a jack",
+    "Oil makes the jack much colder"
+   ],
+   "correct": "Liquids are nearly incompressible",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q26",
+   "text": "Pressure is defined as which quantity?",
+   "options": [
+    "Force divided by area",
+    "Area divided by force",
+    "Force multiplied by area",
+    "Mass divided by volume"
+   ],
+   "correct": "Force divided by area",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q27",
+   "text": "Why does a sharp knife cut better than a dull one with the same push?",
+   "options": [
+    "Smaller area gives greater pressure",
+    "A sharp blade is heavier than a dull one",
+    "A dull blade has less force per push",
+    "Smaller area gives smaller pressure"
+   ],
+   "correct": "Smaller area gives greater pressure",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q28",
+   "text": "In a hydraulic lift, how does the large piston produce a large output force?",
+   "options": [
+    "Same pressure acts on a larger area",
+    "It pushes the oil faster than the small piston",
+    "It has a higher pressure than the small piston",
+    "It adds extra fluid from a hidden reservoir"
+   ],
+   "correct": "Same pressure acts on a larger area",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q29",
+   "text": "A hydraulic press has a small piston of 0.01 m² and a large piston of 0.50 m². A 200 N force is applied. What is the output force?",
+   "options": [
+    "10,000 N",
+    "4 N",
+    "100 N",
+    "40,000 N"
+   ],
+   "correct": "10,000 N",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q30",
+   "text": "A car mechanic wants a jack that lifts a car with less effort. Which change helps MOST?",
+   "options": [
+    "Make the output piston's area much larger",
+    "Make both pistons exactly the same size",
+    "Replace the oil with air for a lighter jack",
+    "Make the output piston's area much smaller"
+   ],
+   "correct": "Make the output piston's area much larger",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "r1-st1-01",
+   "text": "A wheelbarrow makes carrying sand easier because it",
+   "options": [
+    "lets a small effort lift a heavy load",
+    "removes the weight of the sand entirely",
+    "makes each grain of sand lighter to carry",
+    "changes the sand into a lighter material"
+   ],
+   "correct": "lets a small effort lift a heavy load",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-02",
+   "text": "Torque is computed as",
+   "options": [
+    "force × lever arm",
+    "mass × acceleration",
+    "distance ÷ time",
+    "work ÷ time"
+   ],
+   "correct": "force × lever arm",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-03",
+   "text": "A ramp helps a worker load a drum onto a truck because it",
+   "options": [
+    "trades a longer distance for a smaller force",
+    "reduces the total work needed to almost zero",
+    "increases the force the worker has to apply",
+    "makes the drum lose part of its own mass"
+   ],
+   "correct": "trades a longer distance for a smaller force",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-04",
+   "text": "Radio and TV signals reach homes far away because they travel as",
+   "options": [
+    "electromagnetic waves",
+    "sound waves in air",
+    "water waves in pipes",
+    "vibrations in wires only"
+   ],
+   "correct": "electromagnetic waves",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-05",
+   "text": "A nurse uses a thermometer, a stethoscope and an X-ray machine. Which physics idea do all three use?",
+   "options": [
+    "They measure or detect energy and waves",
+    "They all produce heat to treat illness",
+    "They all slow down the patient's motion",
+    "They all increase friction on the skin"
+   ],
+   "correct": "They measure or detect energy and waves",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-06",
+   "text": "A worker must lift a 600 N load using a lever. Which setup needs the least effort?",
+   "options": [
+    "Long effort arm and short load arm",
+    "Short effort arm and long load arm",
+    "Equal effort arm and load arm",
+    "No lever, lifting straight up"
+   ],
+   "correct": "Long effort arm and short load arm",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-07",
+   "text": "Which statement best explains why understanding physics makes using appliances safer?",
+   "options": [
+    "It helps us predict how devices behave and avoid hazards",
+    "It lets us repair any appliance without tools",
+    "It makes all appliances use less electricity",
+    "It removes the need to read appliance labels"
+   ],
+   "correct": "It helps us predict how devices behave and avoid hazards",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-08",
+   "text": "A swimmer floats more easily in the sea than in a pool. Which physics idea best explains this?",
+   "options": [
+    "Seawater is denser, so it gives a greater upward push",
+    "Seawater is warmer, so it makes the body lighter",
+    "Pool water has more waves that pull the swimmer",
+    "Sea air pushes harder on the swimmer's back"
+   ],
+   "correct": "Seawater is denser, so it gives a greater upward push",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-09",
+   "text": "Angular velocity (ω) is measured in",
+   "options": [
+    "rad/s",
+    "m/s",
+    "rad/s²",
+    "N·m"
+   ],
+   "correct": "rad/s",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-10",
+   "text": "The quantity that links linear speed to angular speed is the",
+   "options": [
+    "radius",
+    "mass",
+    "period of time",
+    "force applied"
+   ],
+   "correct": "radius",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-11",
+   "text": "The formula that connects linear speed v and angular speed ω is",
+   "options": [
+    "v = r × ω",
+    "v = ω ÷ r",
+    "v = r + ω",
+    "v = ω²r"
+   ],
+   "correct": "v = r × ω",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-12",
+   "text": "A child on the outer edge of a merry-go-round moves faster than a child near the center because the outer child",
+   "options": [
+    "is at a larger radius",
+    "has a bigger angular speed",
+    "has a smaller mass",
+    "turns fewer times"
+   ],
+   "correct": "is at a larger radius",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-13",
+   "text": "Earth spinning once each day on its axis is an example of",
+   "options": [
+    "rotation",
+    "revolution",
+    "translation",
+    "vibration"
+   ],
+   "correct": "rotation",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-14",
+   "text": "Earth moving around the Sun once each year is called",
+   "options": [
+    "revolution",
+    "rotation",
+    "vibration",
+    "oscillation"
+   ],
+   "correct": "revolution",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-15",
+   "text": "Two points are on the same spinning disk, one at 5 cm and one at 10 cm from the center. Which is true?",
+   "options": [
+    "Same angular speed; the outer point has twice the linear speed",
+    "Same linear speed; the outer point has twice the angular speed",
+    "The inner point has more angular speed and more linear speed",
+    "Both have the same angular speed and the same linear speed"
+   ],
+   "correct": "Same angular speed; the outer point has twice the linear speed",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-16",
+   "text": "A cyclist wants to go faster on a flat road with the same pedaling rate. Which change works best?",
+   "options": [
+    "Use a larger front gear and a smaller rear gear",
+    "Use a smaller front gear and a larger rear gear",
+    "Use smaller wheels with the same gears",
+    "Let some air out of the tires for grip"
+   ],
+   "correct": "Use a larger front gear and a smaller rear gear",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-17",
+   "text": "A machine that is made of two or more simple machines is a",
+   "options": [
+    "compound machine",
+    "simple machine",
+    "perpetual machine",
+    "frictionless machine"
+   ],
+   "correct": "compound machine",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-18",
+   "text": "Mechanical advantage (MA) is computed as",
+   "options": [
+    "output force ÷ input force",
+    "input force ÷ output force",
+    "output work × input work",
+    "force × time"
+   ],
+   "correct": "output force ÷ input force",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-19",
+   "text": "Efficiency of a machine is",
+   "options": [
+    "(output work ÷ input work) × 100%",
+    "(input work ÷ output work) × 100%",
+    "output force − input force",
+    "input work + output work"
+   ],
+   "correct": "(output work ÷ input work) × 100%",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-20",
+   "text": "No real machine is 100% efficient because some input energy is",
+   "options": [
+    "lost to friction as heat",
+    "stored inside the load forever",
+    "changed into more input work",
+    "destroyed completely by the machine"
+   ],
+   "correct": "lost to friction as heat",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-21",
+   "text": "Oiling the axle of a pulley raises its efficiency because it",
+   "options": [
+    "reduces friction",
+    "increases the load",
+    "adds more input work",
+    "makes the rope longer"
+   ],
+   "correct": "reduces friction",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-22",
+   "text": "A screwdriver turning a screw is an example of a",
+   "options": [
+    "wheel and axle",
+    "first-class lever",
+    "single pulley",
+    "wedge and screw"
+   ],
+   "correct": "wheel and axle",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-23",
+   "text": "A machine gives 400 J of useful output from 500 J of input. What is its efficiency?",
+   "options": [
+    "80%",
+    "125%",
+    "100 J",
+    "20%"
+   ],
+   "correct": "80%",
+   "competency": "GENSCI-11-T1-W3-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-24",
+   "text": "Pressure is defined as",
+   "options": [
+    "force ÷ area",
+    "area ÷ force",
+    "force × area",
+    "mass × volume"
+   ],
+   "correct": "force ÷ area",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-25",
+   "text": "Pascal's principle says pressure in a closed fluid is",
+   "options": [
+    "transmitted equally to every part",
+    "strongest at the top of the fluid",
+    "lost as the fluid moves",
+    "only felt at the bottom"
+   ],
+   "correct": "transmitted equally to every part",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-26",
+   "text": "Hydraulic systems use liquids because liquids are nearly",
+   "options": [
+    "incompressible",
+    "very light in weight",
+    "easy to color",
+    "free of all friction"
+   ],
+   "correct": "incompressible",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-27",
+   "text": "In a hydraulic jack, the large piston gives",
+   "options": [
+    "a bigger force over a shorter distance",
+    "a smaller force over a longer distance",
+    "the same force at the same distance",
+    "no force unless air is added"
+   ],
+   "correct": "a bigger force over a shorter distance",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-28",
+   "text": "Electrical energy used at home is billed in",
+   "options": [
+    "kilowatt-hours (kWh)",
+    "newtons (N) per hour",
+    "pascals (Pa) per day",
+    "meters per second (m/s)"
+   ],
+   "correct": "kilowatt-hours (kWh)",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-29",
+   "text": "A 2 kW air conditioner runs for 3 hours. How much energy does it use?",
+   "options": [
+    "6 kWh",
+    "5 kWh",
+    "0.67 kWh",
+    "1.5 kWh"
+   ],
+   "correct": "6 kWh",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-st1-30",
+   "text": "A small piston (area 10 cm²) gets 100 N. What force acts on a 200 cm² piston in the same system?",
+   "options": [
+    "2,000 N",
+    "20 N",
+    "100 N",
+    "5,000 N"
+   ],
+   "correct": "2,000 N",
+   "competency": "GENSCI-11-T1-W4-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20",
+  "q21",
+  "q22",
+  "q23",
+  "q24",
+  "q25",
+  "q26",
+  "q27",
+  "q28",
+  "q29",
+  "q30"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

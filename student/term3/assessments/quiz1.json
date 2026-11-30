@@ -1,272 +1,575 @@
 {
-  "title": "Quiz 1 — Earth's Uniqueness & Greenhouse Effect",
-  "coverage": "Weeks 1–2",
-  "competencies": [
-    "GENSCI-11-T3-W1-C1",
-    "GENSCI-11-T3-W2-C1"
-  ],
-  "items": 20,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "What are the two most abundant gases in Earth's atmosphere?",
-      "options": [
-        "Nitrogen and oxygen",
-        "Oxygen and carbon dioxide",
-        "Hydrogen and helium gas",
-        "Carbon dioxide and methane"
-      ],
-      "correct": "Nitrogen and oxygen",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q2",
-      "text": "Which layer of gas absorbs most of the Sun's harmful ultraviolet radiation?",
-      "options": [
-        "Ozone layer",
-        "Ionosphere",
-        "Troposphere",
-        "Cloud layer"
-      ],
-      "correct": "Ozone layer",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q3",
-      "text": "Why is Earth's distance from the Sun important for life?",
-      "options": [
-        "It keeps water liquid on the surface",
-        "It makes Earth spin faster each day",
-        "It gives Earth a very thick atmosphere",
-        "It keeps all of Earth's water frozen solid"
-      ],
-      "correct": "It keeps water liquid on the surface",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "What does Earth's magnetic field protect us from?",
-      "options": [
-        "Charged particles of the solar wind",
-        "Meteors and small falling asteroids",
-        "Visible light coming from the Sun",
-        "Strong winds during the typhoons"
-      ],
-      "correct": "Charged particles of the solar wind",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "Why can Mercury NOT support liquid water even though it gets lots of sunlight?",
-      "options": [
-        "It has almost no atmosphere to hold heat or water",
-        "It is the planet farthest from the Sun in the system",
-        "It has a thick ice shell that blocks all sunlight",
-        "It has too many oceans and is too wet for life"
-      ],
-      "correct": "It has almost no atmosphere to hold heat or water",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "Which property of water keeps coastal climates mild?",
-      "options": [
-        "It heats and cools slowly",
-        "It freezes at a high temperature",
-        "It reflects all sunlight away",
-        "It dissolves salt from rocks"
-      ],
-      "correct": "It heats and cools slowly",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q7",
-      "text": "Which planet is the hottest in the Solar System?",
-      "options": [
-        "Venus",
-        "Mercury",
-        "Mars",
-        "Jupiter"
-      ],
-      "correct": "Venus",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q8",
-      "text": "Scientists find a planet in its star's habitable zone with a thick atmosphere and liquid water. Which next step is MOST useful for judging if life is possible?",
-      "options": [
-        "Check for energy sources and life-friendly chemistry",
-        "Measure how many moons orbit the planet during each year",
-        "Count how many stars are visible in its night sky",
-        "Find out the color of the planet seen from far away"
-      ],
-      "correct": "Check for energy sources and life-friendly chemistry",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q9",
-      "text": "Venus is closer to the Sun than Earth, and Mercury is closer still, yet Venus is hotter than Mercury. What does this show?",
-      "options": [
-        "Atmosphere can matter more than distance for temperature",
-        "Distance from the Sun is the only factor that ever matters",
-        "Planets closer to the Sun are always the coolest ones",
-        "Mercury must have a thicker atmosphere than Venus"
-      ],
-      "correct": "Atmosphere can matter more than distance for temperature",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q10",
-      "text": "A student claims, \"Mars could easily support humans today because it once had rivers.\" Which judgment is BEST?",
-      "options": [
-        "Weak — Mars today is too cold, thin-aired and unprotected",
-        "Strong — any planet with past rivers can support humans now",
-        "Strong — Mars has the same atmosphere as Earth now",
-        "Weak — because Mars has never had any water at all"
-      ],
-      "correct": "Weak — Mars today is too cold, thin-aired and unprotected",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q11",
-      "text": "What kind of radiation does Earth's surface give off as heat?",
-      "options": [
-        "Infrared",
-        "Ultraviolet",
-        "X-rays",
-        "Radio waves"
-      ],
-      "correct": "Infrared",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "Which gas is the main driver of recent human-caused warming?",
-      "options": [
-        "Carbon dioxide",
-        "Oxygen gas",
-        "Nitrogen gas",
-        "Argon gas (Ar)"
-      ],
-      "correct": "Carbon dioxide",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q13",
-      "text": "What is albedo?",
-      "options": [
-        "The share of sunlight a surface reflects",
-        "The heat stored deep in the oceans",
-        "The amount of rain falling on land per year",
-        "The speed of winds in the atmosphere"
-      ],
-      "correct": "The share of sunlight a surface reflects",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "Without the natural greenhouse effect, Earth's average temperature would be about…",
-      "options": [
-        "−18 °C",
-        "+15 °C",
-        "33 °C",
-        "0 °C"
-      ],
-      "correct": "−18 °C",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "Which human activity releases methane?",
-      "options": [
-        "Livestock and flooded rice fields",
-        "Using solar panels on all the rooftops",
-        "Planting mangroves on the coast",
-        "Riding bicycles to school daily"
-      ],
-      "correct": "Livestock and flooded rice fields",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q16",
-      "text": "How is the ENHANCED greenhouse effect different from the natural one?",
-      "options": [
-        "It is extra warming from human-added gases",
-        "It is the cooling caused by more clouds",
-        "It only happens on other planets today, not Earth",
-        "It is caused by the ozone layer thinning"
-      ],
-      "correct": "It is extra warming from human-added gases",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q17",
-      "text": "Why does melting sea ice speed up warming?",
-      "options": [
-        "Dark water absorbs more sunlight than ice",
-        "Melting ice releases large amounts of heat",
-        "Ice water adds carbon dioxide to the air",
-        "Melting ice makes the Sun shine brighter"
-      ],
-      "correct": "Dark water absorbs more sunlight than ice",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "A town replaces 1,000 old aircons with efficient inverter units. How does this reduce warming?",
-      "options": [
-        "Less electricity used means less CO₂ from power plants",
-        "Inverter aircons remove CO₂ directly from the outside air",
-        "Efficient aircons make the room's air denser and colder",
-        "Inverter aircons block sunlight from entering the houses"
-      ],
-      "correct": "Less electricity used means less CO₂ from power plants",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q19",
-      "text": "Graphs show atmospheric CO₂ and global temperature both rising since 1900. Which conclusion is BEST supported by greenhouse science?",
-      "options": [
-        "More CO₂ traps more heat, adding to the warming",
-        "Higher temperatures are caused by a much brighter Moon",
-        "CO₂ has no connection to temperature at all",
-        "Warming is caused only by more sunlight reflection"
-      ],
-      "correct": "More CO₂ traps more heat, adding to the warming",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q20",
-      "text": "Why does the Philippines feel strong climate impacts even though it emits only a small share of global CO₂?",
-      "options": [
-        "Greenhouse gases mix globally, warming the whole planet",
-        "The country's own emissions stay above its own islands only",
-        "Typhoons are caused only by local emissions",
-        "Climate change affects only the countries that emit"
-      ],
-      "correct": "Greenhouse gases mix globally, warming the whole planet",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Analyzing"
-    }
-  ]
+ "title": "Quiz 1 — Earth's Uniqueness & Greenhouse Effect",
+ "coverage": "Weeks 1–2",
+ "competencies": [
+  "GENSCI-11-T3-W1-C1",
+  "GENSCI-11-T3-W2-C1"
+ ],
+ "items": 20,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "What are the two most abundant gases in Earth's atmosphere?",
+   "options": [
+    "Nitrogen and oxygen",
+    "Oxygen and carbon dioxide",
+    "Hydrogen and helium gas",
+    "Carbon dioxide and methane"
+   ],
+   "correct": "Nitrogen and oxygen",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q2",
+   "text": "Which layer of gas absorbs most of the Sun's harmful ultraviolet radiation?",
+   "options": [
+    "Ozone layer",
+    "Ionosphere",
+    "Troposphere",
+    "Cloud layer"
+   ],
+   "correct": "Ozone layer",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q3",
+   "text": "Why is Earth's distance from the Sun important for life?",
+   "options": [
+    "It keeps water liquid on the surface",
+    "It makes Earth spin faster each day",
+    "It gives Earth a very thick atmosphere",
+    "It keeps all of Earth's water frozen solid"
+   ],
+   "correct": "It keeps water liquid on the surface",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "What does Earth's magnetic field protect us from?",
+   "options": [
+    "Charged particles of the solar wind",
+    "Meteors and small falling asteroids",
+    "Visible light coming from the Sun",
+    "Strong winds during the typhoons"
+   ],
+   "correct": "Charged particles of the solar wind",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "Why can Mercury NOT support liquid water even though it gets lots of sunlight?",
+   "options": [
+    "It has almost no atmosphere to hold heat or water",
+    "It is the planet farthest from the Sun in the system",
+    "It has a thick ice shell that blocks all sunlight",
+    "It has too many oceans and is too wet for life"
+   ],
+   "correct": "It has almost no atmosphere to hold heat or water",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "Which property of water keeps coastal climates mild?",
+   "options": [
+    "It heats and cools slowly",
+    "It freezes at a high temperature",
+    "It reflects all sunlight away",
+    "It dissolves salt from rocks"
+   ],
+   "correct": "It heats and cools slowly",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q7",
+   "text": "Which planet is the hottest in the Solar System?",
+   "options": [
+    "Venus",
+    "Mercury",
+    "Mars",
+    "Jupiter"
+   ],
+   "correct": "Venus",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q8",
+   "text": "Scientists find a planet in its star's habitable zone with a thick atmosphere and liquid water. Which next step is MOST useful for judging if life is possible?",
+   "options": [
+    "Check for energy sources and life-friendly chemistry",
+    "Measure how many moons orbit the planet during each year",
+    "Count how many stars are visible in its night sky",
+    "Find out the color of the planet seen from far away"
+   ],
+   "correct": "Check for energy sources and life-friendly chemistry",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q9",
+   "text": "Venus is closer to the Sun than Earth, and Mercury is closer still, yet Venus is hotter than Mercury. What does this show?",
+   "options": [
+    "Atmosphere can matter more than distance for temperature",
+    "Distance from the Sun is the only factor that ever matters",
+    "Planets closer to the Sun are always the coolest ones",
+    "Mercury must have a thicker atmosphere than Venus"
+   ],
+   "correct": "Atmosphere can matter more than distance for temperature",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q10",
+   "text": "A student claims, \"Mars could easily support humans today because it once had rivers.\" Which judgment is BEST?",
+   "options": [
+    "Weak — Mars today is too cold, thin-aired and unprotected",
+    "Strong — any planet with past rivers can support humans now",
+    "Strong — Mars has the same atmosphere as Earth now",
+    "Weak — because Mars has never had any water at all"
+   ],
+   "correct": "Weak — Mars today is too cold, thin-aired and unprotected",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q11",
+   "text": "What kind of radiation does Earth's surface give off as heat?",
+   "options": [
+    "Infrared",
+    "Ultraviolet",
+    "X-rays",
+    "Radio waves"
+   ],
+   "correct": "Infrared",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "Which gas is the main driver of recent human-caused warming?",
+   "options": [
+    "Carbon dioxide",
+    "Oxygen gas",
+    "Nitrogen gas",
+    "Argon gas (Ar)"
+   ],
+   "correct": "Carbon dioxide",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q13",
+   "text": "What is albedo?",
+   "options": [
+    "The share of sunlight a surface reflects",
+    "The heat stored deep in the oceans",
+    "The amount of rain falling on land per year",
+    "The speed of winds in the atmosphere"
+   ],
+   "correct": "The share of sunlight a surface reflects",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "Without the natural greenhouse effect, Earth's average temperature would be about…",
+   "options": [
+    "−18 °C",
+    "+15 °C",
+    "33 °C",
+    "0 °C"
+   ],
+   "correct": "−18 °C",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "Which human activity releases methane?",
+   "options": [
+    "Livestock and flooded rice fields",
+    "Using solar panels on all the rooftops",
+    "Planting mangroves on the coast",
+    "Riding bicycles to school daily"
+   ],
+   "correct": "Livestock and flooded rice fields",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q16",
+   "text": "How is the ENHANCED greenhouse effect different from the natural one?",
+   "options": [
+    "It is extra warming from human-added gases",
+    "It is the cooling caused by more clouds",
+    "It only happens on other planets today, not Earth",
+    "It is caused by the ozone layer thinning"
+   ],
+   "correct": "It is extra warming from human-added gases",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q17",
+   "text": "Why does melting sea ice speed up warming?",
+   "options": [
+    "Dark water absorbs more sunlight than ice",
+    "Melting ice releases large amounts of heat",
+    "Ice water adds carbon dioxide to the air",
+    "Melting ice makes the Sun shine brighter"
+   ],
+   "correct": "Dark water absorbs more sunlight than ice",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "A town replaces 1,000 old aircons with efficient inverter units. How does this reduce warming?",
+   "options": [
+    "Less electricity used means less CO₂ from power plants",
+    "Inverter aircons remove CO₂ directly from the outside air",
+    "Efficient aircons make the room's air denser and colder",
+    "Inverter aircons block sunlight from entering the houses"
+   ],
+   "correct": "Less electricity used means less CO₂ from power plants",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q19",
+   "text": "Graphs show atmospheric CO₂ and global temperature both rising since 1900. Which conclusion is BEST supported by greenhouse science?",
+   "options": [
+    "More CO₂ traps more heat, adding to the warming",
+    "Higher temperatures are caused by a much brighter Moon",
+    "CO₂ has no connection to temperature at all",
+    "Warming is caused only by more sunlight reflection"
+   ],
+   "correct": "More CO₂ traps more heat, adding to the warming",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q20",
+   "text": "Why does the Philippines feel strong climate impacts even though it emits only a small share of global CO₂?",
+   "options": [
+    "Greenhouse gases mix globally, warming the whole planet",
+    "The country's own emissions stay above its own islands only",
+    "Typhoons are caused only by local emissions",
+    "Climate change affects only the countries that emit"
+   ],
+   "correct": "Greenhouse gases mix globally, warming the whole planet",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "r3-quiz1-01",
+   "text": "Earth is the only planet known to have",
+   "options": [
+    "liquid water on its surface and life",
+    "rings made of ice and dust",
+    "a thick atmosphere of carbon dioxide",
+    "no moon and no seasons at all"
+   ],
+   "correct": "liquid water on its surface and life",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-02",
+   "text": "Venus is much hotter than Earth mainly because its atmosphere",
+   "options": [
+    "is thick and mostly carbon dioxide",
+    "is thin and has almost no gases at all",
+    "has more oxygen than Earth's air",
+    "has a strong ozone layer"
+   ],
+   "correct": "is thick and mostly carbon dioxide",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-03",
+   "text": "Mars is very cold mainly because its atmosphere",
+   "options": [
+    "is too thin to trap much heat",
+    "is thick with water vapor and clouds",
+    "has too much ozone in its air",
+    "blocks nearly all of the sunlight"
+   ],
+   "correct": "is too thin to trap much heat",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-04",
+   "text": "Water's high heat capacity helps life on Earth by",
+   "options": [
+    "keeping temperatures steady",
+    "making water boil at low temperature",
+    "letting water freeze fast at night",
+    "making the oceans heat up very quickly"
+   ],
+   "correct": "keeping temperatures steady",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-05",
+   "text": "Ice floating on lakes helps aquatic life because it",
+   "options": [
+    "keeps the water below from freezing",
+    "sinks and warms the bottom of the lake",
+    "absorbs all the sunlight from the water",
+    "adds the salt that fish need to live"
+   ],
+   "correct": "keeps the water below from freezing",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-06",
+   "text": "Earth's ozone layer protects living things from",
+   "options": [
+    "harmful ultraviolet (UV) rays",
+    "meteors and dust coming from space",
+    "cold winds from outer space",
+    "radio waves from satellites"
+   ],
+   "correct": "harmful ultraviolet (UV) rays",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-07",
+   "text": "The international agreement that phased out CFCs to protect the ozone layer is the",
+   "options": [
+    "Montreal Protocol",
+    "Kyoto Protocol",
+    "Paris Agreement",
+    "Geneva Convention"
+   ],
+   "correct": "Montreal Protocol",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-08",
+   "text": "A probe finds a planet with liquid water and a moderate atmosphere. What does this suggest?",
+   "options": [
+    "It may be able to support life",
+    "It surely has many animals now",
+    "It is too hot for any water",
+    "It has no air at all"
+   ],
+   "correct": "It may be able to support life",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-09",
+   "text": "Why does Earth's temperature change less from day to night than the Moon's?",
+   "options": [
+    "Its air and oceans store and release heat",
+    "The Moon is much closer to the Sun than Earth",
+    "Earth spins much faster than the Moon does",
+    "The Moon is made entirely of melting ice"
+   ],
+   "correct": "Its air and oceans store and release heat",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-10",
+   "text": "A student says Mars is a good place to live today. Which response is best?",
+   "options": [
+    "No — it is cold, with thin air and no liquid water",
+    "Yes — it has a thick layer of air just like Earth",
+    "Yes — its oceans stay warm all year round",
+    "No — because it is even hotter than Venus"
+   ],
+   "correct": "No — it is cold, with thin air and no liquid water",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-11",
+   "text": "About what part of incoming sunlight is reflected back to space by Earth?",
+   "options": [
+    "30%",
+    "5%",
+    "70%",
+    "95%"
+   ],
+   "correct": "30%",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-12",
+   "text": "The fraction of sunlight a surface reflects is called its",
+   "options": [
+    "albedo",
+    "insulation",
+    "radiation",
+    "humidity"
+   ],
+   "correct": "albedo",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-13",
+   "text": "Fresh snow and ice have a high albedo, so they",
+   "options": [
+    "reflect most sunlight",
+    "absorb most sunlight",
+    "produce their own heat",
+    "trap infrared from below"
+   ],
+   "correct": "reflect most sunlight",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-14",
+   "text": "Sunlight reaches Earth mostly as visible light, but Earth gives off energy as",
+   "options": [
+    "infrared radiation",
+    "ultraviolet rays",
+    "gamma radiation",
+    "X-ray radiation"
+   ],
+   "correct": "infrared radiation",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-15",
+   "text": "Greenhouse gases warm Earth because they",
+   "options": [
+    "absorb and re-emit infrared radiation",
+    "reflect all visible sunlight to space",
+    "create new energy from the air",
+    "cool the surface during the day"
+   ],
+   "correct": "absorb and re-emit infrared radiation",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-16",
+   "text": "Without the natural greenhouse effect, Earth's average temperature would be about",
+   "options": [
+    "−18 °C",
+    "15 °C",
+    "37 °C",
+    "100 °C"
+   ],
+   "correct": "−18 °C",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-17",
+   "text": "With the natural greenhouse effect, Earth's average temperature is about",
+   "options": [
+    "15 °C",
+    "−18 °C",
+    "45 °C",
+    "0 °C"
+   ],
+   "correct": "15 °C",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-18",
+   "text": "A city replaces dark roofs with white roofs. What effect is expected?",
+   "options": [
+    "Roofs reflect more sunlight and stay cooler",
+    "Roofs absorb more sunlight and get much hotter",
+    "Roofs produce more greenhouse gases",
+    "Roofs trap more infrared at night"
+   ],
+   "correct": "Roofs reflect more sunlight and stay cooler",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-19",
+   "text": "Why is the Philippines considered vulnerable to warming even though it emits little CO₂?",
+   "options": [
+    "It faces stronger storms and rising seas",
+    "It produces most of the coal in the world",
+    "It has no forests or coastlines at all",
+    "It is located very near the North Pole"
+   ],
+   "correct": "It faces stronger storms and rising seas",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz1-20",
+   "text": "Which household choice reduces greenhouse gas emissions the most each day?",
+   "options": [
+    "Walking or biking instead of using a car",
+    "Leaving lights on to keep rooms bright",
+    "Throwing food waste in plastic bags",
+    "Running the aircon with windows open"
+   ],
+   "correct": "Walking or biking instead of using a car",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

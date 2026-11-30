@@ -1,1388 +1,1725 @@
 {
-  "title": "Term Exam — General Science Term 3",
-  "coverage": "Weeks 1–10 (full term)",
-  "competencies": [
-    "GENSCI-11-T3-W1-C1",
-    "GENSCI-11-T3-W2-C1",
-    "GENSCI-11-T3-W3-C1",
-    "GENSCI-11-T3-W4-C1",
-    "GENSCI-11-T3-W5-C1",
-    "GENSCI-11-T3-W6-C1",
-    "GENSCI-11-T3-W7-C1",
-    "GENSCI-11-T3-W8-C1",
-    "GENSCI-11-T3-W9-C1",
-    "GENSCI-11-T3-W10-C1"
-  ],
-  "items": 60,
-  "revision": "2026-11 rev3 — TE pool: 10 items per competency (6 LOTS + 4 HOTS); the 60 for each class are chosen by the teacher's Finalize TE (least learned get 8, others 4)",
-  "defaultIds": [
-    "q1",
-    "q2",
-    "q3",
-    "q4",
-    "q5",
-    "q6",
-    "q7",
-    "q8",
-    "q9",
-    "q10",
-    "q11",
-    "q12",
-    "q13",
-    "q14",
-    "q15",
-    "q16",
-    "q17",
-    "q18",
-    "q19",
-    "q20",
-    "q21",
-    "q22",
-    "q23",
-    "q24",
-    "q25",
-    "q26",
-    "q27",
-    "q28",
-    "q29",
-    "q30",
-    "q31",
-    "q32",
-    "q33",
-    "q34",
-    "q35",
-    "q36",
-    "q37",
-    "q38",
-    "q39",
-    "q40",
-    "q41",
-    "q42",
-    "q43",
-    "q44",
-    "q45",
-    "q46",
-    "q47",
-    "q48",
-    "q49",
-    "q50",
-    "q51",
-    "q52",
-    "q53",
-    "q54",
-    "q55",
-    "q56",
-    "q57",
-    "q58",
-    "q59",
-    "q60"
-  ],
-  "pool": {
-    "perCompetency": 10,
-    "leastLearned": 5,
-    "leastItems": 8,
-    "otherItems": 4
+ "title": "Term Exam — General Science Term 3",
+ "coverage": "Weeks 1–10 (full term)",
+ "competencies": [
+  "GENSCI-11-T3-W1-C1",
+  "GENSCI-11-T3-W2-C1",
+  "GENSCI-11-T3-W3-C1",
+  "GENSCI-11-T3-W4-C1",
+  "GENSCI-11-T3-W5-C1",
+  "GENSCI-11-T3-W6-C1",
+  "GENSCI-11-T3-W7-C1",
+  "GENSCI-11-T3-W8-C1",
+  "GENSCI-11-T3-W9-C1",
+  "GENSCI-11-T3-W10-C1"
+ ],
+ "items": 60,
+ "revision": "2026-11 rev3 — TE pool: 10 items per competency (6 LOTS + 4 HOTS); the 60 for each class are chosen by the teacher's Finalize TE (least learned get 8, others 4)",
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20",
+  "q21",
+  "q22",
+  "q23",
+  "q24",
+  "q25",
+  "q26",
+  "q27",
+  "q28",
+  "q29",
+  "q30",
+  "q31",
+  "q32",
+  "q33",
+  "q34",
+  "q35",
+  "q36",
+  "q37",
+  "q38",
+  "q39",
+  "q40",
+  "q41",
+  "q42",
+  "q43",
+  "q44",
+  "q45",
+  "q46",
+  "q47",
+  "q48",
+  "q49",
+  "q50",
+  "q51",
+  "q52",
+  "q53",
+  "q54",
+  "q55",
+  "q56",
+  "q57",
+  "q58",
+  "q59",
+  "q60"
+ ],
+ "pool": {
+  "perCompetency": 10,
+  "leastLearned": 5,
+  "leastItems": 8,
+  "otherItems": 4
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which gas makes up about 21% of Earth's atmosphere?",
+   "options": [
+    "Oxygen",
+    "Nitrogen gas",
+    "Carbon dioxide",
+    "Argon gas"
+   ],
+   "correct": "Oxygen",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering"
   },
-  "questions": [
-    {
-      "id": "q1",
-      "text": "Which gas makes up about 21% of Earth's atmosphere?",
-      "options": [
-        "Oxygen",
-        "Nitrogen gas",
-        "Carbon dioxide",
-        "Argon gas"
-      ],
-      "correct": "Oxygen",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q2",
-      "text": "What generates Earth's magnetic field?",
-      "options": [
-        "Its molten iron outer core",
-        "The ozone layer high above",
-        "Magnetic rocks in mountains",
-        "The ocean tides near coasts"
-      ],
-      "correct": "Its molten iron outer core",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q3",
-      "text": "Why does ice floating on lakes help aquatic life?",
-      "options": [
-        "It insulates the water below",
-        "It adds oxygen to the water",
-        "It makes the water much saltier",
-        "It reflects heat down to the fish"
-      ],
-      "correct": "It insulates the water below",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "Why is water called essential for life?",
-      "options": [
-        "It dissolves substances for cell reactions",
-        "It is the only source of energy for living cells",
-        "It makes up the whole of Earth's crust",
-        "It blocks all harmful light from the Sun"
-      ],
-      "correct": "It dissolves substances for cell reactions",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "Which planet has a thin, cold CO₂ atmosphere and polar ice caps?",
-      "options": [
-        "Mars",
-        "Venus",
-        "Mercury",
-        "Neptune"
-      ],
-      "correct": "Mars",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "Earth and the Moon are the same distance from the Sun, yet the Moon swings from very hot to very cold. What BEST explains this?",
-      "options": [
-        "The Moon has almost no atmosphere to hold heat",
-        "The Moon is much closer to the Sun than Earth",
-        "The Moon has a thick atmosphere of carbon dioxide",
-        "The Moon has oceans that boil away each day"
-      ],
-      "correct": "The Moon has almost no atmosphere to hold heat",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q7",
-      "text": "What happens to infrared radiation emitted by Earth's surface?",
-      "options": [
-        "Greenhouse gases absorb and re-emit some",
-        "All of it escapes straight into space at once",
-        "It is turned into visible light by the clouds",
-        "It is stored forever inside the ozone layer"
-      ],
-      "correct": "Greenhouse gases absorb and re-emit some",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q8",
-      "text": "Which activity adds nitrous oxide to the atmosphere?",
-      "options": [
-        "Heavy use of nitrogen fertilizers",
-        "Planting fruit trees in backyards",
-        "Using solar panels in schools",
-        "Collecting rainwater in barrels"
-      ],
-      "correct": "Heavy use of nitrogen fertilizers",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q9",
-      "text": "What is the difference between the natural and enhanced greenhouse effect?",
-      "options": [
-        "The enhanced one is extra warming from human gases",
-        "The natural effect is caused only by humans burning fuel",
-        "The enhanced effect cools the Earth by blocking sunlight",
-        "There is no difference; both terms mean the same thing"
-      ],
-      "correct": "The enhanced one is extra warming from human gases",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q10",
-      "text": "Why does deforestation strengthen the greenhouse effect?",
-      "options": [
-        "Fewer trees remove CO₂, and burning adds more",
-        "Trees release most of the methane in the air we breathe",
-        "Forests reflect all sunlight back into space",
-        "Cutting trees makes the soil absorb more CO₂"
-      ],
-      "correct": "Fewer trees remove CO₂, and burning adds more",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q11",
-      "text": "A family switches from a 100 W bulb to a 15 W LED with the same brightness. How does this help the climate?",
-      "options": [
-        "Less electricity used means less fuel burned",
-        "It makes the house brighter, so the Sun shines less",
-        "LEDs absorb carbon dioxide from the air inside the room",
-        "LEDs produce oxygen while they are turned on"
-      ],
-      "correct": "Less electricity used means less fuel burned",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q12",
-      "text": "Ice cores show that CO₂ levels and temperature rose and fell together over thousands of years. What does this support?",
-      "options": [
-        "CO₂ and temperature are closely linked",
-        "CO₂ has no effect on Earth's climate",
-        "Temperature is controlled only by the Moon",
-        "Ice cores are not useful for science"
-      ],
-      "correct": "CO₂ and temperature are closely linked",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q13",
-      "text": "What drives the slow movement of tectonic plates?",
-      "options": [
-        "Mantle heat currents and sinking slabs",
-        "Ocean tides pulling hard on the continents",
-        "Strong typhoon winds over the islands",
-        "Rivers carrying sediment to the sea"
-      ],
-      "correct": "Mantle heat currents and sinking slabs",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "What happens at a divergent boundary?",
-      "options": [
-        "Plates move apart and new crust forms",
-        "Plates collide and one sinks below",
-        "Plates slide past each other sideways",
-        "Plates stay still and never move"
-      ],
-      "correct": "Plates move apart and new crust forms",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "Which plate sinks beneath the Philippines along the Philippine Trench?",
-      "options": [
-        "Philippine Sea Plate",
-        "African Plate",
-        "Antarctic Plate (south)",
-        "Nazca Plate"
-      ],
-      "correct": "Philippine Sea Plate",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q16",
-      "text": "Why does the Philippine Fault Zone produce strong earthquakes?",
-      "options": [
-        "Blocks lock, then suddenly slip",
-        "Magma always flows out along the fault line",
-        "The fault is filled with water that shakes",
-        "Volcanoes push the fault open every year"
-      ],
-      "correct": "Blocks lock, then suddenly slip",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q17",
-      "text": "A line of volcanoes runs parallel to a deep trench in eastern Mindanao. What process connects them?",
-      "options": [
-        "Subduction at the trench produces magma for the volcanoes",
-        "The trench collects rainwater that erupts from the volcanoes",
-        "The volcanoes dig the trench as lava flows into the sea",
-        "The trench and volcanoes formed by unrelated processes"
-      ],
-      "correct": "Subduction at the trench produces magma for the volcanoes",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q18",
-      "text": "A website says the Philippines formed all at once from one giant volcano. Which evaluation is BEST?",
-      "options": [
-        "Wrong — it formed over millions of years, in many ways",
-        "Correct — one volcano built all 7,600 islands in a day",
-        "Correct — the islands were created by a single typhoon",
-        "Wrong — the islands were formed by ice age glaciers only"
-      ],
-      "correct": "Wrong — it formed over millions of years, in many ways",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q19",
-      "text": "About how many tropical cyclones enter the Philippine Area of Responsibility each year?",
-      "options": [
-        "About 20",
-        "About 2",
-        "About 50",
-        "About 100"
-      ],
-      "correct": "About 20",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q20",
-      "text": "Which island is the only natural home of the tamaraw?",
-      "options": [
-        "Mindoro",
-        "Palawan",
-        "Bohol",
-        "Batanes"
-      ],
-      "correct": "Mindoro",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q21",
-      "text": "What climate does the Philippines have?",
-      "options": [
-        "Tropical maritime",
-        "Polar and icy",
-        "Desert and dry",
-        "Temperate with snow"
-      ],
-      "correct": "Tropical maritime",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q22",
-      "text": "Why are many species in the Philippines found nowhere else?",
-      "options": [
-        "Islands kept populations isolated",
-        "The country is connected to all continents",
-        "Animals were brought from other countries",
-        "The climate is too cold for most species"
-      ],
-      "correct": "Islands kept populations isolated",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q23",
-      "text": "A tourist wants to see karst landscapes in the Philippines. Which places should she visit?",
-      "options": [
-        "El Nido and the Underground River",
-        "Mayon and Taal volcano craters",
-        "Central Luzon's flat rice plains",
-        "Tubbataha's open-ocean coral atolls"
-      ],
-      "correct": "El Nido and the Underground River",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q24",
-      "text": "Why do mountain ranges like the Sierra Madre hold some of the country's last large forests and endemic species?",
-      "options": [
-        "Steep, wet, hard-to-reach terrain limited clearing",
-        "Mountains are always too dry for farming of any kind",
-        "Laws allow logging only in the lowland areas",
-        "Endemic species cannot live below 2,000 meters"
-      ],
-      "correct": "Steep, wet, hard-to-reach terrain limited clearing",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q25",
-      "text": "What is a mineral?",
-      "options": [
-        "Natural inorganic solid, definite makeup",
-        "Any rock found at the bottom of a river",
-        "Soil made from leaves and decaying plants",
-        "Liquid metal found deep in Earth's core"
-      ],
-      "correct": "Natural inorganic solid, definite makeup",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q26",
-      "text": "Which igneous rock is light enough to float because of trapped gas bubbles?",
-      "options": [
-        "Pumice",
-        "Granite",
-        "Marble",
-        "Shale"
-      ],
-      "correct": "Pumice",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q27",
-      "text": "How does sedimentary rock form?",
-      "options": [
-        "Sediments compact and cement together",
-        "Magma cools slowly underground",
-        "Heat and pressure change other rock types",
-        "Lava cools very quickly in water"
-      ],
-      "correct": "Sediments compact and cement together",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q28",
-      "text": "Why is copper widely used in electrical wiring?",
-      "options": [
-        "It conducts electricity well",
-        "It is the hardest of all metals",
-        "It never needs to be mined",
-        "It does not conduct electricity"
-      ],
-      "correct": "It conducts electricity well",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q29",
-      "text": "A sculptor wants a stone that is smooth, can be polished, and is found locally. Which should she choose?",
-      "options": [
-        "Marble from Romblon",
-        "Pumice from Pinatubo",
-        "Sandstone from rivers",
-        "Coal from Semirara"
-      ],
-      "correct": "Marble from Romblon",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q30",
-      "text": "A community debates a new open-pit mine. Which consideration is MOST important for their health?",
-      "options": [
-        "Whether acid and metals reach their water",
-        "Whether the mine has a nice company logo",
-        "Whether workers wear matching uniforms",
-        "Whether the mine office is fully air-conditioned"
-      ],
-      "correct": "Whether acid and metals reach their water",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q31",
-      "text": "Which agency monitors earthquakes and tsunamis in the Philippines?",
-      "options": [
-        "PHIVOLCS",
-        "PAGASA (DOST)",
-        "DPWH-Bureau",
-        "DENR-EMB"
-      ],
-      "correct": "PHIVOLCS",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q32",
-      "text": "What is the epicenter of an earthquake?",
-      "options": [
-        "The surface point above the focus",
-        "The deepest point of the fault",
-        "The place where the tsunami hits",
-        "The machine recording the shaking"
-      ],
-      "correct": "The surface point above the focus",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q33",
-      "text": "What causes most volcanic eruptions to be explosive?",
-      "options": [
-        "Gas pressure building in thick magma",
-        "Cold rain falling into the crater",
-        "Wind blowing over the volcano's top",
-        "Sunlight heating the volcano's slopes"
-      ],
-      "correct": "Gas pressure building in thick magma",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q34",
-      "text": "What is saltwater intrusion?",
-      "options": [
-        "Seawater moving into fresh groundwater",
-        "Salt rain falling over the high mountains",
-        "Rivers carrying salt from the land",
-        "Fish adding salt to coastal wells"
-      ],
-      "correct": "Seawater moving into fresh groundwater",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q35",
-      "text": "PHIVOLCS raises a volcano to Alert Level 3 near your relatives' town. What should they do?",
-      "options": [
-        "Prepare to evacuate; follow LGU advice",
-        "Climb the volcano to see the crater glow",
-        "Ignore it until Alert Level 5 is raised",
-        "Move closer so they can watch the eruption"
-      ],
-      "correct": "Prepare to evacuate; follow LGU advice",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q36",
-      "text": "A province had both a strong earthquake and landslides in the same week, though it did not rain. What is the MOST likely link?",
-      "options": [
-        "Shaking loosened slopes and triggered slides",
-        "The landslides caused the earthquake later",
-        "Earthquakes always bring heavy rain clouds over towns",
-        "Landslides only happen when it is very dry"
-      ],
-      "correct": "Shaking loosened slopes and triggered slides",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q37",
-      "text": "In which direction do typhoons spin in the Northern Hemisphere?",
-      "options": [
-        "Counterclockwise",
-        "Clockwise",
-        "Straight line",
-        "They do not spin"
-      ],
-      "correct": "Counterclockwise",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q38",
-      "text": "Why are storm surges especially dangerous in shallow bays?",
-      "options": [
-        "Water piles up higher as it moves inland",
-        "Shallow water absorbs all wave energy",
-        "Bays push the whole typhoon back out to sea",
-        "Storm surges only happen in deep water"
-      ],
-      "correct": "Water piles up higher as it moves inland",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q39",
-      "text": "What triggers most landslides in the Philippines?",
-      "options": [
-        "Heavy or long rain soaking slopes",
-        "Strong sunlight drying the soil",
-        "Cold winds blowing down from the mountains",
-        "Fog forming in the morning"
-      ],
-      "correct": "Heavy or long rain soaking slopes",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q40",
-      "text": "Why should you avoid walking through floodwater?",
-      "options": [
-        "It can sweep you away and spread disease",
-        "It is always too cold for the skin",
-        "It makes the flood rise even faster than before",
-        "It turns into salt water when touched"
-      ],
-      "correct": "It can sweep you away and spread disease",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q41",
-      "text": "A tropical depression with weak winds is expected to stall over your province for two days. Which hazard should you prepare for MOST?",
-      "options": [
-        "Floods and landslides from heavy rain",
-        "Extreme wind damage to tall buildings",
-        "A tsunami from the slow-moving storm",
-        "Snowfall on the lowland rice fields"
-      ],
-      "correct": "Floods and landslides from heavy rain",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q42",
-      "text": "Two typhoons have the same wind speed. Typhoon P moves fast; Typhoon Q moves slowly. Which likely causes MORE flooding, and why?",
-      "options": [
-        "Q — it rains on the same area for longer",
-        "P — fast typhoons carry more rainwater",
-        "Both equal — speed has no effect at all",
-        "P — fast storms always create storm surges"
-      ],
-      "correct": "Q — it rains on the same area for longer",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q43",
-      "text": "What is a hazard?",
-      "options": [
-        "An event that could cause harm",
-        "A disaster that already happened",
-        "A rescue team in a barangay",
-        "A shelter for evacuated families"
-      ],
-      "correct": "An event that could cause harm",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q44",
-      "text": "Which describes an ipo-ipo?",
-      "options": [
-        "A small, spinning column of air",
-        "A slow, rising flood in a river",
-        "A crack in the ground after a quake",
-        "A long period of very hot days"
-      ],
-      "correct": "A small, spinning column of air",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q45",
-      "text": "How have humans modified landforms since the Neolithic?",
-      "options": [
-        "By farming, building, mining and reclaiming land",
-        "Only by planting forests on every mountain",
-        "Not at all — landforms change only naturally",
-        "Only by moving glaciers in the far polar regions"
-      ],
-      "correct": "By farming, building, mining and reclaiming land",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q46",
-      "text": "Which activity REDUCES flood and landslide risk?",
-      "options": [
-        "Watershed reforestation",
-        "Quarrying hillsides",
-        "Filling in coastal wetlands",
-        "Cutting mangroves"
-      ],
-      "correct": "Watershed reforestation",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q47",
-      "text": "Flooding in a city worsened after many wetlands and creeks were filled for subdivisions. What is the BEST explanation?",
-      "options": [
-        "Less space remained to store and drain water",
-        "Subdivisions attract more rainfall to the city",
-        "Filled creeks make the rain fall more slowly",
-        "Wetlands were the cause of floods all along"
-      ],
-      "correct": "Less space remained to store and drain water",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q48",
-      "text": "A barangay can fund only one project. Which BEST reduces long-term typhoon and flood risk?",
-      "options": [
-        "Replanting mangroves and uplands; clear drains",
-        "A larger stage for the barangay fiesta",
-        "A new paved parking lot right beside the river bank",
-        "Painting the barangay hall a new color"
-      ],
-      "correct": "Replanting mangroves and uplands; clear drains",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q49",
-      "text": "Which agency developed the iHeatMap?",
-      "options": [
-        "PAGASA",
-        "PHIVOLCS",
-        "DOH",
-        "DENR"
-      ],
-      "correct": "PAGASA",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q50",
-      "text": "What category is a heat index of 52 °C or higher?",
-      "options": [
-        "Extreme Danger",
-        "Caution",
-        "Extreme Caution",
-        "Danger"
-      ],
-      "correct": "Extreme Danger",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q51",
-      "text": "Why do cities often have higher heat index values than rural areas?",
-      "options": [
-        "Concrete and asphalt store heat",
-        "Cities are closer to the Sun",
-        "Rural areas have more paved roads",
-        "Trees in cities produce heat"
-      ],
-      "correct": "Concrete and asphalt store heat",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q52",
-      "text": "Which symptom suggests heat stroke rather than mild fatigue?",
-      "options": [
-        "Confusion and very hot skin",
-        "Feeling slightly thirsty",
-        "Mild tiredness after a day's work",
-        "Wanting to rest in shade"
-      ],
-      "correct": "Confusion and very hot skin",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q53",
-      "text": "How does the iHeatMap help an outdoor worker?",
-      "options": [
-        "Shows the hottest hours to avoid",
-        "Predicts typhoon landfall points",
-        "Measures river levels in his town",
-        "Lists earthquake-safe buildings"
-      ],
-      "correct": "Shows the hottest hours to avoid",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q54",
-      "text": "The iHeatMap shows Danger-level heat from 11 a.m. to 3 p.m. tomorrow. When should a barangay hold its clean-up drive?",
-      "options": [
-        "Early, before 9 a.m.",
-        "From 12 noon to 2 p.m.",
-        "At 1 p.m. for one hour",
-        "During the hottest hour"
-      ],
-      "correct": "Early, before 9 a.m.",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q55",
-      "text": "Which law is the Philippine DRRM Act?",
-      "options": [
-        "RA 10121",
-        "RA 9729",
-        "RA 7942 (mining)",
-        "RA 9147"
-      ],
-      "correct": "RA 10121",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q56",
-      "text": "What is a Go Bag?",
-      "options": [
-        "A 72-hour emergency supply kit",
-        "A school bag for new books",
-        "A bag for collecting garbage outside",
-        "A gift bag for relief donors"
-      ],
-      "correct": "A 72-hour emergency supply kit",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q57",
-      "text": "Which thematic area includes rebuilding homes and restoring livelihoods?",
-      "options": [
-        "Rehabilitation/Recovery",
-        "Prevention and Mitigation",
-        "Preparedness",
-        "Response"
-      ],
-      "correct": "Rehabilitation/Recovery",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q58",
-      "text": "Why should a family plan include a meeting point?",
-      "options": [
-        "Members can find each other if separated",
-        "It is where the Go Bag is thrown away",
-        "It is required for getting a new passport",
-        "It is where the typhoon is expected"
-      ],
-      "correct": "Members can find each other if separated",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q59",
-      "text": "After a flood, a barangay rebuilds houses in the same flood zone using the same weak materials. What is the problem?",
-      "options": [
-        "Risk stays high; no building back better",
-        "Nothing; rebuilding the very same way is ideal",
-        "Flood zones become safe after one flood",
-        "New houses always attract fewer floods"
-      ],
-      "correct": "Risk stays high; no building back better",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q60",
-      "text": "Your class designs a school DRRM plan for earthquakes. Which set of parts is MOST complete?",
-      "options": [
-        "Hazard map, drills, routes, roles, first-aid kits",
-        "Class picture, school song, uniform rules, canteen menu",
-        "Only a poster saying 'Be careful during earthquakes'",
-        "Only a phone number for the principal's office"
-      ],
-      "correct": "Hazard map, drills, routes, roles, first-aid kits",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Creating"
-    },
-    {
-      "id": "q61",
-      "text": "Why is Earth's distance from the Sun important for life?",
-      "options": [
-        "It keeps most water liquid on the surface",
-        "It makes Earth the hottest of all planets",
-        "It keeps Earth from having any seasons",
-        "It lets sunlight reach only the poles"
-      ],
-      "correct": "It keeps most water liquid on the surface",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q62",
-      "text": "A space probe finds a planet with liquid water, a thick ozone layer and a magnetic field. What would scientists most likely conclude?",
-      "options": [
-        "It cannot have life because it has water",
-        "It may be able to support life like Earth",
-        "It must be much closer to its star than Venus is to the Sun",
-        "It must have no atmosphere around it"
-      ],
-      "correct": "It may be able to support life like Earth",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q63",
-      "text": "Venus is about the same size as Earth but has a surface hot enough to melt lead. What BEST explains the difference?",
-      "options": [
-        "It has more oceans that store heat by day and release it at night",
-        "Its magnetic field pulls extra heat from the Sun inside",
-        "Its thick CO₂ atmosphere traps heat in a runaway greenhouse",
-        "It spins faster, so friction with air heats the surface"
-      ],
-      "correct": "Its thick CO₂ atmosphere traps heat in a runaway greenhouse",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q64",
-      "text": "A student says Mars could easily support human life because it has water ice. Which judgment is BEST?",
-      "options": [
-        "Strong claim — water ice alone is enough for humans to live there for good",
-        "Strong claim — Mars is closer to the Sun than Earth is",
-        "Weak claim — Mars has too much oxygen in its thick air",
-        "Weak claim — Mars lacks breathable air, liquid water and warmth"
-      ],
-      "correct": "Weak claim — Mars lacks breathable air, liquid water and warmth",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q65",
-      "text": "Which gas is the most important greenhouse gas released by burning fossil fuels?",
-      "options": [
-        "Carbon dioxide",
-        "Nitrogen",
-        "Oxygen",
-        "Water vapor from oceans"
-      ],
-      "correct": "Carbon dioxide",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q66",
-      "text": "Without any greenhouse effect, what would Earth be like?",
-      "options": [
-        "Much warmer than now",
-        "Too cold for most life",
-        "Covered in thick clouds",
-        "Exactly the same as now"
-      ],
-      "correct": "Too cold for most life",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q67",
-      "text": "A city replaces many diesel jeepneys with electric ones charged by solar power. How does this affect the greenhouse effect?",
-      "options": [
-        "It raises CO₂ emissions, speeding up warming",
-        "It removes all greenhouse gases from the city",
-        "It lowers CO₂ emissions, slowing extra warming",
-        "It has no effect, since vehicles emit only heat"
-      ],
-      "correct": "It lowers CO₂ emissions, slowing extra warming",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q68",
-      "text": "A post claims that because CO₂ is natural, adding more of it cannot cause warming. Which evaluation is BEST?",
-      "options": [
-        "Valid — natural gases never change Earth's average temperature at all",
-        "Valid — only man-made gases like CFCs can trap any heat",
-        "Invalid — CO₂ is not natural, so the whole post is wrong",
-        "Invalid — extra CO₂ traps more heat, even if the gas is natural"
-      ],
-      "correct": "Invalid — extra CO₂ traps more heat, even if the gas is natural",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q69",
-      "text": "What do you call the boundary where one plate sinks beneath another?",
-      "options": [
-        "Subduction zone",
-        "Rift valley",
-        "Transform fault",
-        "Mid-ocean ridge"
-      ],
-      "correct": "Subduction zone",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q70",
-      "text": "Why does the Philippines have many volcanoes?",
-      "options": [
-        "It sits right at the center of one large and very stable plate",
-        "It lies along subduction zones in the Ring of Fire",
-        "Its islands are made only of limestone rock",
-        "Its mountains were all built by strong winds"
-      ],
-      "correct": "It lies along subduction zones in the Ring of Fire",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q71",
-      "text": "A geologist finds marine fossils high on a Philippine mountain. What does this MOST likely show?",
-      "options": [
-        "Sea animals once climbed up to the mountain top",
-        "The mountain was built by people a long time ago",
-        "The rocks formed under the sea and were later uplifted",
-        "The fossils were carried up the slopes by heavy typhoon winds"
-      ],
-      "correct": "The rocks formed under the sea and were later uplifted",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q72",
-      "text": "Earthquakes along the Philippine Trench are often deeper the farther west you go. What does this pattern show?",
-      "options": [
-        "The islands are slowly moving apart from each other each year",
-        "The trench is filling up with new lava rock",
-        "The earthquakes are caused only by typhoons",
-        "A plate is sinking at an angle beneath the islands"
-      ],
-      "correct": "A plate is sinking at an angle beneath the islands",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q73",
-      "text": "Which Philippine volcano is famous for its near-perfect cone shape?",
-      "options": [
-        "Mayon",
-        "Taal",
-        "Pinatubo",
-        "Apo"
-      ],
-      "correct": "Mayon",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q74",
-      "text": "Why is the Philippines considered a biodiversity hotspot?",
-      "options": [
-        "It has very few plants and animals left",
-        "It has many endemic species that are under threat",
-        "Its species are all found in many other countries too",
-        "It has no forests or coral reefs anymore"
-      ],
-      "correct": "It has many endemic species that are under threat",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q75",
-      "text": "A student wants to show how Taal Volcano sits inside a lake. Which material BEST shows this?",
-      "options": [
-        "A list of all the typhoons that hit Batangas each year",
-        "A photo of a coral reef in Palawan",
-        "A cross-section diagram of the volcano and lake",
-        "A table of rice harvests in Central Luzon"
-      ],
-      "correct": "A cross-section diagram of the volcano and lake",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q76",
-      "text": "A town plans to turn a forest with endemic hornbills into a golf course. Which judgment is BEST supported by science?",
-      "options": [
-        "Wise — hornbills can easily move to any other country's forests",
-        "Wise — golf courses provide the very same habitat that natural forests give",
-        "Unwise — but only because golf courses are expensive to build",
-        "Unwise — losing the habitat may wipe out species found nowhere else"
-      ],
-      "correct": "Unwise — losing the habitat may wipe out species found nowhere else",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q77",
-      "text": "Which type of rock forms from cooled magma or lava?",
-      "options": [
-        "Igneous",
-        "Sedimentary",
-        "Metamorphic",
-        "Organic"
-      ],
-      "correct": "Igneous",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q78",
-      "text": "Why is clay soil good for making bricks and pottery?",
-      "options": [
-        "It is very loose and never holds a shape",
-        "It is sticky when wet and hardens when fired",
-        "It contains metals that melt and glue it together in the kiln",
-        "It dissolves in water and leaves no trace"
-      ],
-      "correct": "It is sticky when wet and hardens when fired",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q79",
-      "text": "A farmer's sandy soil dries out quickly. Which material should she add to hold more water?",
-      "options": [
-        "More coarse sand",
-        "Crushed gravel",
-        "Compost or organic matter",
-        "Plastic pellets and foam bits"
-      ],
-      "correct": "Compost or organic matter",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q80",
-      "text": "A river below a gold mine turns orange and its fish die. What is the MOST likely cause?",
-      "options": [
-        "The river naturally changes color each summer",
-        "Gold dissolved in the water made the fish grow too heavy",
-        "Rain washed extra oxygen into the river water",
-        "Acid and metals from mine waste entered the water"
-      ],
-      "correct": "Acid and metals from mine waste entered the water",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q81",
-      "text": "What is the first thing to do indoors when an earthquake starts?",
-      "options": [
-        "Duck, cover and hold",
-        "Run outside at once",
-        "Stand near a glass window",
-        "Use the elevator"
-      ],
-      "correct": "Duck, cover and hold",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q82",
-      "text": "Why can a tsunami follow a strong undersea earthquake?",
-      "options": [
-        "The wind becomes very strong right after the quake",
-        "The sea floor shifts and pushes a huge volume of water",
-        "The Moon pulls the water upward during every strong earthquake",
-        "Rain from the earthquake fills up the ocean quickly"
-      ],
-      "correct": "The sea floor shifts and pushes a huge volume of water",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q83",
-      "text": "After a strong coastal earthquake, the sea suddenly pulls back far from the shore. What should people do?",
-      "options": [
-        "Walk out to collect the stranded fish",
-        "Wait on the beach to watch the waves",
-        "Move to high ground immediately",
-        "Stay home"
-      ],
-      "correct": "Move to high ground immediately",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q84",
-      "text": "A coastal town pumps so much groundwater that wells turn salty. Which solution is BEST?",
-      "options": [
-        "Dig the wells deeper so they reach even more seawater",
-        "Add more salt to the wells so that the taste of the water stays the same",
-        "Pump even faster so the seawater has no time to enter",
-        "Limit pumping and collect rainwater to recharge the aquifer"
-      ],
-      "correct": "Limit pumping and collect rainwater to recharge the aquifer",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q85",
-      "text": "Which agency issues tropical cyclone wind signals in the Philippines?",
-      "options": [
-        "PAGASA",
-        "PHIVOLCS",
-        "DENR",
-        "DOH"
-      ],
-      "correct": "PAGASA",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q86",
-      "text": "Why do typhoons weaken after they cross land?",
-      "options": [
-        "They gain too much heat from the hot ground",
-        "They lose the warm ocean water that fuels them",
-        "The mountains add more and more moisture to the storm",
-        "They spin faster and break apart into wind"
-      ],
-      "correct": "They lose the warm ocean water that fuels them",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q87",
-      "text": "A storm surge warning says water may rise 3 m above normal tide. Your house is 1 m above sea level near the shore. What should you do?",
-      "options": [
-        "Stay inside and close the windows",
-        "Move all the valuables down to the first floor",
-        "Evacuate inland to higher ground early",
-        "Go to the beach to check the waves"
-      ],
-      "correct": "Evacuate inland to higher ground early",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q88",
-      "text": "Two towns get the same heavy rain. Town A has bare hills; Town B has forested hills. Which town is more likely to have flash floods, and why?",
-      "options": [
-        "Town B — trees push the rainwater downhill faster",
-        "Town A — bare hills absorb rain",
-        "Town B — forests always make the rain much heavier",
-        "Town A — bare soil lets water run off quickly"
-      ],
-      "correct": "Town A — bare soil lets water run off quickly",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q89",
-      "text": "What is the term for the chance that a hazard will cause harm to people and property?",
-      "options": [
-        "Risk",
-        "Hazard",
-        "Exposure",
-        "Disaster"
-      ],
-      "correct": "Risk",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q90",
-      "text": "Why do thunderstorms make it dangerous to stay in an open field?",
-      "options": [
-        "The rain becomes far too heavy for people to breathe in it",
-        "Lightning tends to strike the tallest objects nearby",
-        "The thunder can break windows far away",
-        "The wind always blows people into the air"
-      ],
-      "correct": "Lightning tends to strike the tallest objects nearby",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q91",
-      "text": "A heat wave is forecast for your town this week. Which is the BEST action for a family?",
-      "options": [
-        "Do heavy chores outdoors at noon",
-        "Wear thick dark clothes whenever they go outside to play",
-        "Drink water often and stay indoors at midday",
-        "Drink only soft drinks and coffee"
-      ],
-      "correct": "Drink water often and stay indoors at midday",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q92",
-      "text": "A town that built houses on a riverbank floods every typhoon, while a nearby town on higher ground does not. What BEST explains this?",
-      "options": [
-        "Luck — floods choose their towns completely at random",
-        "Weather — it never rains at all on the town that is on high ground",
-        "Size — larger towns always flood more than small ones",
-        "Exposure — the first town sits in the flood-prone zone"
-      ],
-      "correct": "Exposure — the first town sits in the flood-prone zone",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q93",
-      "text": "What does the heat index measure?",
-      "options": [
-        "How hot it feels when humidity is added",
-        "How hot the ground is at noon",
-        "How much rain fell over the whole city in a single day",
-        "How strong the wind blows"
-      ],
-      "correct": "How hot it feels when humidity is added",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q94",
-      "text": "The iHeatMap shows \"Extreme Caution\" for your school tomorrow afternoon. What should the school do with the outdoor program?",
-      "options": [
-        "Hold it at 1 p.m. as planned",
-        "Move it indoors or to early morning",
-        "Add more running drills at noon",
-        "Ask all students to wear thick jackets during the program"
-      ],
-      "correct": "Move it indoors or to early morning",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q95",
-      "text": "Two cities have the same air temperature, but City X feels much hotter. What MOST likely explains this?",
-      "options": [
-        "City X has more trees that block all the wind",
-        "City X is closer to the Moon than City Y",
-        "City X has higher humidity, so sweat cools the body less",
-        "City X has fewer people living and walking in its streets"
-      ],
-      "correct": "City X has higher humidity, so sweat cools the body less",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q96",
-      "text": "A barangay official says heat warnings are only for the elderly. Which judgment is BEST?",
-      "options": [
-        "Correct — young people never suffer from any heat illness at any temperature at all",
-        "Correct — heat only affects people who already have heart disease",
-        "Wrong — heat warnings are meant only for animals and crops",
-        "Wrong — anyone, especially outdoor workers and children, can suffer heat illness"
-      ],
-      "correct": "Wrong — anyone, especially outdoor workers and children, can suffer heat illness",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q97",
-      "text": "Which agency leads disaster risk reduction and management at the national level?",
-      "options": [
-        "NDRRMC",
-        "PAGASA",
-        "DepEd",
-        "DTI"
-      ],
-      "correct": "NDRRMC",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q98",
-      "text": "Why should a DRRM plan be practiced through drills?",
-      "options": [
-        "So the plan can be kept secret from the community",
-        "So people can act quickly and calmly during a real event",
-        "So the hazards will stop happening in the community in the future",
-        "So the barangay does not need any warning systems"
-      ],
-      "correct": "So people can act quickly and calmly during a real event",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q99",
-      "text": "Your family lives near a river that floods often. What should be FIRST in your family DRRM plan?",
-      "options": [
-        "A list of favorite places to eat out",
-        "A schedule of the family's TV shows",
-        "An evacuation route to a safe, higher place",
-        "A plan to build a bigger house right on the riverbank"
-      ],
-      "correct": "An evacuation route to a safe, higher place",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q100",
-      "text": "A school's evacuation drill took 15 minutes because students crowded one stairway. What is the BEST improvement?",
-      "options": [
-        "Cancel the drills because they waste class time",
-        "Tell the students to run faster down the same crowded stairway",
-        "Keep the drill but skip the headcount afterward",
-        "Assign each room its own exit route and practice again"
-      ],
-      "correct": "Assign each room its own exit route and practice again",
-      "competency": "GENSCI-11-T3-W10-C1",
-      "bloomLevel": "Analyzing"
-    }
-  ]
+  {
+   "id": "q2",
+   "text": "What generates Earth's magnetic field?",
+   "options": [
+    "Its molten iron outer core",
+    "The ozone layer high above",
+    "Magnetic rocks in mountains",
+    "The ocean tides near coasts"
+   ],
+   "correct": "Its molten iron outer core",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q3",
+   "text": "Why does ice floating on lakes help aquatic life?",
+   "options": [
+    "It insulates the water below",
+    "It adds oxygen to the water",
+    "It makes the water much saltier",
+    "It reflects heat down to the fish"
+   ],
+   "correct": "It insulates the water below",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "Why is water called essential for life?",
+   "options": [
+    "It dissolves substances for cell reactions",
+    "It is the only source of energy for living cells",
+    "It makes up the whole of Earth's crust",
+    "It blocks all harmful light from the Sun"
+   ],
+   "correct": "It dissolves substances for cell reactions",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "Which planet has a thin, cold CO₂ atmosphere and polar ice caps?",
+   "options": [
+    "Mars",
+    "Venus",
+    "Mercury",
+    "Neptune"
+   ],
+   "correct": "Mars",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "Earth and the Moon are the same distance from the Sun, yet the Moon swings from very hot to very cold. What BEST explains this?",
+   "options": [
+    "The Moon has almost no atmosphere to hold heat",
+    "The Moon is much closer to the Sun than Earth",
+    "The Moon has a thick atmosphere of carbon dioxide",
+    "The Moon has oceans that boil away each day"
+   ],
+   "correct": "The Moon has almost no atmosphere to hold heat",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q7",
+   "text": "What happens to infrared radiation emitted by Earth's surface?",
+   "options": [
+    "Greenhouse gases absorb and re-emit some",
+    "All of it escapes straight into space at once",
+    "It is turned into visible light by the clouds",
+    "It is stored forever inside the ozone layer"
+   ],
+   "correct": "Greenhouse gases absorb and re-emit some",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q8",
+   "text": "Which activity adds nitrous oxide to the atmosphere?",
+   "options": [
+    "Heavy use of nitrogen fertilizers",
+    "Planting fruit trees in backyards",
+    "Using solar panels in schools",
+    "Collecting rainwater in barrels"
+   ],
+   "correct": "Heavy use of nitrogen fertilizers",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q9",
+   "text": "What is the difference between the natural and enhanced greenhouse effect?",
+   "options": [
+    "The enhanced one is extra warming from human gases",
+    "The natural effect is caused only by humans burning fuel",
+    "The enhanced effect cools the Earth by blocking sunlight",
+    "There is no difference; both terms mean the same thing"
+   ],
+   "correct": "The enhanced one is extra warming from human gases",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q10",
+   "text": "Why does deforestation strengthen the greenhouse effect?",
+   "options": [
+    "Fewer trees remove CO₂, and burning adds more",
+    "Trees release most of the methane in the air we breathe",
+    "Forests reflect all sunlight back into space",
+    "Cutting trees makes the soil absorb more CO₂"
+   ],
+   "correct": "Fewer trees remove CO₂, and burning adds more",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q11",
+   "text": "A family switches from a 100 W bulb to a 15 W LED with the same brightness. How does this help the climate?",
+   "options": [
+    "Less electricity used means less fuel burned",
+    "It makes the house brighter, so the Sun shines less",
+    "LEDs absorb carbon dioxide from the air inside the room",
+    "LEDs produce oxygen while they are turned on"
+   ],
+   "correct": "Less electricity used means less fuel burned",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q12",
+   "text": "Ice cores show that CO₂ levels and temperature rose and fell together over thousands of years. What does this support?",
+   "options": [
+    "CO₂ and temperature are closely linked",
+    "CO₂ has no effect on Earth's climate",
+    "Temperature is controlled only by the Moon",
+    "Ice cores are not useful for science"
+   ],
+   "correct": "CO₂ and temperature are closely linked",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q13",
+   "text": "What drives the slow movement of tectonic plates?",
+   "options": [
+    "Mantle heat currents and sinking slabs",
+    "Ocean tides pulling hard on the continents",
+    "Strong typhoon winds over the islands",
+    "Rivers carrying sediment to the sea"
+   ],
+   "correct": "Mantle heat currents and sinking slabs",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "What happens at a divergent boundary?",
+   "options": [
+    "Plates move apart and new crust forms",
+    "Plates collide and one sinks below",
+    "Plates slide past each other sideways",
+    "Plates stay still and never move"
+   ],
+   "correct": "Plates move apart and new crust forms",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "Which plate sinks beneath the Philippines along the Philippine Trench?",
+   "options": [
+    "Philippine Sea Plate",
+    "African Plate",
+    "Antarctic Plate (south)",
+    "Nazca Plate"
+   ],
+   "correct": "Philippine Sea Plate",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q16",
+   "text": "Why does the Philippine Fault Zone produce strong earthquakes?",
+   "options": [
+    "Blocks lock, then suddenly slip",
+    "Magma always flows out along the fault line",
+    "The fault is filled with water that shakes",
+    "Volcanoes push the fault open every year"
+   ],
+   "correct": "Blocks lock, then suddenly slip",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q17",
+   "text": "A line of volcanoes runs parallel to a deep trench in eastern Mindanao. What process connects them?",
+   "options": [
+    "Subduction at the trench produces magma for the volcanoes",
+    "The trench collects rainwater that erupts from the volcanoes",
+    "The volcanoes dig the trench as lava flows into the sea",
+    "The trench and volcanoes formed by unrelated processes"
+   ],
+   "correct": "Subduction at the trench produces magma for the volcanoes",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q18",
+   "text": "A website says the Philippines formed all at once from one giant volcano. Which evaluation is BEST?",
+   "options": [
+    "Wrong — it formed over millions of years, in many ways",
+    "Correct — one volcano built all 7,600 islands in a day",
+    "Correct — the islands were created by a single typhoon",
+    "Wrong — the islands were formed by ice age glaciers only"
+   ],
+   "correct": "Wrong — it formed over millions of years, in many ways",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q19",
+   "text": "About how many tropical cyclones enter the Philippine Area of Responsibility each year?",
+   "options": [
+    "About 20",
+    "About 2",
+    "About 50",
+    "About 100"
+   ],
+   "correct": "About 20",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q20",
+   "text": "Which island is the only natural home of the tamaraw?",
+   "options": [
+    "Mindoro",
+    "Palawan",
+    "Bohol",
+    "Batanes"
+   ],
+   "correct": "Mindoro",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q21",
+   "text": "What climate does the Philippines have?",
+   "options": [
+    "Tropical maritime",
+    "Polar and icy",
+    "Desert and dry",
+    "Temperate with snow"
+   ],
+   "correct": "Tropical maritime",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q22",
+   "text": "Why are many species in the Philippines found nowhere else?",
+   "options": [
+    "Islands kept populations isolated",
+    "The country is connected to all continents",
+    "Animals were brought from other countries",
+    "The climate is too cold for most species"
+   ],
+   "correct": "Islands kept populations isolated",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q23",
+   "text": "A tourist wants to see karst landscapes in the Philippines. Which places should she visit?",
+   "options": [
+    "El Nido and the Underground River",
+    "Mayon and Taal volcano craters",
+    "Central Luzon's flat rice plains",
+    "Tubbataha's open-ocean coral atolls"
+   ],
+   "correct": "El Nido and the Underground River",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q24",
+   "text": "Why do mountain ranges like the Sierra Madre hold some of the country's last large forests and endemic species?",
+   "options": [
+    "Steep, wet, hard-to-reach terrain limited clearing",
+    "Mountains are always too dry for farming of any kind",
+    "Laws allow logging only in the lowland areas",
+    "Endemic species cannot live below 2,000 meters"
+   ],
+   "correct": "Steep, wet, hard-to-reach terrain limited clearing",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q25",
+   "text": "What is a mineral?",
+   "options": [
+    "Natural inorganic solid, definite makeup",
+    "Any rock found at the bottom of a river",
+    "Soil made from leaves and decaying plants",
+    "Liquid metal found deep in Earth's core"
+   ],
+   "correct": "Natural inorganic solid, definite makeup",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q26",
+   "text": "Which igneous rock is light enough to float because of trapped gas bubbles?",
+   "options": [
+    "Pumice",
+    "Granite",
+    "Marble",
+    "Shale"
+   ],
+   "correct": "Pumice",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q27",
+   "text": "How does sedimentary rock form?",
+   "options": [
+    "Sediments compact and cement together",
+    "Magma cools slowly underground",
+    "Heat and pressure change other rock types",
+    "Lava cools very quickly in water"
+   ],
+   "correct": "Sediments compact and cement together",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q28",
+   "text": "Why is copper widely used in electrical wiring?",
+   "options": [
+    "It conducts electricity well",
+    "It is the hardest of all metals",
+    "It never needs to be mined",
+    "It does not conduct electricity"
+   ],
+   "correct": "It conducts electricity well",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q29",
+   "text": "A sculptor wants a stone that is smooth, can be polished, and is found locally. Which should she choose?",
+   "options": [
+    "Marble from Romblon",
+    "Pumice from Pinatubo",
+    "Sandstone from rivers",
+    "Coal from Semirara"
+   ],
+   "correct": "Marble from Romblon",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q30",
+   "text": "A community debates a new open-pit mine. Which consideration is MOST important for their health?",
+   "options": [
+    "Whether acid and metals reach their water",
+    "Whether the mine has a nice company logo",
+    "Whether workers wear matching uniforms",
+    "Whether the mine office is fully air-conditioned"
+   ],
+   "correct": "Whether acid and metals reach their water",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q31",
+   "text": "Which agency monitors earthquakes and tsunamis in the Philippines?",
+   "options": [
+    "PHIVOLCS",
+    "PAGASA (DOST)",
+    "DPWH-Bureau",
+    "DENR-EMB"
+   ],
+   "correct": "PHIVOLCS",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q32",
+   "text": "What is the epicenter of an earthquake?",
+   "options": [
+    "The surface point above the focus",
+    "The deepest point of the fault",
+    "The place where the tsunami hits",
+    "The machine recording the shaking"
+   ],
+   "correct": "The surface point above the focus",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q33",
+   "text": "What causes most volcanic eruptions to be explosive?",
+   "options": [
+    "Gas pressure building in thick magma",
+    "Cold rain falling into the crater",
+    "Wind blowing over the volcano's top",
+    "Sunlight heating the volcano's slopes"
+   ],
+   "correct": "Gas pressure building in thick magma",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q34",
+   "text": "What is saltwater intrusion?",
+   "options": [
+    "Seawater moving into fresh groundwater",
+    "Salt rain falling over the high mountains",
+    "Rivers carrying salt from the land",
+    "Fish adding salt to coastal wells"
+   ],
+   "correct": "Seawater moving into fresh groundwater",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q35",
+   "text": "PHIVOLCS raises a volcano to Alert Level 3 near your relatives' town. What should they do?",
+   "options": [
+    "Prepare to evacuate; follow LGU advice",
+    "Climb the volcano to see the crater glow",
+    "Ignore it until Alert Level 5 is raised",
+    "Move closer so they can watch the eruption"
+   ],
+   "correct": "Prepare to evacuate; follow LGU advice",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q36",
+   "text": "A province had both a strong earthquake and landslides in the same week, though it did not rain. What is the MOST likely link?",
+   "options": [
+    "Shaking loosened slopes and triggered slides",
+    "The landslides caused the earthquake later",
+    "Earthquakes always bring heavy rain clouds over towns",
+    "Landslides only happen when it is very dry"
+   ],
+   "correct": "Shaking loosened slopes and triggered slides",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q37",
+   "text": "In which direction do typhoons spin in the Northern Hemisphere?",
+   "options": [
+    "Counterclockwise",
+    "Clockwise",
+    "Straight line",
+    "They do not spin"
+   ],
+   "correct": "Counterclockwise",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q38",
+   "text": "Why are storm surges especially dangerous in shallow bays?",
+   "options": [
+    "Water piles up higher as it moves inland",
+    "Shallow water absorbs all wave energy",
+    "Bays push the whole typhoon back out to sea",
+    "Storm surges only happen in deep water"
+   ],
+   "correct": "Water piles up higher as it moves inland",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q39",
+   "text": "What triggers most landslides in the Philippines?",
+   "options": [
+    "Heavy or long rain soaking slopes",
+    "Strong sunlight drying the soil",
+    "Cold winds blowing down from the mountains",
+    "Fog forming in the morning"
+   ],
+   "correct": "Heavy or long rain soaking slopes",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q40",
+   "text": "Why should you avoid walking through floodwater?",
+   "options": [
+    "It can sweep you away and spread disease",
+    "It is always too cold for the skin",
+    "It makes the flood rise even faster than before",
+    "It turns into salt water when touched"
+   ],
+   "correct": "It can sweep you away and spread disease",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q41",
+   "text": "A tropical depression with weak winds is expected to stall over your province for two days. Which hazard should you prepare for MOST?",
+   "options": [
+    "Floods and landslides from heavy rain",
+    "Extreme wind damage to tall buildings",
+    "A tsunami from the slow-moving storm",
+    "Snowfall on the lowland rice fields"
+   ],
+   "correct": "Floods and landslides from heavy rain",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q42",
+   "text": "Two typhoons have the same wind speed. Typhoon P moves fast; Typhoon Q moves slowly. Which likely causes MORE flooding, and why?",
+   "options": [
+    "Q — it rains on the same area for longer",
+    "P — fast typhoons carry more rainwater",
+    "Both equal — speed has no effect at all",
+    "P — fast storms always create storm surges"
+   ],
+   "correct": "Q — it rains on the same area for longer",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q43",
+   "text": "What is a hazard?",
+   "options": [
+    "An event that could cause harm",
+    "A disaster that already happened",
+    "A rescue team in a barangay",
+    "A shelter for evacuated families"
+   ],
+   "correct": "An event that could cause harm",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q44",
+   "text": "Which describes an ipo-ipo?",
+   "options": [
+    "A small, spinning column of air",
+    "A slow, rising flood in a river",
+    "A crack in the ground after a quake",
+    "A long period of very hot days"
+   ],
+   "correct": "A small, spinning column of air",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q45",
+   "text": "How have humans modified landforms since the Neolithic?",
+   "options": [
+    "By farming, building, mining and reclaiming land",
+    "Only by planting forests on every mountain",
+    "Not at all — landforms change only naturally",
+    "Only by moving glaciers in the far polar regions"
+   ],
+   "correct": "By farming, building, mining and reclaiming land",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q46",
+   "text": "Which activity REDUCES flood and landslide risk?",
+   "options": [
+    "Watershed reforestation",
+    "Quarrying hillsides",
+    "Filling in coastal wetlands",
+    "Cutting mangroves"
+   ],
+   "correct": "Watershed reforestation",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q47",
+   "text": "Flooding in a city worsened after many wetlands and creeks were filled for subdivisions. What is the BEST explanation?",
+   "options": [
+    "Less space remained to store and drain water",
+    "Subdivisions attract more rainfall to the city",
+    "Filled creeks make the rain fall more slowly",
+    "Wetlands were the cause of floods all along"
+   ],
+   "correct": "Less space remained to store and drain water",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q48",
+   "text": "A barangay can fund only one project. Which BEST reduces long-term typhoon and flood risk?",
+   "options": [
+    "Replanting mangroves and uplands; clear drains",
+    "A larger stage for the barangay fiesta",
+    "A new paved parking lot right beside the river bank",
+    "Painting the barangay hall a new color"
+   ],
+   "correct": "Replanting mangroves and uplands; clear drains",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q49",
+   "text": "Which agency developed the iHeatMap?",
+   "options": [
+    "PAGASA",
+    "PHIVOLCS",
+    "DOH",
+    "DENR"
+   ],
+   "correct": "PAGASA",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q50",
+   "text": "What category is a heat index of 52 °C or higher?",
+   "options": [
+    "Extreme Danger",
+    "Caution",
+    "Extreme Caution",
+    "Danger"
+   ],
+   "correct": "Extreme Danger",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q51",
+   "text": "Why do cities often have higher heat index values than rural areas?",
+   "options": [
+    "Concrete and asphalt store heat",
+    "Cities are closer to the Sun",
+    "Rural areas have more paved roads",
+    "Trees in cities produce heat"
+   ],
+   "correct": "Concrete and asphalt store heat",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q52",
+   "text": "Which symptom suggests heat stroke rather than mild fatigue?",
+   "options": [
+    "Confusion and very hot skin",
+    "Feeling slightly thirsty",
+    "Mild tiredness after a day's work",
+    "Wanting to rest in shade"
+   ],
+   "correct": "Confusion and very hot skin",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q53",
+   "text": "How does the iHeatMap help an outdoor worker?",
+   "options": [
+    "Shows the hottest hours to avoid",
+    "Predicts typhoon landfall points",
+    "Measures river levels in his town",
+    "Lists earthquake-safe buildings"
+   ],
+   "correct": "Shows the hottest hours to avoid",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q54",
+   "text": "The iHeatMap shows Danger-level heat from 11 a.m. to 3 p.m. tomorrow. When should a barangay hold its clean-up drive?",
+   "options": [
+    "Early, before 9 a.m.",
+    "From 12 noon to 2 p.m.",
+    "At 1 p.m. for one hour",
+    "During the hottest hour"
+   ],
+   "correct": "Early, before 9 a.m.",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q55",
+   "text": "Which law is the Philippine DRRM Act?",
+   "options": [
+    "RA 10121",
+    "RA 9729",
+    "RA 7942 (mining)",
+    "RA 9147"
+   ],
+   "correct": "RA 10121",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q56",
+   "text": "What is a Go Bag?",
+   "options": [
+    "A 72-hour emergency supply kit",
+    "A school bag for new books",
+    "A bag for collecting garbage outside",
+    "A gift bag for relief donors"
+   ],
+   "correct": "A 72-hour emergency supply kit",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q57",
+   "text": "Which thematic area includes rebuilding homes and restoring livelihoods?",
+   "options": [
+    "Rehabilitation/Recovery",
+    "Prevention and Mitigation",
+    "Preparedness",
+    "Response"
+   ],
+   "correct": "Rehabilitation/Recovery",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q58",
+   "text": "Why should a family plan include a meeting point?",
+   "options": [
+    "Members can find each other if separated",
+    "It is where the Go Bag is thrown away",
+    "It is required for getting a new passport",
+    "It is where the typhoon is expected"
+   ],
+   "correct": "Members can find each other if separated",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q59",
+   "text": "After a flood, a barangay rebuilds houses in the same flood zone using the same weak materials. What is the problem?",
+   "options": [
+    "Risk stays high; no building back better",
+    "Nothing; rebuilding the very same way is ideal",
+    "Flood zones become safe after one flood",
+    "New houses always attract fewer floods"
+   ],
+   "correct": "Risk stays high; no building back better",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q60",
+   "text": "Your class designs a school DRRM plan for earthquakes. Which set of parts is MOST complete?",
+   "options": [
+    "Hazard map, drills, routes, roles, first-aid kits",
+    "Class picture, school song, uniform rules, canteen menu",
+    "Only a poster saying 'Be careful during earthquakes'",
+    "Only a phone number for the principal's office"
+   ],
+   "correct": "Hazard map, drills, routes, roles, first-aid kits",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Creating"
+  },
+  {
+   "id": "q61",
+   "text": "Why is Earth's distance from the Sun important for life?",
+   "options": [
+    "It keeps most water liquid on the surface",
+    "It makes Earth the hottest of all planets",
+    "It keeps Earth from having any seasons",
+    "It lets sunlight reach only the poles"
+   ],
+   "correct": "It keeps most water liquid on the surface",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q62",
+   "text": "A space probe finds a planet with liquid water, a thick ozone layer and a magnetic field. What would scientists most likely conclude?",
+   "options": [
+    "It cannot have life because it has water",
+    "It may be able to support life like Earth",
+    "It must be much closer to its star than Venus is to the Sun",
+    "It must have no atmosphere around it"
+   ],
+   "correct": "It may be able to support life like Earth",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q63",
+   "text": "Venus is about the same size as Earth but has a surface hot enough to melt lead. What BEST explains the difference?",
+   "options": [
+    "It has more oceans that store heat by day and release it at night",
+    "Its magnetic field pulls extra heat from the Sun inside",
+    "Its thick CO₂ atmosphere traps heat in a runaway greenhouse",
+    "It spins faster, so friction with air heats the surface"
+   ],
+   "correct": "Its thick CO₂ atmosphere traps heat in a runaway greenhouse",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q64",
+   "text": "A student says Mars could easily support human life because it has water ice. Which judgment is BEST?",
+   "options": [
+    "Strong claim — water ice alone is enough for humans to live there for good",
+    "Strong claim — Mars is closer to the Sun than Earth is",
+    "Weak claim — Mars has too much oxygen in its thick air",
+    "Weak claim — Mars lacks breathable air, liquid water and warmth"
+   ],
+   "correct": "Weak claim — Mars lacks breathable air, liquid water and warmth",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q65",
+   "text": "Which gas is the most important greenhouse gas released by burning fossil fuels?",
+   "options": [
+    "Carbon dioxide",
+    "Nitrogen",
+    "Oxygen",
+    "Water vapor from oceans"
+   ],
+   "correct": "Carbon dioxide",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q66",
+   "text": "Without any greenhouse effect, what would Earth be like?",
+   "options": [
+    "Much warmer than now",
+    "Too cold for most life",
+    "Covered in thick clouds",
+    "Exactly the same as now"
+   ],
+   "correct": "Too cold for most life",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q67",
+   "text": "A city replaces many diesel jeepneys with electric ones charged by solar power. How does this affect the greenhouse effect?",
+   "options": [
+    "It raises CO₂ emissions, speeding up warming",
+    "It removes all greenhouse gases from the city",
+    "It lowers CO₂ emissions, slowing extra warming",
+    "It has no effect, since vehicles emit only heat"
+   ],
+   "correct": "It lowers CO₂ emissions, slowing extra warming",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q68",
+   "text": "A post claims that because CO₂ is natural, adding more of it cannot cause warming. Which evaluation is BEST?",
+   "options": [
+    "Valid — natural gases never change Earth's average temperature at all",
+    "Valid — only man-made gases like CFCs can trap any heat",
+    "Invalid — CO₂ is not natural, so the whole post is wrong",
+    "Invalid — extra CO₂ traps more heat, even if the gas is natural"
+   ],
+   "correct": "Invalid — extra CO₂ traps more heat, even if the gas is natural",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q69",
+   "text": "What do you call the boundary where one plate sinks beneath another?",
+   "options": [
+    "Subduction zone",
+    "Rift valley",
+    "Transform fault",
+    "Mid-ocean ridge"
+   ],
+   "correct": "Subduction zone",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q70",
+   "text": "Why does the Philippines have many volcanoes?",
+   "options": [
+    "It sits right at the center of one large and very stable plate",
+    "It lies along subduction zones in the Ring of Fire",
+    "Its islands are made only of limestone rock",
+    "Its mountains were all built by strong winds"
+   ],
+   "correct": "It lies along subduction zones in the Ring of Fire",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q71",
+   "text": "A geologist finds marine fossils high on a Philippine mountain. What does this MOST likely show?",
+   "options": [
+    "Sea animals once climbed up to the mountain top",
+    "The mountain was built by people a long time ago",
+    "The rocks formed under the sea and were later uplifted",
+    "The fossils were carried up the slopes by heavy typhoon winds"
+   ],
+   "correct": "The rocks formed under the sea and were later uplifted",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q72",
+   "text": "Earthquakes along the Philippine Trench are often deeper the farther west you go. What does this pattern show?",
+   "options": [
+    "The islands are slowly moving apart from each other each year",
+    "The trench is filling up with new lava rock",
+    "The earthquakes are caused only by typhoons",
+    "A plate is sinking at an angle beneath the islands"
+   ],
+   "correct": "A plate is sinking at an angle beneath the islands",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q73",
+   "text": "Which Philippine volcano is famous for its near-perfect cone shape?",
+   "options": [
+    "Mayon",
+    "Taal",
+    "Pinatubo",
+    "Apo"
+   ],
+   "correct": "Mayon",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q74",
+   "text": "Why is the Philippines considered a biodiversity hotspot?",
+   "options": [
+    "It has very few plants and animals left",
+    "It has many endemic species that are under threat",
+    "Its species are all found in many other countries too",
+    "It has no forests or coral reefs anymore"
+   ],
+   "correct": "It has many endemic species that are under threat",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q75",
+   "text": "A student wants to show how Taal Volcano sits inside a lake. Which material BEST shows this?",
+   "options": [
+    "A list of all the typhoons that hit Batangas each year",
+    "A photo of a coral reef in Palawan",
+    "A cross-section diagram of the volcano and lake",
+    "A table of rice harvests in Central Luzon"
+   ],
+   "correct": "A cross-section diagram of the volcano and lake",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q76",
+   "text": "A town plans to turn a forest with endemic hornbills into a golf course. Which judgment is BEST supported by science?",
+   "options": [
+    "Wise — hornbills can easily move to any other country's forests",
+    "Wise — golf courses provide the very same habitat that natural forests give",
+    "Unwise — but only because golf courses are expensive to build",
+    "Unwise — losing the habitat may wipe out species found nowhere else"
+   ],
+   "correct": "Unwise — losing the habitat may wipe out species found nowhere else",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q77",
+   "text": "Which type of rock forms from cooled magma or lava?",
+   "options": [
+    "Igneous",
+    "Sedimentary",
+    "Metamorphic",
+    "Organic"
+   ],
+   "correct": "Igneous",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q78",
+   "text": "Why is clay soil good for making bricks and pottery?",
+   "options": [
+    "It is very loose and never holds a shape",
+    "It is sticky when wet and hardens when fired",
+    "It contains metals that melt and glue it together in the kiln",
+    "It dissolves in water and leaves no trace"
+   ],
+   "correct": "It is sticky when wet and hardens when fired",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q79",
+   "text": "A farmer's sandy soil dries out quickly. Which material should she add to hold more water?",
+   "options": [
+    "More coarse sand",
+    "Crushed gravel",
+    "Compost or organic matter",
+    "Plastic pellets and foam bits"
+   ],
+   "correct": "Compost or organic matter",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q80",
+   "text": "A river below a gold mine turns orange and its fish die. What is the MOST likely cause?",
+   "options": [
+    "The river naturally changes color each summer",
+    "Gold dissolved in the water made the fish grow too heavy",
+    "Rain washed extra oxygen into the river water",
+    "Acid and metals from mine waste entered the water"
+   ],
+   "correct": "Acid and metals from mine waste entered the water",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q81",
+   "text": "What is the first thing to do indoors when an earthquake starts?",
+   "options": [
+    "Duck, cover and hold",
+    "Run outside at once",
+    "Stand near a glass window",
+    "Use the elevator"
+   ],
+   "correct": "Duck, cover and hold",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q82",
+   "text": "Why can a tsunami follow a strong undersea earthquake?",
+   "options": [
+    "The wind becomes very strong right after the quake",
+    "The sea floor shifts and pushes a huge volume of water",
+    "The Moon pulls the water upward during every strong earthquake",
+    "Rain from the earthquake fills up the ocean quickly"
+   ],
+   "correct": "The sea floor shifts and pushes a huge volume of water",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q83",
+   "text": "After a strong coastal earthquake, the sea suddenly pulls back far from the shore. What should people do?",
+   "options": [
+    "Walk out to collect the stranded fish",
+    "Wait on the beach to watch the waves",
+    "Move to high ground immediately",
+    "Stay home"
+   ],
+   "correct": "Move to high ground immediately",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q84",
+   "text": "A coastal town pumps so much groundwater that wells turn salty. Which solution is BEST?",
+   "options": [
+    "Dig the wells deeper so they reach even more seawater",
+    "Add more salt to the wells so that the taste of the water stays the same",
+    "Pump even faster so the seawater has no time to enter",
+    "Limit pumping and collect rainwater to recharge the aquifer"
+   ],
+   "correct": "Limit pumping and collect rainwater to recharge the aquifer",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q85",
+   "text": "Which agency issues tropical cyclone wind signals in the Philippines?",
+   "options": [
+    "PAGASA",
+    "PHIVOLCS",
+    "DENR",
+    "DOH"
+   ],
+   "correct": "PAGASA",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q86",
+   "text": "Why do typhoons weaken after they cross land?",
+   "options": [
+    "They gain too much heat from the hot ground",
+    "They lose the warm ocean water that fuels them",
+    "The mountains add more and more moisture to the storm",
+    "They spin faster and break apart into wind"
+   ],
+   "correct": "They lose the warm ocean water that fuels them",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q87",
+   "text": "A storm surge warning says water may rise 3 m above normal tide. Your house is 1 m above sea level near the shore. What should you do?",
+   "options": [
+    "Stay inside and close the windows",
+    "Move all the valuables down to the first floor",
+    "Evacuate inland to higher ground early",
+    "Go to the beach to check the waves"
+   ],
+   "correct": "Evacuate inland to higher ground early",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q88",
+   "text": "Two towns get the same heavy rain. Town A has bare hills; Town B has forested hills. Which town is more likely to have flash floods, and why?",
+   "options": [
+    "Town B — trees push the rainwater downhill faster",
+    "Town A — bare hills absorb rain",
+    "Town B — forests always make the rain much heavier",
+    "Town A — bare soil lets water run off quickly"
+   ],
+   "correct": "Town A — bare soil lets water run off quickly",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q89",
+   "text": "What is the term for the chance that a hazard will cause harm to people and property?",
+   "options": [
+    "Risk",
+    "Hazard",
+    "Exposure",
+    "Disaster"
+   ],
+   "correct": "Risk",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q90",
+   "text": "Why do thunderstorms make it dangerous to stay in an open field?",
+   "options": [
+    "The rain becomes far too heavy for people to breathe in it",
+    "Lightning tends to strike the tallest objects nearby",
+    "The thunder can break windows far away",
+    "The wind always blows people into the air"
+   ],
+   "correct": "Lightning tends to strike the tallest objects nearby",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q91",
+   "text": "A heat wave is forecast for your town this week. Which is the BEST action for a family?",
+   "options": [
+    "Do heavy chores outdoors at noon",
+    "Wear thick dark clothes whenever they go outside to play",
+    "Drink water often and stay indoors at midday",
+    "Drink only soft drinks and coffee"
+   ],
+   "correct": "Drink water often and stay indoors at midday",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q92",
+   "text": "A town that built houses on a riverbank floods every typhoon, while a nearby town on higher ground does not. What BEST explains this?",
+   "options": [
+    "Luck — floods choose their towns completely at random",
+    "Weather — it never rains at all on the town that is on high ground",
+    "Size — larger towns always flood more than small ones",
+    "Exposure — the first town sits in the flood-prone zone"
+   ],
+   "correct": "Exposure — the first town sits in the flood-prone zone",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q93",
+   "text": "What does the heat index measure?",
+   "options": [
+    "How hot it feels when humidity is added",
+    "How hot the ground is at noon",
+    "How much rain fell over the whole city in a single day",
+    "How strong the wind blows"
+   ],
+   "correct": "How hot it feels when humidity is added",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q94",
+   "text": "The iHeatMap shows \"Extreme Caution\" for your school tomorrow afternoon. What should the school do with the outdoor program?",
+   "options": [
+    "Hold it at 1 p.m. as planned",
+    "Move it indoors or to early morning",
+    "Add more running drills at noon",
+    "Ask all students to wear thick jackets during the program"
+   ],
+   "correct": "Move it indoors or to early morning",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q95",
+   "text": "Two cities have the same air temperature, but City X feels much hotter. What MOST likely explains this?",
+   "options": [
+    "City X has more trees that block all the wind",
+    "City X is closer to the Moon than City Y",
+    "City X has higher humidity, so sweat cools the body less",
+    "City X has fewer people living and walking in its streets"
+   ],
+   "correct": "City X has higher humidity, so sweat cools the body less",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q96",
+   "text": "A barangay official says heat warnings are only for the elderly. Which judgment is BEST?",
+   "options": [
+    "Correct — young people never suffer from any heat illness at any temperature at all",
+    "Correct — heat only affects people who already have heart disease",
+    "Wrong — heat warnings are meant only for animals and crops",
+    "Wrong — anyone, especially outdoor workers and children, can suffer heat illness"
+   ],
+   "correct": "Wrong — anyone, especially outdoor workers and children, can suffer heat illness",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q97",
+   "text": "Which agency leads disaster risk reduction and management at the national level?",
+   "options": [
+    "NDRRMC",
+    "PAGASA",
+    "DepEd",
+    "DTI"
+   ],
+   "correct": "NDRRMC",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q98",
+   "text": "Why should a DRRM plan be practiced through drills?",
+   "options": [
+    "So the plan can be kept secret from the community",
+    "So people can act quickly and calmly during a real event",
+    "So the hazards will stop happening in the community in the future",
+    "So the barangay does not need any warning systems"
+   ],
+   "correct": "So people can act quickly and calmly during a real event",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q99",
+   "text": "Your family lives near a river that floods often. What should be FIRST in your family DRRM plan?",
+   "options": [
+    "A list of favorite places to eat out",
+    "A schedule of the family's TV shows",
+    "An evacuation route to a safe, higher place",
+    "A plan to build a bigger house right on the riverbank"
+   ],
+   "correct": "An evacuation route to a safe, higher place",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q100",
+   "text": "A school's evacuation drill took 15 minutes because students crowded one stairway. What is the BEST improvement?",
+   "options": [
+    "Cancel the drills because they waste class time",
+    "Tell the students to run faster down the same crowded stairway",
+    "Keep the drill but skip the headcount afterward",
+    "Assign each room its own exit route and practice again"
+   ],
+   "correct": "Assign each room its own exit route and practice again",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "r3-te-01",
+   "text": "Water existing in three states on Earth is important because it",
+   "options": [
+    "drives the water cycle that moves water around",
+    "keeps all the water frozen at the poles",
+    "stops rain from ever reaching the land",
+    "makes every lake salty over a long time"
+   ],
+   "correct": "drives the water cycle that moves water around",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-02",
+   "text": "Earth's atmosphere acts like a blanket because it",
+   "options": [
+    "traps some heat so nights do not freeze",
+    "blocks all sunlight from reaching the ground",
+    "removes all heat from the planet at night",
+    "holds no gases that absorb heat"
+   ],
+   "correct": "traps some heat so nights do not freeze",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-03",
+   "text": "Life on Earth needs liquid water, a stable temperature, an energy source and",
+   "options": [
+    "the right chemistry",
+    "a ring system",
+    "a thick crust of ice",
+    "no atmosphere at all"
+   ],
+   "correct": "the right chemistry",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-04",
+   "text": "Releasing CFCs into the air is harmful because CFCs",
+   "options": [
+    "destroy the ozone high in the atmosphere",
+    "make the air far too rich in oxygen gas",
+    "cause water in lakes to boil at night",
+    "turn rainwater into salty sea water"
+   ],
+   "correct": "destroy the ozone high in the atmosphere",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-05",
+   "text": "Burning coal, oil and gas releases mainly",
+   "options": [
+    "carbon dioxide",
+    "oxygen gas",
+    "pure ozone",
+    "nitrogen gas"
+   ],
+   "correct": "carbon dioxide",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-06",
+   "text": "Using renewable energy reduces the enhanced greenhouse effect because it",
+   "options": [
+    "produces little or no greenhouse gas",
+    "creates more coal for use in the future",
+    "traps more infrared radiation",
+    "makes the Sun shine less brightly"
+   ],
+   "correct": "produces little or no greenhouse gas",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-07",
+   "text": "Maintaining aircons and refrigerators helps the climate because",
+   "options": [
+    "refrigerant gas leaks are prevented",
+    "they make the whole room much hotter",
+    "they produce oxygen for the whole house",
+    "they stop all use of electricity at home"
+   ],
+   "correct": "refrigerant gas leaks are prevented",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-08",
+   "text": "Reducing food waste helps the climate because rotting food in landfills",
+   "options": [
+    "releases methane, a greenhouse gas",
+    "absorbs carbon dioxide from the air",
+    "produces fresh oxygen for the city",
+    "reflects sunlight back to space"
+   ],
+   "correct": "releases methane, a greenhouse gas",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-09",
+   "text": "The layer of Earth found between the crust and the core is the",
+   "options": [
+    "mantle",
+    "inner core",
+    "ocean floor",
+    "hydrosphere"
+   ],
+   "correct": "mantle",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-10",
+   "text": "Volcanoes in the Philippines are found mostly along",
+   "options": [
+    "subduction zones where plates meet",
+    "the middle of large, stable plates",
+    "areas far from any trench",
+    "places with no magma below"
+   ],
+   "correct": "subduction zones where plates meet",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-11",
+   "text": "A relief map is useful because it shows",
+   "options": [
+    "the heights and shapes of land",
+    "the number of people in each town",
+    "the colors of the provincial flags",
+    "the names of all the plants found"
+   ],
+   "correct": "the heights and shapes of land",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-12",
+   "text": "The windward side of a mountain usually gets",
+   "options": [
+    "more rain than the leeward side",
+    "less rain than the leeward side",
+    "no rain at any time",
+    "only snow in summer"
+   ],
+   "correct": "more rain than the leeward side",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-13",
+   "text": "A rock formed from layers of sediment pressed together is",
+   "options": [
+    "sedimentary",
+    "igneous",
+    "metamorphic",
+    "volcanic glass"
+   ],
+   "correct": "sedimentary",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-14",
+   "text": "Metamorphic rocks form when rocks are changed by",
+   "options": [
+    "heat and pressure",
+    "wind and rain only",
+    "plants growing on them",
+    "cooling of lava in the air"
+   ],
+   "correct": "heat and pressure",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-15",
+   "text": "The fault line that runs through parts of Metro Manila is the",
+   "options": [
+    "West Valley Fault",
+    "San Andreas Fault",
+    "Philippine Trench",
+    "Manila Trench"
+   ],
+   "correct": "West Valley Fault",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-16",
+   "text": "The National Building Code helps reduce earthquake damage by",
+   "options": [
+    "setting rules for safe construction",
+    "stopping all earthquakes",
+    "moving faults away from the cities",
+    "predicting the exact day of quakes"
+   ],
+   "correct": "setting rules for safe construction",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-17",
+   "text": "Hazard becomes a disaster when",
+   "options": [
+    "people and property are exposed",
+    "the hazard happens in an empty area",
+    "there is no damage to anything at all",
+    "everyone in the area has prepared well"
+   ],
+   "correct": "people and property are exposed",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-18",
+   "text": "Higher tropical cyclone wind signal numbers mean",
+   "options": [
+    "stronger winds are expected",
+    "weaker winds are expected soon",
+    "the typhoon has ended",
+    "only rain is expected"
+   ],
+   "correct": "stronger winds are expected",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-19",
+   "text": "Building houses on riverbanks increases risk because the people are",
+   "options": [
+    "more exposed to floods",
+    "farther from flooding",
+    "protected by the river",
+    "less vulnerable to storms"
+   ],
+   "correct": "more exposed to floods",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-20",
+   "text": "Nature-based solutions to hazards use",
+   "options": [
+    "forests, wetlands and reefs",
+    "only concrete walls and dams",
+    "more mining and quarrying",
+    "cutting trees to clear land"
+   ],
+   "correct": "forests, wetlands and reefs",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-21",
+   "text": "Heat stroke is more dangerous than heat exhaustion because",
+   "options": [
+    "the body can no longer cool itself",
+    "the person only feels a little thirsty",
+    "it happens only in cold places",
+    "it lasts for just a few seconds"
+   ],
+   "correct": "the body can no longer cool itself",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-22",
+   "text": "Planting trees in a city helps lower heat because trees",
+   "options": [
+    "give shade and cool the air",
+    "absorb more heat into roads",
+    "block all wind from entering",
+    "reflect heat into buildings"
+   ],
+   "correct": "give shade and cool the air",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-23",
+   "text": "A Go Bag is prepared to",
+   "options": [
+    "provide supplies for the first days of evacuation",
+    "store decorations for the coming holidays",
+    "keep school projects safe from the rain",
+    "replace the barangay evacuation center"
+   ],
+   "correct": "provide supplies for the first days of evacuation",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-te-24",
+   "text": "The Philippine DRRM Act is",
+   "options": [
+    "RA 10121",
+    "RA 9729",
+    "RA 6969",
+    "RA 7942"
+   ],
+   "correct": "RA 10121",
+   "competency": "GENSCI-11-T3-W10-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  }
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

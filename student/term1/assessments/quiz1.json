@@ -1,272 +1,575 @@
 {
-  "title": "Quiz 1 — Physics in Real Life & Motion",
-  "coverage": "Weeks 1–2",
-  "items": 20,
-  "competencies": [
-    "GENSCI-11-T1-W1-C1",
-    "GENSCI-11-T1-W2-C1"
-  ],
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "A rice cooker switches from COOK to WARM by itself once the water is used up. Which area of daily life does this physics application MOST directly improve?",
-      "options": [
-        "Household tasks",
-        "Health and safety",
-        "Work productivity",
-        "Leisure and recreation"
-      ],
-      "correct": "Household tasks",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q2",
-      "text": "Which statement BEST describes translational motion?",
-      "options": [
-        "Every part of the object moves the same distance in the same direction",
-        "The object turns around an axis that stays in one place",
-        "Points far from the center move faster than points near it",
-        "The object moves back and forth around one resting position"
-      ],
-      "correct": "Every part of the object moves the same distance in the same direction",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q3",
-      "text": "Which of the following is an example of PURELY rotational motion?",
-      "options": [
-        "A ceiling fan blade spinning in place",
-        "A ball rolling across the classroom floor",
-        "A jeepney moving along a straight road",
-        "A child sliding down a straight slide"
-      ],
-      "correct": "A ceiling fan blade spinning in place",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "Which quantity is measured in radians per second (rad/s)?",
-      "options": [
-        "Angular velocity",
-        "Linear velocity",
-        "Angular displacement",
-        "Angular acceleration"
-      ],
-      "correct": "Angular velocity",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q5",
-      "text": "In the equation v = r × ω, what does r stand for?",
-      "options": [
-        "Distance of the point from the axis",
-        "Number of turns made per minute",
-        "Time needed for one full turn",
-        "Angle swept by the object in radians"
-      ],
-      "correct": "Distance of the point from the axis",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q6",
-      "text": "A wheel of radius 0.5 m turns at an angular velocity of 4 rad/s. What is the linear speed of a point on its rim?",
-      "options": [
-        "2.0 m/s",
-        "0.125 m/s",
-        "4.5 m/s",
-        "8.0 m/s"
-      ],
-      "correct": "2.0 m/s",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q7",
-      "text": "Ana sits near the edge of a turning merry-go-round while Ben sits near the center. Which statement about the two of them is TRUE?",
-      "options": [
-        "Same angular velocity, but Ana has the greater linear speed",
-        "Same linear speed, but Ben has the greater angular velocity",
-        "Ana has both the greater angular velocity and linear speed",
-        "Ben has the greater linear speed because he is near the axis"
-      ],
-      "correct": "Same angular velocity, but Ana has the greater linear speed",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q8",
-      "text": "Which branch of science studies matter, energy, motion and force, and how they interact?",
-      "options": [
-        "Physics",
-        "Chemistry",
-        "Biology",
-        "Geology"
-      ],
-      "correct": "Physics",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q9",
-      "text": "A bowling ball rolls down the lane without slipping. Which description of its motion is MOST accurate?",
-      "options": [
-        "It translates and rotates at the same time",
-        "It only translates, since its center moves forward",
-        "It only rotates, since each point circles the center",
-        "It slides forward while it does not spin at all"
-      ],
-      "correct": "It translates and rotates at the same time",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q10",
-      "text": "Which statement does NOT describe physics improving daily life?",
-      "options": [
-        "Adding heavy weight to a bicycle makes braking easier",
-        "Seatbelts stop the body more gradually during a crash",
-        "Eyeglass lenses bend light so images focus clearly",
-        "Water pumps use pressure to lift water to upper floors"
-      ],
-      "correct": "Adding heavy weight to a bicycle makes braking easier",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q11",
-      "text": "A store owner must load heavy sacks of rice onto a truck. Which choice uses physics to make the job need LESS force?",
-      "options": [
-        "Push the sacks up a long, gently sloped ramp",
-        "Lift each sack straight up as fast as possible",
-        "Carry two sacks at a time to finish sooner",
-        "Drag the sacks across the rough cement floor"
-      ],
-      "correct": "Push the sacks up a long, gently sloped ramp",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q12",
-      "text": "Angular displacement is usually measured in which unit?",
-      "options": [
-        "Radians",
-        "Meters",
-        "Meters per second",
-        "Newtons"
-      ],
-      "correct": "Radians",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q13",
-      "text": "What is the angular displacement of an object after ONE complete rotation?",
-      "options": [
-        "2π radians",
-        "π radians",
-        "π/2 radians",
-        "4π radians"
-      ],
-      "correct": "2π radians",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q14",
-      "text": "Which pair correctly matches a linear quantity with its angular counterpart?",
-      "options": [
-        "Velocity (m/s) ↔ angular velocity (rad/s)",
-        "Displacement (m) ↔ angular velocity (rad/s)",
-        "Acceleration (m/s²) ↔ angular displacement (rad)",
-        "Velocity (m/s) ↔ angular acceleration (rad/s²)"
-      ],
-      "correct": "Velocity (m/s) ↔ angular velocity (rad/s)",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "A bicycle wheel of radius 0.3 m spins at 6 rad/s. What is the linear speed of the tire's edge?",
-      "options": [
-        "1.8 m/s",
-        "0.05 m/s",
-        "6.3 m/s",
-        "20 m/s"
-      ],
-      "correct": "1.8 m/s",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q16",
-      "text": "A barangay wants fewer injuries among tricycle passengers when the driver brakes suddenly. Which measure is MOST effective, based on physics?",
-      "options": [
-        "Install seatbelts that hold passengers in their seats",
-        "Paint the tricycle in brighter, easy-to-see colors",
-        "Use a louder horn so other drivers hear it sooner",
-        "Put softer foam on the floor of the passenger sidecar"
-      ],
-      "correct": "Install seatbelts that hold passengers in their seats",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q17",
-      "text": "What does the equation d = r × θ relate?",
-      "options": [
-        "Arc length to the angle turned (in radians)",
-        "Speed to the time of one full rotation",
-        "Force to the length of the lever arm",
-        "Mass to the radius of the turning body"
-      ],
-      "correct": "Arc length to the angle turned (in radians)",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "A phone's GPS finds your location by timing signals sent from satellites. What carries these signals?",
-      "options": [
-        "Radio waves",
-        "Sound waves",
-        "Ultrasound pulses",
-        "Infrared heat"
-      ],
-      "correct": "Radio waves",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q19",
-      "text": "Passengers lurch forward when a jeepney suddenly brakes. Which explanation is correct?",
-      "options": [
-        "Their bodies keep moving forward because of inertia",
-        "The brakes push the passengers forward with a force",
-        "Air rushes in from behind and pushes them forward",
-        "Gravity pulls them toward the front of the jeepney"
-      ],
-      "correct": "Their bodies keep moving forward because of inertia",
-      "competency": "GENSCI-11-T1-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q20",
-      "text": "A bike shop says: \"At the same wheel angular velocity, a bike with bigger wheels moves faster.\" Which judgment is BEST supported by v = r × ω?",
-      "options": [
-        "True: a larger radius gives a greater linear speed",
-        "False: wheel size never affects a bicycle's speed",
-        "False: bigger wheels always have smaller angular velocity",
-        "True: bigger wheels are heavier, so they gain momentum"
-      ],
-      "correct": "True: a larger radius gives a greater linear speed",
-      "competency": "GENSCI-11-T1-W2-C1",
-      "bloomLevel": "Evaluating"
-    }
-  ]
+ "title": "Quiz 1 — Physics in Real Life & Motion",
+ "coverage": "Weeks 1–2",
+ "items": 20,
+ "competencies": [
+  "GENSCI-11-T1-W1-C1",
+  "GENSCI-11-T1-W2-C1"
+ ],
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "A rice cooker switches from COOK to WARM by itself once the water is used up. Which area of daily life does this physics application MOST directly improve?",
+   "options": [
+    "Household tasks",
+    "Health and safety",
+    "Work productivity",
+    "Leisure and recreation"
+   ],
+   "correct": "Household tasks",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q2",
+   "text": "Which statement BEST describes translational motion?",
+   "options": [
+    "Every part of the object moves the same distance in the same direction",
+    "The object turns around an axis that stays in one place",
+    "Points far from the center move faster than points near it",
+    "The object moves back and forth around one resting position"
+   ],
+   "correct": "Every part of the object moves the same distance in the same direction",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q3",
+   "text": "Which of the following is an example of PURELY rotational motion?",
+   "options": [
+    "A ceiling fan blade spinning in place",
+    "A ball rolling across the classroom floor",
+    "A jeepney moving along a straight road",
+    "A child sliding down a straight slide"
+   ],
+   "correct": "A ceiling fan blade spinning in place",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "Which quantity is measured in radians per second (rad/s)?",
+   "options": [
+    "Angular velocity",
+    "Linear velocity",
+    "Angular displacement",
+    "Angular acceleration"
+   ],
+   "correct": "Angular velocity",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q5",
+   "text": "In the equation v = r × ω, what does r stand for?",
+   "options": [
+    "Distance of the point from the axis",
+    "Number of turns made per minute",
+    "Time needed for one full turn",
+    "Angle swept by the object in radians"
+   ],
+   "correct": "Distance of the point from the axis",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q6",
+   "text": "A wheel of radius 0.5 m turns at an angular velocity of 4 rad/s. What is the linear speed of a point on its rim?",
+   "options": [
+    "2.0 m/s",
+    "0.125 m/s",
+    "4.5 m/s",
+    "8.0 m/s"
+   ],
+   "correct": "2.0 m/s",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q7",
+   "text": "Ana sits near the edge of a turning merry-go-round while Ben sits near the center. Which statement about the two of them is TRUE?",
+   "options": [
+    "Same angular velocity, but Ana has the greater linear speed",
+    "Same linear speed, but Ben has the greater angular velocity",
+    "Ana has both the greater angular velocity and linear speed",
+    "Ben has the greater linear speed because he is near the axis"
+   ],
+   "correct": "Same angular velocity, but Ana has the greater linear speed",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q8",
+   "text": "Which branch of science studies matter, energy, motion and force, and how they interact?",
+   "options": [
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Geology"
+   ],
+   "correct": "Physics",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q9",
+   "text": "A bowling ball rolls down the lane without slipping. Which description of its motion is MOST accurate?",
+   "options": [
+    "It translates and rotates at the same time",
+    "It only translates, since its center moves forward",
+    "It only rotates, since each point circles the center",
+    "It slides forward while it does not spin at all"
+   ],
+   "correct": "It translates and rotates at the same time",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q10",
+   "text": "Which statement does NOT describe physics improving daily life?",
+   "options": [
+    "Adding heavy weight to a bicycle makes braking easier",
+    "Seatbelts stop the body more gradually during a crash",
+    "Eyeglass lenses bend light so images focus clearly",
+    "Water pumps use pressure to lift water to upper floors"
+   ],
+   "correct": "Adding heavy weight to a bicycle makes braking easier",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q11",
+   "text": "A store owner must load heavy sacks of rice onto a truck. Which choice uses physics to make the job need LESS force?",
+   "options": [
+    "Push the sacks up a long, gently sloped ramp",
+    "Lift each sack straight up as fast as possible",
+    "Carry two sacks at a time to finish sooner",
+    "Drag the sacks across the rough cement floor"
+   ],
+   "correct": "Push the sacks up a long, gently sloped ramp",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q12",
+   "text": "Angular displacement is usually measured in which unit?",
+   "options": [
+    "Radians",
+    "Meters",
+    "Meters per second",
+    "Newtons"
+   ],
+   "correct": "Radians",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q13",
+   "text": "What is the angular displacement of an object after ONE complete rotation?",
+   "options": [
+    "2π radians",
+    "π radians",
+    "π/2 radians",
+    "4π radians"
+   ],
+   "correct": "2π radians",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q14",
+   "text": "Which pair correctly matches a linear quantity with its angular counterpart?",
+   "options": [
+    "Velocity (m/s) ↔ angular velocity (rad/s)",
+    "Displacement (m) ↔ angular velocity (rad/s)",
+    "Acceleration (m/s²) ↔ angular displacement (rad)",
+    "Velocity (m/s) ↔ angular acceleration (rad/s²)"
+   ],
+   "correct": "Velocity (m/s) ↔ angular velocity (rad/s)",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "A bicycle wheel of radius 0.3 m spins at 6 rad/s. What is the linear speed of the tire's edge?",
+   "options": [
+    "1.8 m/s",
+    "0.05 m/s",
+    "6.3 m/s",
+    "20 m/s"
+   ],
+   "correct": "1.8 m/s",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q16",
+   "text": "A barangay wants fewer injuries among tricycle passengers when the driver brakes suddenly. Which measure is MOST effective, based on physics?",
+   "options": [
+    "Install seatbelts that hold passengers in their seats",
+    "Paint the tricycle in brighter, easy-to-see colors",
+    "Use a louder horn so other drivers hear it sooner",
+    "Put softer foam on the floor of the passenger sidecar"
+   ],
+   "correct": "Install seatbelts that hold passengers in their seats",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q17",
+   "text": "What does the equation d = r × θ relate?",
+   "options": [
+    "Arc length to the angle turned (in radians)",
+    "Speed to the time of one full rotation",
+    "Force to the length of the lever arm",
+    "Mass to the radius of the turning body"
+   ],
+   "correct": "Arc length to the angle turned (in radians)",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "A phone's GPS finds your location by timing signals sent from satellites. What carries these signals?",
+   "options": [
+    "Radio waves",
+    "Sound waves",
+    "Ultrasound pulses",
+    "Infrared heat"
+   ],
+   "correct": "Radio waves",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q19",
+   "text": "Passengers lurch forward when a jeepney suddenly brakes. Which explanation is correct?",
+   "options": [
+    "Their bodies keep moving forward because of inertia",
+    "The brakes push the passengers forward with a force",
+    "Air rushes in from behind and pushes them forward",
+    "Gravity pulls them toward the front of the jeepney"
+   ],
+   "correct": "Their bodies keep moving forward because of inertia",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q20",
+   "text": "A bike shop says: \"At the same wheel angular velocity, a bike with bigger wheels moves faster.\" Which judgment is BEST supported by v = r × ω?",
+   "options": [
+    "True: a larger radius gives a greater linear speed",
+    "False: wheel size never affects a bicycle's speed",
+    "False: bigger wheels always have smaller angular velocity",
+    "True: bigger wheels are heavier, so they gain momentum"
+   ],
+   "correct": "True: a larger radius gives a greater linear speed",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "r1-quiz1-01",
+   "text": "Physics is best described as the science of",
+   "options": [
+    "matter, energy, motion and force",
+    "living things, their cells and their organs",
+    "substances, mixtures and how they react",
+    "rocks, soil, landforms and the oceans"
+   ],
+   "correct": "matter, energy, motion and force",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-02",
+   "text": "A rice cooker switches to \"warm\" on its own because a",
+   "options": [
+    "temperature sensor detects the change",
+    "timer counts exactly twenty minutes",
+    "light sensor sees the rice turn white",
+    "pressure valve releases all the steam"
+   ],
+   "correct": "temperature sensor detects the change",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-03",
+   "text": "A refrigerator keeps food cold because its refrigerant",
+   "options": [
+    "absorbs heat inside and releases it outside",
+    "creates cold air from electricity alone",
+    "blocks all heat from entering the box",
+    "freezes the water in the food directly"
+   ],
+   "correct": "absorbs heat inside and releases it outside",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-04",
+   "text": "An electric fan cools your skin mainly by speeding up the",
+   "options": [
+    "evaporation of sweat",
+    "production of cold air",
+    "cooling of the motor",
+    "heating of the room"
+   ],
+   "correct": "evaporation of sweat",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-05",
+   "text": "Water from an elevated tank flows strongly to faucets because water pressure",
+   "options": [
+    "increases with the depth of the water",
+    "decreases as the tank is placed higher",
+    "is the same at every height of the tank",
+    "depends only on the size of the faucet"
+   ],
+   "correct": "increases with the depth of the water",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-06",
+   "text": "Seatbelts and airbags reduce injuries mainly because they",
+   "options": [
+    "make the body stop more slowly",
+    "make the car stop more quickly",
+    "push the passenger away from the seat",
+    "remove the force of the crash entirely"
+   ],
+   "correct": "make the body stop more slowly",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-07",
+   "text": "Eyeglasses help a person see clearly because their lenses",
+   "options": [
+    "refract (bend) light",
+    "absorb most of the light",
+    "reflect all light away",
+    "produce their own light"
+   ],
+   "correct": "refract (bend) light",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-08",
+   "text": "Rubber mats are placed near bathroom doors to",
+   "options": [
+    "increase friction so feet do not slip",
+    "decrease friction so water flows away",
+    "absorb sound from the running water",
+    "reflect light so the floor looks clean"
+   ],
+   "correct": "increase friction so feet do not slip",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-09",
+   "text": "In health care, X-rays are used to",
+   "options": [
+    "see bones and organs inside the body",
+    "kill germs in drinking water",
+    "measure body temperature quickly",
+    "test hearing in young children"
+   ],
+   "correct": "see bones and organs inside the body",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-10",
+   "text": "A door handle placed far from the hinge makes the door easier to open because",
+   "options": [
+    "the longer lever arm gives more torque for the same force",
+    "the door becomes lighter when the handle is far away",
+    "friction at the hinge increases with the distance",
+    "the force needed grows as the arm gets much longer"
+   ],
+   "correct": "the longer lever arm gives more torque for the same force",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-11",
+   "text": "A 20 N force is applied 0.3 m from a nut using a wrench. What torque is produced?",
+   "options": [
+    "6 N·m",
+    "20.3 N·m",
+    "60 N·m",
+    "0.015 N·m"
+   ],
+   "correct": "6 N·m",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-12",
+   "text": "Two jeepney passengers are standing when the driver suddenly brakes. Which explains why they lurch forward?",
+   "options": [
+    "Their bodies tend to keep moving forward",
+    "The brakes push their bodies forward",
+    "The air inside the jeepney pushes them",
+    "The floor moves backward faster than them"
+   ],
+   "correct": "Their bodies tend to keep moving forward",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-13",
+   "text": "A family must choose between two water heaters. Which choice shows physics knowledge used to \"choose better\"?",
+   "options": [
+    "Compare power ratings and safety features",
+    "Choose the one with the brightest color",
+    "Buy the heaviest model on the shelf",
+    "Pick the one with the longest brand name"
+   ],
+   "correct": "Compare power ratings and safety features",
+   "competency": "GENSCI-11-T1-W1-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-14",
+   "text": "Motion in which every part of an object moves the same distance in the same direction is",
+   "options": [
+    "translational motion",
+    "rotational motion",
+    "vibrational motion",
+    "circular motion only"
+   ],
+   "correct": "translational motion",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-15",
+   "text": "The line about which a rotating body turns is called the",
+   "options": [
+    "axis",
+    "radius",
+    "arc",
+    "lever"
+   ],
+   "correct": "axis",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-16",
+   "text": "The SI unit of angular displacement is the",
+   "options": [
+    "radian",
+    "meter",
+    "second",
+    "newton"
+   ],
+   "correct": "radian",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-17",
+   "text": "One complete revolution is equal to",
+   "options": [
+    "2π radians",
+    "π radians",
+    "90 radians",
+    "360 radians"
+   ],
+   "correct": "2π radians",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-18",
+   "text": "A rolling bicycle wheel shows",
+   "options": [
+    "both translational and rotational motion",
+    "translational motion only, like a slide",
+    "rotational motion only, like a fan",
+    "neither kind of motion while rolling"
+   ],
+   "correct": "both translational and rotational motion",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-19",
+   "text": "A wheel of radius 0.5 m spins at 7 rad/s. What is the linear speed of a point on its rim?",
+   "options": [
+    "3.5 m/s",
+    "14 m/s",
+    "7.5 m/s",
+    "0.07 m/s"
+   ],
+   "correct": "3.5 m/s",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r1-quiz1-20",
+   "text": "A point 0.2 m from the center turns through 10 rad. How far does it travel?",
+   "options": [
+    "2 m",
+    "50 m",
+    "10.2 m",
+    "0.02 m"
+   ],
+   "correct": "2 m",
+   "competency": "GENSCI-11-T1-W2-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q16",
+  "q18",
+  "q19",
+  "r1-quiz1-01",
+  "r1-quiz1-10",
+  "r1-quiz1-11"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remediation Practice — General Science</title>
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-aa6f34f" />
+  <link rel="stylesheet" href="../assets/css/student.css?v=1.3.0-aa6f34f" />
+  <style>
+    .rp-wrap { max-width: 760px; margin: 0 auto; }
+    .rp-comp { display:flex; justify-content:space-between; gap:10px; padding:10px 12px; border-radius:10px; background:#fff; margin-bottom:8px; border-left:4px solid #ef5350; box-shadow:0 1px 4px rgba(0,0,0,0.05); }
+    .rp-comp.ok { border-left-color:#66bb6a; }
+    .rp-q { background:#fff; border-radius:12px; padding:16px; margin-bottom:14px; box-shadow:0 1px 4px rgba(0,0,0,0.06); }
+    .rp-q h4 { margin:0 0 8px; font-size:0.95rem; line-height:1.5; }
+    .rp-opt { display:block; width:100%; text-align:left; padding:9px 12px; margin:6px 0; border-radius:8px; border:1.5px solid #cfd8dc; background:#f9fafb; cursor:pointer; font-size:0.9rem; }
+    .rp-opt:disabled { cursor:default; }
+    .rp-opt.right { border-color:#2e7d32; background:#e8f5e9; color:#1b5e20; font-weight:700; }
+    .rp-opt.wrong { border-color:#c62828; background:#ffebee; color:#b71c1c; }
+    .rp-tag { font-size:0.72rem; font-weight:700; color:#607d8b; text-transform:uppercase; letter-spacing:0.4px; }
+    .muted { color:#78909c; font-size:0.82rem; }
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="container flex-between">
+      <div>
+        <h1>📚 Remediation Practice</h1>
+        <span class="version">v1.0.0</span>
+      </div>
+      <div><a href="dashboard.html" class="btn btn-outline" style="color:#fff;border-color:#fff;font-size:0.85rem;">🏠 Dashboard</a></div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:24px;padding-bottom:64px;">
+    <div class="rp-wrap" id="rp-root"><p class="muted">⏳ Loading…</p></div>
+  </main>
+
+  <script src="../config.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/app.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/store.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/retake.js?v=1.0.0"></script>
+  <script src="../assets/js/security.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/sync.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/sync-auto.js?v=1.3.0-aa6f34f"></script>
+  <script>
+    (function () {
+      'use strict';
+      var esc = function (v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+      var LABELS = { quiz1: 'Quiz 1', quiz2: 'Quiz 2', quiz3: 'Quiz 3', st1: 'Summative Test 1', st2: 'Summative Test 2', te: 'Term Exam' };
+      var root = document.getElementById('rp-root');
+      var bucketOf = function (id) { return /^quiz/.test(id) ? 'quizzes' : /^st/.test(id) ? 'st' : 'te'; };
+
+      // seeded shuffle so the choices are not always in the bank order
+      function shuffle(arr, seed) {
+        var r = Retake.rng(seed), a = arr.slice();
+        for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+        return a;
+      }
+
+      async function main() {
+        var user = Store.getCurrentUser();
+        if (!user) { location.href = 'login.html'; return; }
+        var q = new URLSearchParams(location.search);
+        var term = q.get('term') || 'term1', id = q.get('id') || 'quiz1';
+        try { if (Store.pullNow) await Promise.race([Store.pullNow({ force: true }), new Promise(function (r) { setTimeout(r, 4000); })]); } catch (e) {}
+        var scores = Store.getScores(user.lrn);
+        var t = scores[term] || {};
+        var first = id === 'te' ? ((t.te && t.te.te) || (t.te && t.te.score !== undefined ? t.te : null)) : ((t[bucketOf(id)] || {})[id] || null);
+        if (!first) { root.innerHTML = '<div class="alert alert-info">Wala ka pang attempt sa test na ito.</div>'; return; }
+        var rr = (t.retakes && t.retakes[id]) || null;
+        var atts = Retake.attempts(rr);
+        var last = atts.length ? atts[atts.length - 1] : first;
+        var results = (last.itemResults || []).filter(function (r) { return r && r.questionId != null; });
+        if (!results.length) { root.innerHTML = '<div class="alert alert-info">Walang naitalang sagot bawat tanong sa attempt na ito, kaya walang practice. Balikan ang mga aralin ng test na ito.</div>'; return; }
+
+        var bank = null, comps = {};
+        try { bank = await (await fetch('term' + term.replace('term', '') + '/assessments/' + id + '.json', { cache: 'no-cache' })).json(); } catch (e) {}
+        try { var cj = await (await fetch('../data/competencies.json', { cache: 'no-cache' })).json(); ((cj[term] || {}).competencies || []).forEach(function (c) { comps[c.code] = c; }); } catch (e) {}
+        var byId = {}; ((bank && bank.questions) || []).forEach(function (x) { byId[String(x.id)] = x; });
+
+        var res = results.map(function (r) { return { id: String(r.questionId), comp: r.competency, ok: !!r.correct }; });
+        var weak = Retake.weakCompetencies(res);
+        var weakSet = {}; weak.forEach(function (w) { weakSet[w.code] = 1; });
+        var allComps = Retake.competencyResults(res);
+        // practice: every question they missed, weak competencies first
+        var missed = results.filter(function (r) { return !r.correct && byId[String(r.questionId)]; })
+          .sort(function (a, b) { return (weakSet[b.competency] ? 1 : 0) - (weakSet[a.competency] ? 1 : 0); });
+
+        var eff = Retake.effective(first, rr);
+        var week = function (code) { var c = comps[code]; return c && c.weeks && c.weeks.length ? c.weeks[0] : null; };
+        var compHtml = allComps.map(function (c) {
+          var w = week(c.code);
+          return '<div class="rp-comp' + (c.weak ? '' : ' ok') + '"><div><strong>' + esc((comps[c.code] && comps[c.code].shortLabel) || c.code) + '</strong>' +
+            '<div class="muted">' + esc((comps[c.code] && comps[c.code].description) || c.code) + '</div>' +
+            (w && c.weak ? '<a class="muted" style="font-weight:700;" href="' + term + '/week' + w + '/index.html">📖 Balikan ang Week ' + w + '</a>' : '') + '</div>' +
+            '<div style="text-align:right;white-space:nowrap;"><strong style="color:' + (c.weak ? '#c62828' : '#2e7d32') + ';">' + c.correct + '/' + c.total + '</strong><div class="muted">' + c.pct + '%</div></div></div>';
+        }).join('');
+
+        root.innerHTML =
+          '<div class="card" style="padding:20px;margin-bottom:16px;">' +
+            '<h2 style="margin:0 0 6px;color:#0d47a1;">' + esc(LABELS[id] || id) + ' · ' + esc(term.replace('term', 'Term ')) + '</h2>' +
+            '<p class="muted" style="margin:0;">' + (atts.length ? 'Batay sa Retake ' + atts.length : 'Batay sa una mong attempt') + ' · Score sa grade: <strong>' + eff.percent + '%</strong> · Retakes: ' + atts.length + ' / ' + Retake.maxRetakes() + '</p>' +
+            '<div class="alert alert-info" style="margin-top:12px;font-size:0.88rem;">Sagutin ulit ang mga tanong na namali mo. Hindi ito graded — makikita mo agad ang tamang sagot. Ang <b>retake</b> ay may <b>bagong tanong</b> sa mga competency na naka-pula, kaya intindihin ang aralin, hindi lang ang sagot.</div>' +
+          '</div>' +
+          '<h3 style="color:#0d47a1;margin:18px 0 10px;">🎯 Mga competency mo</h3>' + compHtml +
+          '<h3 style="color:#0d47a1;margin:22px 0 10px;">✍️ Practice — ' + missed.length + ' tanong</h3>' +
+          '<div id="rp-qs"></div><div id="rp-done"></div>';
+
+        var box = document.getElementById('rp-qs');
+        var answered = 0, right = 0;
+        if (!missed.length) { box.innerHTML = '<div class="alert alert-success">Wala kang maling sagot sa attempt na ito. 🎉</div>'; return; }
+        missed.forEach(function (r, i) {
+          var qq = byId[String(r.questionId)];
+          var opts = shuffle(qq.options, user.lrn + '|' + qq.id);
+          var div = document.createElement('div');
+          div.className = 'rp-q';
+          div.innerHTML = '<div class="rp-tag">' + (i + 1) + ' · ' + esc((comps[qq.competency] && comps[qq.competency].shortLabel) || qq.competency) + (weakSet[qq.competency] ? ' · ⚠️ kailangang i-master' : '') + '</div>' +
+            '<h4>' + esc(qq.text) + '</h4>' + opts.map(function (o, k) { return '<button class="rp-opt" data-k="' + k + '">' + 'ABCDEFG'.charAt(k) + '. ' + esc(o) + '</button>'; }).join('') +
+            '<div class="rp-fb muted"></div>';
+          box.appendChild(div);
+          div.querySelectorAll('.rp-opt').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var pick = opts[+btn.dataset.k], ok = pick === qq.correct;
+              div.querySelectorAll('.rp-opt').forEach(function (b2) {
+                b2.disabled = true;
+                if (opts[+b2.dataset.k] === qq.correct) b2.classList.add('right');
+              });
+              if (!ok) btn.classList.add('wrong');
+              div.querySelector('.rp-fb').innerHTML = ok ? '✅ Tama!' : '❌ Ang tamang sagot: <strong>' + esc(qq.correct) + '</strong>. Basahin ulit ang aralin para maintindihan kung bakit.';
+              answered++; if (ok) right++;
+              if (answered === missed.length) finish();
+            });
+          });
+        });
+
+        function finish() {
+          var practice = { at: new Date().toISOString(), correct: right, total: missed.length, basedOn: atts.length ? 'R' + atts.length : 'first', comps: weak.map(function (w) { return w.code; }) };
+          try { Store.saveRetake(user.lrn, term, id, { practice: practice }); } catch (e) {}
+          document.getElementById('rp-done').innerHTML = '<div class="alert alert-success" style="margin-top:10px;"><strong>✅ Tapos ang practice: ' + right + ' / ' + missed.length + '</strong>' +
+            '<p style="margin-top:6px;font-size:0.88rem;">Makikita ito ng teacher mo. Kapag handa ka na, humingi ng retake code sa Dashboard.</p>' +
+            '<a href="dashboard.html" class="btn btn-primary" style="margin-top:8px;">🏠 Back to Dashboard</a></div>';
+        }
+      }
+      main().catch(function (e) { root.innerHTML = '<div class="alert alert-danger">⚠️ ' + esc(e.message) + '</div>'; });
+    })();
+  </script>
+</body>
+</html>

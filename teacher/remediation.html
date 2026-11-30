@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remediation — General Science</title>
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-aa6f34f" />
+  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-aa6f34f" />
+  <style>
+    .rm-form { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:14px; align-items:end; }
+    .rm-form label { display:block; font-size:0.8rem; font-weight:600; color:#37474f; margin-bottom:6px; }
+    .rm-form select { width:100%; padding:10px 12px; }
+    .rm-help { background:#e3f2fd; border-radius:10px; padding:12px 14px; font-size:0.86rem; color:#0d47a1; line-height:1.6; }
+    .rm-stats { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap:12px; margin:16px 0; }
+    .rm-stat { background:#f5f7fa; border-radius:10px; padding:12px 14px; }
+    .rm-stat b { display:block; font-size:1.5rem; color:#0d47a1; }
+    .rm-stat span { font-size:0.78rem; color:#607d8b; text-transform:uppercase; letter-spacing:0.4px; }
+    .rm-table { width:100%; border-collapse:collapse; font-size:0.85rem; }
+    .rm-table th, .rm-table td { border-bottom:1px solid #e0e0e0; padding:8px; text-align:left; vertical-align:top; }
+    .rm-table th { background:#f5f7fa; color:#37474f; font-weight:600; }
+    .num { text-align:center; white-space:nowrap; }
+    .tag { display:inline-block; padding:2px 8px; border-radius:10px; font-size:0.72rem; font-weight:700; margin:1px 2px 1px 0; }
+    .tag-weak { background:#ffebee; color:#b71c1c; } .tag-ok { background:#e8f5e9; color:#1b5e20; } .tag-info { background:#e3f2fd; color:#0d47a1; }
+    .tag-none { background:#eceff1; color:#78909c; } .tag-warn { background:#fff3e0; color:#e65100; }
+    .bar { height:8px; border-radius:4px; background:#eceff1; overflow:hidden; min-width:80px; }
+    .bar > i { display:block; height:100%; background:#ef5350; }
+    .rm-actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:14px 0; }
+    .muted { color:#78909c; font-size:0.78rem; }
+    .code { font-family:Consolas,monospace; font-weight:800; font-size:1rem; }
+  </style>
+</head>
+<body>
+  <header class="app-header teacher-header">
+    <div class="container flex-between">
+      <div>
+        <h1>🩺 Remediation</h1>
+        <span class="version">v1.0.0</span>
+      </div>
+      <nav class="teacher-nav">
+        <a href="../instructor.html">🏠 Dashboard</a>
+        <a href="../classrecord.html">📊 Class Record</a>
+        <a href="item-analysis.html">🔬 Item Analysis</a>
+        <a href="paper-answers.html">📝 Paper Answers</a>
+        <button id="btn-logout">🚪 Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:24px;padding-bottom:64px;">
+    <div class="card" style="padding:24px;margin-bottom:20px;">
+      <div class="rm-help">
+        <b>Paano ito gumagana</b> — Lalabas dito ang mga estudyanteng <b>hindi pa pasado</b> sa bawat test (score sa grade), kasama ang mga competency na wala pang <b>75%</b> sa huli nilang attempt.<br>
+        • <b>Remediation Practice</b> (student dashboard) — binabalikan nila ang mga tanong na namali, may tamang sagot; hindi graded.<br>
+        • <b>Retake</b> — max <b id="rm-max">2</b>. Parehong TOS ng orihinal (parehong bilang ng items bawat competency, 70% LOTS / 30% HOTS), pero <b>bagong tanong</b> sa mga competency na hindi pa nila na-master. Online: bigyan ng code. Papel: i-print dito, i-encode sa Paper Answers → Retake.<br>
+        • <b>Score sa grade</b>: <span id="rm-rule"></span> Ang Item Analysis ay laging galing sa unang attempt.
+      </div>
+      <div class="rm-form" style="margin-top:18px;">
+        <div><label for="rm-term">Term</label>
+          <select id="rm-term" class="form-control"><option value="term1">Term 1</option><option value="term2" selected>Term 2</option><option value="term3">Term 3</option></select></div>
+        <div><label for="rm-asmt">Assessment</label>
+          <select id="rm-asmt" class="form-control">
+            <option value="quiz1">Quiz 1</option><option value="quiz2">Quiz 2</option><option value="quiz3">Quiz 3</option>
+            <option value="st1" selected>Summative Test 1</option><option value="st2">Summative Test 2</option><option value="te">Term Exam</option>
+          </select></div>
+        <div><label for="rm-section">Section</label><select id="rm-section" class="form-control"></select></div>
+        <div><label for="rm-show">Show</label>
+          <select id="rm-show" class="form-control">
+            <option value="need">Needs remediation</option><option value="retook">With retakes</option><option value="all">Everyone who took it</option>
+          </select></div>
+      </div>
+    </div>
+
+    <div class="card" style="padding:20px;margin-bottom:20px;">
+      <h3 style="margin:0 0 6px;color:#0d47a1;">📊 Competencies to reteach</h3>
+      <p class="muted" style="margin:0 0 10px;">Ilan sa mga kailangang i-remediate ang mahina (&lt; 75%) sa bawat competency — huling attempt nila.</p>
+      <div id="rm-comps" class="muted">⏳ Loading…</div>
+    </div>
+
+    <div class="card" style="padding:20px;">
+      <div id="rm-stats" class="rm-stats"></div>
+      <div class="rm-actions">
+        <label style="font-size:0.85rem;"><input type="checkbox" id="rm-all" /> Piliin lahat</label>
+        <button id="rm-print" class="btn btn-primary" disabled>🖨️ Print retake papers</button>
+        <a id="rm-encode" class="btn btn-outline" href="paper-answers.html">📝 Encode paper retakes</a>
+        <span id="rm-status" class="muted"></span>
+      </div>
+      <div id="rm-code-out"></div>
+      <div style="overflow-x:auto;">
+        <table class="rm-table">
+          <thead><tr><th></th><th>Learner</th><th class="num">First</th><th>Retakes</th><th class="num">Grade</th><th>Competencies below 75% (latest)</th><th>Practice</th><th>Online retake</th></tr></thead>
+          <tbody id="rm-body"><tr><td colspan="8" class="muted">⏳ Loading students…</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="../config.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/app.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/store.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/security.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/sync.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-cloud.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/retake.js?v=1.0.0"></script>
+  <script>
+    (function () {
+      'use strict';
+      var $ = function (id) { return document.getElementById(id); };
+      var esc = function (v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+      var PASS = Retake.pass();
+      var LABELS = { quiz1: 'Quiz 1', quiz2: 'Quiz 2', quiz3: 'Quiz 3', st1: 'Summative Test 1', st2: 'Summative Test 2', te: 'Term Exam' };
+      var students = [], comps = {}, rows = [];
+      var nameOf = function (s) { return (s.lastName || '') + ', ' + (s.firstName || '') + (s.middleName ? ' ' + String(s.middleName).charAt(0) + '.' : ''); };
+      var resultsOf = function (att) {
+        return ((att && att.itemResults) || []).map(function (r) { return { id: String(r.questionId), comp: r.competency, ok: !!r.correct }; })
+          .filter(function (r) { return r.id && r.id !== 'null'; });
+      };
+      var label = function (code) { var c = comps[code]; return c ? (c.shortLabel || code) : code; };
+
+      function ruleText() {
+        var r = Retake.rule();
+        return r === 'highest' ? 'pinakamataas na attempt.' : r === 'latest' ? 'pinakahuling attempt.' :
+          'average ng unang attempt at ng pinakamataas na retake, hindi bababa sa unang attempt (gaya ng Recomputed Final Grade ng DO 15, s. 2026).';
+      }
+
+      function render() {
+        var term = $('rm-term').value, id = $('rm-asmt').value, sec = $('rm-section').value, show = $('rm-show').value;
+        $('rm-encode').href = 'paper-answers.html?term=' + term + '&id=' + id + '&mode=retake';
+        $('rm-code-out').innerHTML = '';
+        rows = [];
+        var took = 0, need = 0, retook = 0, passedAfter = 0;
+        var compCount = {}, compOrder = [];
+        var list = students.filter(function (s) { return !sec || s.section === sec; })
+          .sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b)); });
+        list.forEach(function (s) {
+          var sc = (s.progress && s.progress.scores) || {};
+          var first = TeacherCloud.getRecord(sc, term, id);
+          if (!first || first.score == null || first.removed) return;
+          took++;
+          var rr = TeacherCloud.getRetakes(sc, term, id);
+          var atts = Retake.attempts(rr);
+          var eff = TeacherCloud.getGradeRecord(sc, term, id);
+          var firstPct = Math.round(eff.firstPercent != null ? eff.firstPercent : TeacherCloud.percentOf(first));
+          var needs = eff.percent < PASS;
+          if (needs) need++;
+          if (atts.length) { retook++; if (!needs) passedAfter++; }
+          var last = atts.length ? atts[atts.length - 1] : first;
+          var weak = Retake.weakCompetencies(resultsOf(last));
+          if (needs) weak.forEach(function (w) { if (!compCount[w.code]) { compCount[w.code] = 0; compOrder.push(w.code); } compCount[w.code]++; });
+          if (show === 'need' && !needs) return;
+          if (show === 'retook' && !atts.length) return;
+          rows.push({ s: s, first: first, rr: rr, atts: atts, eff: eff, firstPct: firstPct, needs: needs, weak: weak, noItems: !resultsOf(last).length });
+        });
+
+        var stats = [['Kumuha', took], ['Kailangan ng remediation', need], ['May retake na', retook], ['Pumasa pagkatapos ng retake', passedAfter]];
+        $('rm-stats').innerHTML = stats.map(function (x) { return '<div class="rm-stat"><b>' + x[1] + '</b><span>' + x[0] + '</span></div>'; }).join('');
+
+        compOrder.sort(function (a, b) { return compCount[b] - compCount[a]; });
+        $('rm-comps').innerHTML = compOrder.length ? '<table class="rm-table"><thead><tr><th>Competency</th><th class="num">Learners below 75%</th><th style="width:40%;"></th></tr></thead><tbody>' +
+          compOrder.map(function (c) {
+            var pct = need ? Math.round(compCount[c] / need * 100) : 0;
+            return '<tr><td><strong>' + esc(label(c)) + '</strong><div class="muted">' + esc(c) + '</div></td><td class="num">' + compCount[c] + ' / ' + need + '</td><td><div class="bar"><i style="width:' + pct + '%"></i></div></td></tr>';
+          }).join('') + '</tbody></table>' : '<span class="muted">Wala — lahat ng kumuha ay pasado na. 🎉</span>';
+
+        var tbody = $('rm-body');
+        if (!rows.length) { tbody.innerHTML = '<tr><td colspan="8" class="muted">Walang estudyante sa filter na ito.</td></tr>'; updatePrint(); return; }
+        tbody.innerHTML = rows.map(function (r, i) {
+          var left = Retake.left(r.rr), mx = Retake.maxRetakes();
+          var retakes = r.atts.length ? r.atts.map(function (a) {
+            return '<span class="tag ' + (a.percent >= PASS ? 'tag-ok' : 'tag-info') + '">R' + a.n + ' ' + a.percent + '%' + (a.source === 'paper' ? ' · papel' : '') + '</span>';
+          }).join('') : '<span class="tag tag-none">wala pa</span>';
+          retakes += '<div class="muted">' + r.atts.length + ' / ' + mx + ' used</div>';
+          var weak = r.noItems ? '<span class="muted">walang item data (score lang)</span>' :
+            r.weak.map(function (w) { return '<span class="tag ' + (w.weak ? 'tag-weak' : 'tag-warn') + '" title="' + esc(w.code) + '">' + esc(label(w.code)) + ' ' + w.correct + '/' + w.total + '</span>'; }).join('');
+          var pr = r.rr && r.rr.practice;
+          var practice = pr ? '<span class="tag tag-ok">✓ ' + esc(pr.correct) + '/' + esc(pr.total) + '</span><div class="muted">' + esc(new Date(pr.at || pr.timestamp).toLocaleDateString()) + '</div>' : '<span class="tag tag-none">hindi pa</span>';
+          var action = !r.needs ? '<span class="tag tag-ok">Pasado</span>' :
+            '<button class="btn btn-outline" data-code="' + i + '" style="padding:4px 10px;font-size:0.78rem;">🔑 Give code</button>' +
+            (left <= 0 ? '<div class="muted" style="color:#c62828;">Naubos na ang ' + mx + ' retake — dagdag na ito (desisyon mo)</div>' : '');
+          return '<tr>' +
+            '<td>' + (r.needs ? '<input type="checkbox" class="rm-pick" data-i="' + i + '" />' : '') + '</td>' +
+            '<td><strong>' + esc(nameOf(r.s)) + '</strong><div class="muted">' + esc(r.s.lrn) + ' · ' + esc(r.s.section || '') + '</div></td>' +
+            '<td class="num">' + r.firstPct + '%' + (r.first.source === 'paper' ? '<div class="muted">papel</div>' : '') + '</td>' +
+            '<td>' + retakes + '</td>' +
+            '<td class="num"><strong style="color:' + (r.needs ? '#c62828' : '#2e7d32') + ';">' + r.eff.percent + '%</strong></td>' +
+            '<td>' + weak + '</td><td>' + practice + '</td><td>' + action + '</td></tr>';
+        }).join('');
+        tbody.querySelectorAll('.rm-pick').forEach(function (cb) { cb.addEventListener('change', updatePrint); });
+        tbody.querySelectorAll('[data-code]').forEach(function (b) { b.addEventListener('click', function () { giveCode(rows[+b.dataset.code], b); }); });
+        $('rm-all').checked = false;
+        updatePrint();
+      }
+
+      function picked() {
+        return Array.prototype.slice.call(document.querySelectorAll('.rm-pick:checked')).map(function (cb) { return rows[+cb.dataset.i]; });
+      }
+      function updatePrint() {
+        var n = picked().length;
+        $('rm-print').disabled = !n;
+        $('rm-print').textContent = '🖨️ Print retake papers' + (n ? ' (' + n + ')' : '');
+      }
+
+      async function giveCode(r, btn) {
+        var term = $('rm-term').value, id = $('rm-asmt').value, s = r.s;
+        btn.disabled = true; btn.textContent = '⏳';
+        try {
+          var res = await Sync.backendPost({ action: 'issueRetakeCode', token: sessionStorage.getItem('gsa_teacher_token') || '', lrn: s.lrn, term: term, assessment: id,
+            studentName: (s.lastName || '') + ', ' + (s.firstName || ''), section: s.section || '' });
+          if (!res || !res.ok) throw new Error((res && res.error) || 'Backend error');
+          $('rm-code-out').innerHTML = '<div class="alert alert-success" style="margin-bottom:12px;">✅ Retake code for <strong>' + esc(nameOf(s)) + '</strong> — ' + esc(LABELS[id] || id) + ': <span class="code">' + esc(res.unlockCode) + '</span>' +
+            '<div class="muted">Ilalagay nila ito sa Dashboard (Retake section). Ang retake ay may bagong tanong sa mga competency na mahina sila.</div></div>';
+          btn.textContent = '✅ ' + res.unlockCode;
+        } catch (e) {
+          APP.toast('❌ ' + e.message, 'danger', 6000);
+          btn.disabled = false; btn.textContent = '🔑 Give code';
+        }
+      }
+
+      function printPicked() {
+        var list = picked();
+        if (!list.length) return;
+        sessionStorage.setItem('gsa_retake_print', JSON.stringify({ term: $('rm-term').value, id: $('rm-asmt').value, lrns: list.map(function (r) { return r.s.lrn; }) }));
+        window.open('print-exam.html?retake=1', '_blank');
+      }
+
+      TeacherAuthBoot.ready(async function (auth) {
+        if (!auth.isAuthenticated()) { window.location.replace('../teacher-login.html'); return; }
+        $('btn-logout').addEventListener('click', function () { auth.logout(); });
+        $('rm-max').textContent = Retake.maxRetakes();
+        $('rm-rule').textContent = ruleText();
+        $('rm-section').innerHTML = '<option value="">All sections</option>' + (CONFIG.SECTIONS || []).map(function (s) { return '<option value="' + esc(s) + '">' + esc(s) + '</option>'; }).join('');
+        try { var q = new URLSearchParams(location.search); if (q.get('term')) $('rm-term').value = q.get('term'); if (q.get('id')) $('rm-asmt').value = q.get('id'); } catch (e) {}
+        ['rm-term', 'rm-asmt', 'rm-section', 'rm-show'].forEach(function (x) { $(x).addEventListener('change', render); });
+        $('rm-all').addEventListener('change', function () { var on = this.checked; document.querySelectorAll('.rm-pick').forEach(function (cb) { cb.checked = on; }); updatePrint(); });
+        $('rm-print').addEventListener('click', printPicked);
+        try {
+          var cr = await fetch('../data/competencies.json', { cache: 'no-cache' });
+          var cj = await cr.json();
+          ['term1', 'term2', 'term3'].forEach(function (t) { ((cj[t] || {}).competencies || []).forEach(function (c) { comps[c.code] = c; }); });
+        } catch (e) { /* codes only */ }
+        try {
+          students = await TeacherCloud.fetchStudents({ withItems: true });
+          $('rm-status').textContent = students.length + ' students loaded.';
+          render();
+        } catch (e) {
+          $('rm-body').innerHTML = '<tr><td colspan="8" style="color:#c62828;">⚠️ ' + esc(e.message) + '</td></tr>';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

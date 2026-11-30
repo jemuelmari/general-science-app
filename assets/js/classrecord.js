@@ -58,7 +58,7 @@
   const IDS = { q1: 'quiz1', q2: 'quiz2', q3: 'quiz3', st1: 'st1', st2: 'st2', pt1: 'pt1', pt2: 'pt2', pt3: 'pt3', te: 'te' };
 
   function getRec(s, term, id) {
-    return TeacherCloud.getRecord((s.progress && s.progress.scores) || {}, term, id);
+    return TeacherCloud.getGradeRecord((s.progress && s.progress.scores) || {}, term, id);
   }
 
   function computeGrade(students, term) {

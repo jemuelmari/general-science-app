@@ -1,272 +1,575 @@
 {
-  "title": "Quiz 2 — Solutions & Chemical Safety",
-  "coverage": "Weeks 3–4",
-  "competencies": [
-    "GENSCI-11-T2-W3-C1",
-    "GENSCI-11-T2-W4-C1"
-  ],
-  "items": 20,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "Which mixture is a SOLUTION?",
-      "options": [
-        "Vinegar",
-        "Muddy water",
-        "Halo-halo",
-        "Sand and gravel"
-      ],
-      "correct": "Vinegar",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q2",
-      "text": "In salt water, which substance is the solute?",
-      "options": [
-        "Salt",
-        "Water",
-        "Both salt and water",
-        "Neither of them"
-      ],
-      "correct": "Salt",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q3",
-      "text": "Why is water called the universal solvent?",
-      "options": [
-        "It dissolves more substances than any other liquid",
-        "It is the only liquid that is found on the whole planet",
-        "It never dissolves anything that is a solid",
-        "It turns every solute it touches into a gas"
-      ],
-      "correct": "It dissolves more substances than any other liquid",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "Which describes a SATURATED solution?",
-      "options": [
-        "No more solute can dissolve at that temperature",
-        "It has no solute dissolved in it at all yet",
-        "It can still dissolve a very large amount of solute",
-        "Its solute has completely evaporated already"
-      ],
-      "correct": "No more solute can dissolve at that temperature",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "Why does a softdrink fizz more when opened warm than when opened cold?",
-      "options": [
-        "Gases are less soluble in warm liquids",
-        "Warm liquids hold more gas than cold ones",
-        "Cold drinks have no carbon dioxide inside",
-        "Sugar reacts with heat to make more bubbles"
-      ],
-      "correct": "Gases are less soluble in warm liquids",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "Which is a SOLID-in-SOLID solution?",
-      "options": [
-        "Brass",
-        "Air",
-        "Soda",
-        "Brine"
-      ],
-      "correct": "Brass",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q7",
-      "text": "Why do plants wilt in very salty soil?",
-      "options": [
-        "Water moves out of the roots by osmosis",
-        "Salt fills the leaves and blocks the sunlight",
-        "Salt makes the roots take in too much water",
-        "Salt reacts with chlorophyll and burns the leaves"
-      ],
-      "correct": "Water moves out of the roots by osmosis",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q8",
-      "text": "A 250 mL bottle of mouthwash is 20% alcohol by volume. How much alcohol does it contain?",
-      "options": [
-        "50 mL",
-        "20 mL",
-        "125 mL",
-        "230 mL"
-      ],
-      "correct": "50 mL",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q9",
-      "text": "In an experiment on salt and monggo growth, a student waters each group a different amount AND uses different salt levels. What is wrong?",
-      "options": [
-        "Two variables changed, so the cause is unclear",
-        "Monggo seeds cannot grow in plain water at all",
-        "The salt levels should all be exactly the same",
-        "Seedling height cannot be measured with a ruler"
-      ],
-      "correct": "Two variables changed, so the cause is unclear",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q10",
-      "text": "Two rivers have the same pollution, but one receives hot factory water. Which river is MORE likely to have fish kills, and why?",
-      "options": [
-        "The warm one — it holds less dissolved oxygen",
-        "The cool one — cold water holds no oxygen at all",
-        "The warm one — warm water has more oxygen in it",
-        "Both equally — temperature has no effect on oxygen"
-      ],
-      "correct": "The warm one — it holds less dissolved oxygen",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q11",
-      "text": "What does the GHS flame pictogram warn about?",
-      "options": [
-        "The product catches fire easily",
-        "The product is toxic to aquatic life",
-        "The product corrodes skin and metals",
-        "The product is a gas under pressure"
-      ],
-      "correct": "The product catches fire easily",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "Why should chemicals never be stored in softdrink bottles?",
-      "options": [
-        "Someone, especially a child, may drink them",
-        "The plastic makes chemicals much stronger",
-        "Softdrink bottles are too small for them",
-        "The chemicals will turn into soda over time"
-      ],
-      "correct": "Someone, especially a child, may drink them",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q13",
-      "text": "Why should acid be added to water and not water to acid?",
-      "options": [
-        "Water absorbs the heat, preventing splashing",
-        "Acid floats on top of water and cannot mix with it",
-        "Water added to acid makes the acid weaker",
-        "It saves time when diluting large amounts"
-      ],
-      "correct": "Water absorbs the heat, preventing splashing",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "What is eutrophication?",
-      "options": [
-        "Nutrient pollution causing algal blooms and oxygen loss",
-        "Water becoming much cleaner after detergent is added to it",
-        "Fish multiplying quickly because of extra phosphates",
-        "Rivers drying up because of chemical evaporation"
-      ],
-      "correct": "Nutrient pollution causing algal blooms and oxygen loss",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "Which signal word on a label means the MORE severe hazard?",
-      "options": [
-        "DANGER",
-        "WARNING",
-        "NOTICE",
-        "REMINDER"
-      ],
-      "correct": "DANGER",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q16",
-      "text": "What does RA 6969 regulate?",
-      "options": [
-        "Toxic substances and hazardous wastes",
-        "Clean air and vehicle emissions",
-        "Solid waste and household garbage segregation",
-        "Wildlife and protected forests"
-      ],
-      "correct": "Toxic substances and hazardous wastes",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q17",
-      "text": "Why must toxic metals like mercury be kept out of rivers?",
-      "options": [
-        "They build up in organisms along the food chain",
-        "They make the river water much colder during the night",
-        "They break down quickly into harmless sugars",
-        "They help fish grow larger and multiply faster"
-      ],
-      "correct": "They build up in organisms along the food chain",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "A family has used motor oil, expired pesticide and old batteries. What should they do?",
-      "options": [
-        "Bring them to a hazardous-waste collection point",
-        "Pour the oil and pesticide down the kitchen sink",
-        "Bury all of them together in the vegetable garden",
-        "Burn them in an open pit far from the house"
-      ],
-      "correct": "Bring them to a hazardous-waste collection point",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q19",
-      "text": "A barangay must choose ONE action to reduce fish kills caused by laundry wastewater in a creek. Which is BEST?",
-      "options": [
-        "Promote phosphate-free detergents and proper drainage",
-        "Add more salt to the creek to kill all of the growing algae",
-        "Ask everyone to use twice the usual detergent amount",
-        "Remove the fish from the creek so none of them die"
-      ],
-      "correct": "Promote phosphate-free detergents and proper drainage",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q20",
-      "text": "Students must design a chemical storage plan for the school canteen. Which plan is MOST complete?",
-      "options": [
-        "Labeled containers, grouped by hazard, locked, away from food",
-        "One open shelf for all chemicals, placed near the food",
-        "Chemicals in reused juice bottles so the staff can easily see levels",
-        "Chemicals kept in the cooler with drinks to stay fresh"
-      ],
-      "correct": "Labeled containers, grouped by hazard, locked, away from food",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Creating"
-    }
-  ]
+ "title": "Quiz 2 — Solutions & Chemical Safety",
+ "coverage": "Weeks 3–4",
+ "competencies": [
+  "GENSCI-11-T2-W3-C1",
+  "GENSCI-11-T2-W4-C1"
+ ],
+ "items": 20,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which mixture is a SOLUTION?",
+   "options": [
+    "Vinegar",
+    "Muddy water",
+    "Halo-halo",
+    "Sand and gravel"
+   ],
+   "correct": "Vinegar",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q2",
+   "text": "In salt water, which substance is the solute?",
+   "options": [
+    "Salt",
+    "Water",
+    "Both salt and water",
+    "Neither of them"
+   ],
+   "correct": "Salt",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q3",
+   "text": "Why is water called the universal solvent?",
+   "options": [
+    "It dissolves more substances than any other liquid",
+    "It is the only liquid that is found on the whole planet",
+    "It never dissolves anything that is a solid",
+    "It turns every solute it touches into a gas"
+   ],
+   "correct": "It dissolves more substances than any other liquid",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "Which describes a SATURATED solution?",
+   "options": [
+    "No more solute can dissolve at that temperature",
+    "It has no solute dissolved in it at all yet",
+    "It can still dissolve a very large amount of solute",
+    "Its solute has completely evaporated already"
+   ],
+   "correct": "No more solute can dissolve at that temperature",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "Why does a softdrink fizz more when opened warm than when opened cold?",
+   "options": [
+    "Gases are less soluble in warm liquids",
+    "Warm liquids hold more gas than cold ones",
+    "Cold drinks have no carbon dioxide inside",
+    "Sugar reacts with heat to make more bubbles"
+   ],
+   "correct": "Gases are less soluble in warm liquids",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "Which is a SOLID-in-SOLID solution?",
+   "options": [
+    "Brass",
+    "Air",
+    "Soda",
+    "Brine"
+   ],
+   "correct": "Brass",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q7",
+   "text": "Why do plants wilt in very salty soil?",
+   "options": [
+    "Water moves out of the roots by osmosis",
+    "Salt fills the leaves and blocks the sunlight",
+    "Salt makes the roots take in too much water",
+    "Salt reacts with chlorophyll and burns the leaves"
+   ],
+   "correct": "Water moves out of the roots by osmosis",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q8",
+   "text": "A 250 mL bottle of mouthwash is 20% alcohol by volume. How much alcohol does it contain?",
+   "options": [
+    "50 mL",
+    "20 mL",
+    "125 mL",
+    "230 mL"
+   ],
+   "correct": "50 mL",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q9",
+   "text": "In an experiment on salt and monggo growth, a student waters each group a different amount AND uses different salt levels. What is wrong?",
+   "options": [
+    "Two variables changed, so the cause is unclear",
+    "Monggo seeds cannot grow in plain water at all",
+    "The salt levels should all be exactly the same",
+    "Seedling height cannot be measured with a ruler"
+   ],
+   "correct": "Two variables changed, so the cause is unclear",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q10",
+   "text": "Two rivers have the same pollution, but one receives hot factory water. Which river is MORE likely to have fish kills, and why?",
+   "options": [
+    "The warm one — it holds less dissolved oxygen",
+    "The cool one — cold water holds no oxygen at all",
+    "The warm one — warm water has more oxygen in it",
+    "Both equally — temperature has no effect on oxygen"
+   ],
+   "correct": "The warm one — it holds less dissolved oxygen",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q11",
+   "text": "What does the GHS flame pictogram warn about?",
+   "options": [
+    "The product catches fire easily",
+    "The product is toxic to aquatic life",
+    "The product corrodes skin and metals",
+    "The product is a gas under pressure"
+   ],
+   "correct": "The product catches fire easily",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "Why should chemicals never be stored in softdrink bottles?",
+   "options": [
+    "Someone, especially a child, may drink them",
+    "The plastic makes chemicals much stronger",
+    "Softdrink bottles are too small for them",
+    "The chemicals will turn into soda over time"
+   ],
+   "correct": "Someone, especially a child, may drink them",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q13",
+   "text": "Why should acid be added to water and not water to acid?",
+   "options": [
+    "Water absorbs the heat, preventing splashing",
+    "Acid floats on top of water and cannot mix with it",
+    "Water added to acid makes the acid weaker",
+    "It saves time when diluting large amounts"
+   ],
+   "correct": "Water absorbs the heat, preventing splashing",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "What is eutrophication?",
+   "options": [
+    "Nutrient pollution causing algal blooms and oxygen loss",
+    "Water becoming much cleaner after detergent is added to it",
+    "Fish multiplying quickly because of extra phosphates",
+    "Rivers drying up because of chemical evaporation"
+   ],
+   "correct": "Nutrient pollution causing algal blooms and oxygen loss",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "Which signal word on a label means the MORE severe hazard?",
+   "options": [
+    "DANGER",
+    "WARNING",
+    "NOTICE",
+    "REMINDER"
+   ],
+   "correct": "DANGER",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q16",
+   "text": "What does RA 6969 regulate?",
+   "options": [
+    "Toxic substances and hazardous wastes",
+    "Clean air and vehicle emissions",
+    "Solid waste and household garbage segregation",
+    "Wildlife and protected forests"
+   ],
+   "correct": "Toxic substances and hazardous wastes",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q17",
+   "text": "Why must toxic metals like mercury be kept out of rivers?",
+   "options": [
+    "They build up in organisms along the food chain",
+    "They make the river water much colder during the night",
+    "They break down quickly into harmless sugars",
+    "They help fish grow larger and multiply faster"
+   ],
+   "correct": "They build up in organisms along the food chain",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "A family has used motor oil, expired pesticide and old batteries. What should they do?",
+   "options": [
+    "Bring them to a hazardous-waste collection point",
+    "Pour the oil and pesticide down the kitchen sink",
+    "Bury all of them together in the vegetable garden",
+    "Burn them in an open pit far from the house"
+   ],
+   "correct": "Bring them to a hazardous-waste collection point",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q19",
+   "text": "A barangay must choose ONE action to reduce fish kills caused by laundry wastewater in a creek. Which is BEST?",
+   "options": [
+    "Promote phosphate-free detergents and proper drainage",
+    "Add more salt to the creek to kill all of the growing algae",
+    "Ask everyone to use twice the usual detergent amount",
+    "Remove the fish from the creek so none of them die"
+   ],
+   "correct": "Promote phosphate-free detergents and proper drainage",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q20",
+   "text": "Students must design a chemical storage plan for the school canteen. Which plan is MOST complete?",
+   "options": [
+    "Labeled containers, grouped by hazard, locked, away from food",
+    "One open shelf for all chemicals, placed near the food",
+    "Chemicals in reused juice bottles so the staff can easily see levels",
+    "Chemicals kept in the cooler with drinks to stay fresh"
+   ],
+   "correct": "Labeled containers, grouped by hazard, locked, away from food",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Creating"
+  },
+  {
+   "id": "r2-quiz2-01",
+   "text": "A solution is a",
+   "options": [
+    "homogeneous mixture",
+    "heterogeneous mixture",
+    "pure element",
+    "compound only"
+   ],
+   "correct": "homogeneous mixture",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-02",
+   "text": "In a sugar solution, sugar is the",
+   "options": [
+    "solute",
+    "solvent",
+    "precipitate",
+    "suspension"
+   ],
+   "correct": "solute",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-03",
+   "text": "Water is called the universal solvent because it",
+   "options": [
+    "dissolves many substances",
+    "has no taste and no smell",
+    "boils at exactly 100 °C",
+    "is found inside all solids"
+   ],
+   "correct": "dissolves many substances",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-04",
+   "text": "Particles in a true solution",
+   "options": [
+    "do not settle and pass through filter paper",
+    "settle quickly at the bottom of the glass",
+    "are trapped and held by filter paper",
+    "can be seen easily with the naked eye"
+   ],
+   "correct": "do not settle and pass through filter paper",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-05",
+   "text": "A solute can be recovered from a solution by",
+   "options": [
+    "evaporating the solvent",
+    "filtering through paper",
+    "shaking the container",
+    "adding more solvent"
+   ],
+   "correct": "evaporating the solvent",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-06",
+   "text": "A solution with little solute in a lot of solvent is",
+   "options": [
+    "dilute",
+    "strong",
+    "saturated",
+    "dense"
+   ],
+   "correct": "dilute",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-07",
+   "text": "A solution that can still dissolve more solute at that temperature is",
+   "options": [
+    "unsaturated",
+    "saturated",
+    "supersaturated",
+    "insoluble"
+   ],
+   "correct": "unsaturated",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-08",
+   "text": "A bottle has 70 mL of isopropyl alcohol in 100 mL of solution. What is the concentration?",
+   "options": [
+    "70% by volume",
+    "30% by volume",
+    "170% by volume",
+    "7% by volume"
+   ],
+   "correct": "70% by volume",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-09",
+   "text": "How much salt is in 200 mL of a 5% (by volume) brine solution?",
+   "options": [
+    "10 mL",
+    "5 mL",
+    "40 mL",
+    "195 mL"
+   ],
+   "correct": "10 mL",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-10",
+   "text": "In a fair test of salt on plant growth, which must stay the same in all pots?",
+   "options": [
+    "The amount of water and sunlight",
+    "The amount of salt in the water",
+    "The height of each plant at the end",
+    "The color of the pots used"
+   ],
+   "correct": "The amount of water and sunlight",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-11",
+   "text": "The international system of hazard pictograms on chemical labels is the",
+   "options": [
+    "GHS",
+    "DTI",
+    "FDA",
+    "PNS"
+   ],
+   "correct": "GHS",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-12",
+   "text": "The signal word for the more severe hazard on a label is",
+   "options": [
+    "DANGER",
+    "WARNING",
+    "CAUTION",
+    "NOTICE"
+   ],
+   "correct": "DANGER",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-13",
+   "text": "When diluting acid, the safe rule is to",
+   "options": [
+    "add acid slowly to water",
+    "add water quickly to acid",
+    "mix them in a closed bottle",
+    "heat the acid before mixing"
+   ],
+   "correct": "add acid slowly to water",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-14",
+   "text": "Chemicals should be used in a well-ventilated area to",
+   "options": [
+    "avoid breathing harmful fumes",
+    "make the chemicals stronger",
+    "keep the chemicals from expiring",
+    "let the labels dry faster"
+   ],
+   "correct": "avoid breathing harmful fumes",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-15",
+   "text": "The Philippine law on toxic substances and hazardous wastes is",
+   "options": [
+    "RA 6969",
+    "RA 9729",
+    "RA 9147",
+    "RA 10121"
+   ],
+   "correct": "RA 6969",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-16",
+   "text": "Old thermometers with mercury should not be thrown in regular trash because mercury",
+   "options": [
+    "is toxic and pollutes soil and water",
+    "is harmless but far too heavy to carry",
+    "slowly turns into gold inside landfills",
+    "makes the garbage bin catch fire easily"
+   ],
+   "correct": "is toxic and pollutes soil and water",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-17",
+   "text": "Before using a chemical product, a person should first",
+   "options": [
+    "read the label and safety warnings",
+    "mix it with another cleaner first",
+    "pour it into a food container",
+    "smell it closely to identify it"
+   ],
+   "correct": "read the label and safety warnings",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-18",
+   "text": "A bottle shows a flame pictogram. Where should you store it?",
+   "options": [
+    "Away from heat and open flames",
+    "Beside the gas stove in the kitchen",
+    "Under direct sunlight to dry it",
+    "Inside the oven to keep it warm"
+   ],
+   "correct": "Away from heat and open flames",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-19",
+   "text": "Fish die near a pipe that drains salty, warm wastewater. Which best explains it?",
+   "options": [
+    "Salt stress and low oxygen in the water",
+    "The water became too cold for them",
+    "The water had too much dissolved oxygen",
+    "Fish need more salt than seawater has"
+   ],
+   "correct": "Salt stress and low oxygen in the water",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz2-20",
+   "text": "A school plans to dispose of old lab chemicals. Which plan is best?",
+   "options": [
+    "Follow RA 6969 and use a licensed handler",
+    "Pour all of them into the canal outside",
+    "Bury them deep in the school garden",
+    "Burn them in the open field at night"
+   ],
+   "correct": "Follow RA 6969 and use a licensed handler",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

@@ -563,7 +563,9 @@ const TOSEngine = (() => {
   async function generateTEFromPool(opts, termData, pool) {
     var bp = opts.blueprint !== undefined ? opts.blueprint : await ExamBlueprint.get(opts.term, 'te', { fresh: true });
     var finalized = !!(bp && Array.isArray(bp.ids) && bp.ids.length);
-    var chosen = finalized ? bp : ExamBlueprint.build(pool, opts.stRanking || []);
+    var hoursMap = {};
+    termData.competencies.forEach(function (c) { hoursMap[c.code] = c.hours || 0; });
+    var chosen = finalized ? bp : ExamBlueprint.build(pool, opts.stRanking || [], { hours: hoursMap });
     var bank = await ExamBlueprint.apply(pool, opts.term, 'te', { blueprint: chosen });
     var total = bank.questions.length;
     var leastSet = {};
@@ -574,13 +576,19 @@ const TOSEngine = (() => {
     var order = [];
     bank.questions.forEach(function (q) { if (order.indexOf(q.competency) === -1) order.push(q.competency); });
 
+    // % Weight comes from the Budget of Work hours (standard TOS), never from the item count
+    var totalHours = order.reduce(function (s, code) {
+      var c = termData.competencies.find(function (x) { return x.code === code; });
+      return s + (c && c.hours || 0);
+    }, 0);
     var rows = order.map(function (code) {
       var c = termData.competencies.find(function (x) { return x.code === code; }) || { code: code, description: code, hours: 0, weeks: [] };
       var items = count[code];
+      var w = totalHours ? c.hours / totalHours * 100 : items / total * 100;
       return {
         code: c.code, description: c.description, shortLabel: c.shortLabel, hours: c.hours, weeks: c.weeks,
         bloomLevels: c.bloomLevels, termExamPriority: c.termExamPriority,
-        weightPercent: Math.round(items / total * 10000) / 100, rawItems: items, items: items,
+        weightPercent: Math.round(w * 100) / 100, rawItems: w / 100 * total, items: items,
         leastLearnedRank: leastSet[code] || null
       };
     });
@@ -595,7 +603,7 @@ const TOSEngine = (() => {
       term: opts.term,
       termTitle: termData.title,
       assessment: 'te',
-      coverage: 'Weeks 1–10' + (nLeast ? ' · Top ' + nLeast + ' least learned (ST1 + ST2): ' + (chosen.rule && chosen.rule.leastItems || 8) + ' items each' : ''),
+      coverage: 'Weeks 1–10 · items by Budget of Work hours' + (nLeast ? ' · ★ = top ' + nLeast + ' least learned (ST1 + ST2)' : ''),
       totalItems: total,
       rows: rows,
       totals: computeTotals(rows),
@@ -648,6 +656,8 @@ const TOSEngine = (() => {
     var questionBank = { questions: [] };
     try {
       questionBank = await loadQuestionBank(opts.term, opts.assessment);
+      // pools (original form + retake questions): the TOS describes the original form
+      if (typeof ExamBlueprint !== 'undefined' && ExamBlueprint.isPool(questionBank)) questionBank = ExamBlueprint.applyDefault(questionBank);
     } catch (e) {
       console.warn('[TOSEngine] Question bank not found:', e.message);
     }

@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Paper Answers — General Science</title>
-  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-73c2e6a" />
-  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-73c2e6a" />
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-aa6f34f" />
+  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-aa6f34f" />
   <style>
     .pa-form { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:14px; align-items:end; }
     .pa-form label { display:block; font-size:0.8rem; font-weight:600; color:#37474f; margin-bottom:6px; }
@@ -54,7 +54,8 @@
         1) I-print ang exam sa <a href="print-exam.html">Print Exam</a> (Set A / Set B). Para sa Term Exam, i-<b>Finalize</b> muna sa TOS Generator. &nbsp;
         2) I-type ang mga letra sa ayos ng answer sheet, hal. <code>ABDCA CBDAA …</code> (puwede ang space). Gamitin ang <code>-</code> para sa walang sagot. &nbsp;
         3) Siguraduhing tama ang <b>Set</b> ng bawat papel, tapos pindutin ang <b>Save</b>.<br>
-        Ang hindi pumasa ay naka-lock sa online na bersyon ng test (kailangan ng retake code), para hindi mapalitan ang score sa papel.
+        Ang hindi pumasa ay naka-lock sa online na bersyon ng test (kailangan ng retake code), para hindi mapalitan ang score sa papel.<br>
+        <b>Retake sa papel:</b> piliin ang <b>Attempt → Retake</b>. Bawat estudyante ay may sariling form (naka-print sa <a href="remediation.html">Remediation</a>); tingnan na tugma ang <b>Form code</b> sa papel.
       </div>
       <div class="pa-form" style="margin-top:18px;">
         <div><label for="pa-term">Term</label>
@@ -63,6 +64,11 @@
           <select id="pa-asmt" class="form-control">
             <option value="quiz1">Quiz 1</option><option value="quiz2">Quiz 2</option><option value="quiz3">Quiz 3</option>
             <option value="st1">Summative Test 1</option><option value="st2">Summative Test 2</option><option value="te" selected>Term Exam</option>
+          </select></div>
+        <div><label for="pa-mode">Attempt</label>
+          <select id="pa-mode" class="form-control">
+            <option value="first">First attempt (Set A / B)</option>
+            <option value="retake">Retake — Remediation (individual form)</option>
           </select></div>
         <div><label for="pa-section">Section</label>
           <select id="pa-section" class="form-control"></select></div>
@@ -88,16 +94,17 @@
     </div>
   </main>
 
-  <script src="../config.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/app.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/store.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/security.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/sync.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/teacher-auth.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/teacher-cloud.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/randomize.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/exam-blueprint.js?v=1.3.0-73c2e6a"></script>
+  <script src="../config.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/app.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/store.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/security.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/sync.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-cloud.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/retake.js?v=1.0.0"></script>
+  <script src="../assets/js/randomize.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/exam-blueprint.js?v=1.0.0"></script>
   <script>
     (function () {
       'use strict';
@@ -127,15 +134,34 @@
         var res = await fetch('../student/' + term + '/assessments/' + id + '.json?v=' + Date.now());
         if (!res.ok) throw new Error('Hindi ma-load ang ' + id + '.json');
         var bank = await res.json();
+        var full = bank.questions;
         bank = await ExamBlueprint.apply(bank, term, id, { fresh: true });
         var sets = {};
         ['A', 'B'].forEach(function (L) { sets[L] = Randomize.generateSet(bank, term + '-' + id, L); });
-        banks[k] = { bank: bank, sets: sets, keyRev: keyFingerprint(bank.questions) };
+        var byId = {}; full.forEach(function (q) { byId[String(q.id)] = q; });
+        banks[k] = { bank: bank, sets: sets, pool: full, byId: byId, keyRev: keyFingerprint(full) };
         return banks[k];
       }
 
       /* ---------- drafts (typed but not yet saved) survive a reload ---------- */
-      var draftKey = function () { return 'gsa_paper_draft_' + $('pa-term').value + '_' + $('pa-asmt').value; };
+      var draftKey = function () { return 'gsa_paper_draft_' + $('pa-term').value + '_' + $('pa-asmt').value + ($('pa-mode').value === 'retake' ? '_retake' : ''); };
+      var isRetakeMode = function () { return $('pa-mode').value === 'retake'; };
+      var resultsOf = function (att) {
+        return ((att && att.itemResults) || []).map(function (r) { return { id: String(r.questionId), comp: r.competency, ok: !!r.correct }; })
+          .filter(function (r) { return r.id && r.id !== 'null'; });
+      };
+      /** The learner's next retake form — same as online and the Remediation print. */
+      function retakeSetFor(s, b, term, id) {
+        var sc = (s.progress && s.progress.scores) || {};
+        var plan = Retake.planRetake({
+          pool: b.pool, baseIds: b.bank.questions.map(function (q) { return String(q.id); }),
+          first: TeacherCloud.getRecord(sc, term, id), rr: TeacherCloud.getRetakes(sc, term, id),
+          lrn: s.lrn, testKey: term + '-' + id, resultsOf: resultsOf
+        });
+        var qs = plan.ids.map(function (x) { return b.byId[x]; }).filter(Boolean);
+        plan.set = Randomize.generateSet({ questions: qs }, term + '-' + id + '-R' + plan.n + '-' + s.lrn, 'A');
+        return plan;
+      }
       function loadDrafts() { try { return JSON.parse(localStorage.getItem(draftKey()) || '{}'); } catch (e) { return {}; } }
       function saveDraft(lrn, val) {
         try { var d = loadDrafts(); if (val) d[lrn] = val; else delete d[lrn]; localStorage.setItem(draftKey(), JSON.stringify(d)); } catch (e) { /* ignore */ }
@@ -156,7 +182,7 @@
 
       function grade(row) {
         var b = banks[$('pa-term').value + '/' + $('pa-asmt').value];
-        var set = b.sets[row.set];
+        var set = row.plan ? row.plan.set : b.sets[row.set];
         var p = parse(row.input.value);
         var n = set.questions.length;
         var answers = {};
@@ -224,7 +250,7 @@
             .join('').replace(/(.{5})/g, '$1 ').trim();
         };
         $('pa-key').innerHTML =
-          (b.bank.poolSize ? (b.bank.blueprint
+          (id === 'te' && b.bank.poolSize ? (b.bank.blueprint
             ? '<div class="pa-help" style="background:#e3f2fd;color:#0d47a1;">🔒 Finalized Term Exam (' + esc(new Date(b.bank.blueprint.savedAt || b.bank.blueprint.createdAt).toLocaleString()) + ') · ' + b.bank.questions.length + ' items</div>'
             : '<div class="pa-help" style="background:#fff3e0;color:#e65100;">⚠️ Hindi pa naka-finalize ang Term Exam — default na 60 tanong ang ginagamit dito. Kung ang naka-print mong exam ay mula sa na-finalize na TE, i-finalize muna sa TOS Generator (gamit ang parehong listahan) bago mag-encode.</div>') : '') +
           '<details style="margin-top:10px;"><summary style="cursor:pointer;font-size:0.85rem;color:#37474f;">Tingnan ang answer key (para i-check na tugma sa naka-print)</summary>' +
@@ -237,6 +263,7 @@
         var tbody = $('pa-body');
         tbody.innerHTML = '';
         var shown = 0;
+        if (isRetakeMode()) { renderRetakeRows(list, b, term, id, show, drafts); return; }
         list.forEach(function (s) {
           var rec = TeacherCloud.getRecord((s.progress && s.progress.scores) || {}, term, id);
           var isPaper = !!(rec && rec.source === 'paper' && rec.paperAnswers);
@@ -269,6 +296,47 @@
         updateSaveButton();
       }
 
+      /* ---------- retake rows: learners below passing (grade score), one row for their NEXT retake ---------- */
+      function renderRetakeRows(list, b, term, id, show, drafts) {
+        var tbody = $('pa-body'); var shown = 0;
+        list.forEach(function (s) {
+          var sc = (s.progress && s.progress.scores) || {};
+          var first = TeacherCloud.getRecord(sc, term, id);
+          if (!first || first.override) return;
+          var rr = TeacherCloud.getRetakes(sc, term, id);
+          var eff = TeacherCloud.getGradeRecord(sc, term, id);
+          var atts = Retake.attempts(rr);
+          var lastPaper = atts.filter(function (a) { return a.source === 'paper'; }).pop();
+          if (eff.percent >= PASS && !lastPaper) return;
+          if (show === 'todo' && eff.percent >= PASS) return;
+          if (show === 'paper' && !lastPaper) return;
+          var plan = eff.percent >= PASS ? null : retakeSetFor(s, b, term, id);
+          shown++;
+          var tr = document.createElement('tr');
+          var hist = 'First ' + Math.round(eff.firstPercent != null ? eff.firstPercent : eff.percent) + '%' +
+            atts.map(function (a) { return ' · R' + a.n + ' ' + a.percent + '%' + (a.source === 'paper' ? ' (papel)' : ''); }).join('') +
+            ' → <strong>grade ' + eff.percent + '%</strong>';
+          tr.innerHTML = '<td>' + shown + '</td>' +
+            '<td><strong>' + esc(nameOf(s)) + '</strong><div class="pa-meta">' + esc(s.lrn) + ' · ' + esc(s.section || '') + '</div></td>' +
+            '<td>' + (plan ? '<strong>Retake ' + plan.n + '</strong><div class="pa-meta">Form ' + esc(plan.formCode) + '</div>' : '—') + '</td>' +
+            '<td>' + (plan ? '<input class="pa-ans" type="text" autocomplete="off" spellcheck="false" placeholder="ABDCA CBDAA …" /><div class="pa-meta"></div>' : '<span class="tag tag-pass">Pasado na</span>') + '</td>' +
+            '<td class="num pa-score">—</td>' +
+            '<td><div class="pa-meta" style="font-size:0.8rem;">' + hist + '</div>' + (Retake.left(rr) <= 0 && plan ? '<div class="pa-meta w">Naubos na ang ' + Retake.maxRetakes() + ' retake — dagdag na retake ito (desisyon mo).</div>' : '') + '</td>';
+          tbody.appendChild(tr);
+          if (!plan) return;
+          var row = { s: s, tr: tr, input: tr.querySelector('.pa-ans'), plan: plan, set: 'R' + plan.n, savedValue: '', savedSet: 'R' + plan.n, saved: false, dirty: false };
+          row.input.value = drafts[s.lrn] ? drafts[s.lrn].answers : '';
+          row.input.addEventListener('input', function () { saveDraft(s.lrn, { answers: row.input.value }); paint(row); });
+          row.input.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') { e.preventDefault(); var i = rows.indexOf(row); if (rows[i + 1]) rows[i + 1].input.focus(); }
+          });
+          rows.push(row);
+          paint(row);
+        });
+        if (!shown) tbody.innerHTML = '<tr><td colspan="6" class="text-muted">Walang estudyanteng kailangan ng retake sa filter na ito.</td></tr>';
+        updateSaveButton();
+      }
+
       function delay(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
       async function push(lrn, progressJSON, tries) {
         tries = tries || 0;
@@ -288,7 +356,7 @@
         var b = banks[term + '/' + id];
         var todo = rows.filter(function (r) { return r.dirty && r.g && r.g.valid; });
         if (!todo.length) return;
-        if (b.bank.poolSize && !b.bank.blueprint &&
+        if (id === 'te' && !isRetakeMode() && b.bank.poolSize && !b.bank.blueprint &&
           !confirm('Hindi pa naka-finalize ang Term Exam. Ise-save ito gamit ang default na 60 tanong. Ituloy?')) return;
         saving = true; $('pa-save').disabled = true;
         var ok = 0, failed = [];
@@ -298,6 +366,11 @@
           var g = grade(row);
           var now = new Date().toISOString();
           var letters = g.p.letters.join('');
+          if (row.plan) {
+            try { await saveRetakeRow(row, g, term, id, b, now, letters); ok++; }
+            catch (e) { failed.push(nameOf(row.s) + ' (' + e.message + ')'); }
+            continue;
+          }
           var rec = {
             score: g.result.correct, total: g.n, percent: g.result.percent, passed: g.result.percent >= PASS,
             itemResults: g.result.itemResults, set: row.set, timestamp: now, keyRev: b.keyRev,
@@ -328,12 +401,37 @@
         APP.toast(failed.length ? '⚠️ ' + failed.length + ' hindi na-save' : '✅ ' + ok + ' na-save', failed.length ? 'warning' : 'success', 4000);
       }
 
+      async function saveRetakeRow(row, g, term, id, b, now, letters) {
+        var att = {
+          n: row.plan.n, retake: row.plan.n, score: g.result.correct, total: g.n, percent: g.result.percent,
+          passed: g.result.percent >= PASS, timestamp: now, keyRev: b.keyRev, set: 'R' + row.plan.n,
+          formIds: row.plan.ids, formCode: row.plan.formCode, weak: row.plan.weak, source: 'paper', enteredBy: 'Teacher',
+          paperAnswers: letters.replace(/(.{5})/g, '$1 ').trim(),
+          itemResults: g.result.itemResults.map(function (r) { return { questionId: r.questionId, given: r.given, expected: r.expected, correct: r.correct, competency: r.competency }; })
+        };
+        var sc = (row.s.progress = row.s.progress || {}); sc.scores = sc.scores || {};
+        var first = TeacherCloud.getRecord(sc.scores, term, id);
+        var rr = Store.mergeRetakeRecord(TeacherCloud.getRetakes(sc.scores, term, id), { attempts: [att] });
+        var eff = Retake.effective(first, rr);
+        var scores = {}; scores[term] = { retakes: {} }; scores[term].retakes[id] = { attempts: [att] };
+        var progressJSON = { scores: scores };
+        if (eff.percent < PASS) { progressJSON.locks = {}; progressJSON.locks[term + '_' + id] = { lockedAt: now, reason: 'paper-retake', score: eff.percent }; }
+        await push(row.s.lrn, progressJSON);
+        sc.scores[term] = sc.scores[term] || {}; sc.scores[term].retakes = sc.scores[term].retakes || {};
+        sc.scores[term].retakes[id] = rr;
+        saveDraft(row.s.lrn, null);
+        row.saved = true; row.dirty = false; row.input.disabled = true;
+        row.tr.className = 'saved';
+        row.tr.lastElementChild.innerHTML = '<span class="tag tag-paper">PAPER</span> Retake ' + att.n + ': ' + att.score + '/' + att.total + ' (' + att.percent + '%) → <strong>grade ' + eff.percent + '%</strong>';
+      }
+
       TeacherAuthBoot.ready(async function (auth) {
         if (!auth.isAuthenticated()) { window.location.replace('../teacher-login.html'); return; }
         $('btn-logout').addEventListener('click', function () { auth.logout(); });
         $('pa-section').innerHTML = '<option value="">All sections</option>' + (CONFIG.SECTIONS || []).map(function (s) { return '<option value="' + esc(s) + '">' + esc(s) + '</option>'; }).join('');
         if ((CONFIG.SECTIONS || []).length) $('pa-section').value = CONFIG.SECTIONS[0];
-        ['pa-term', 'pa-asmt', 'pa-section', 'pa-show'].forEach(function (x) {
+        try { var q = new URLSearchParams(location.search); if (q.get('term')) $('pa-term').value = q.get('term'); if (q.get('id')) $('pa-asmt').value = q.get('id'); if (q.get('mode')) $('pa-mode').value = q.get('mode'); } catch (e) {}
+        ['pa-term', 'pa-asmt', 'pa-mode', 'pa-section', 'pa-show'].forEach(function (x) {
           $(x).addEventListener('change', function () {
             if (rows.some(function (r) { return r.dirty; }) && !confirm('May hindi pa na-save. Naka-draft ito sa device na ito. Lumipat pa rin?')) return;
             render();

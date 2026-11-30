@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TOS Generator — Teacher · General Science</title>
-  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-73c2e6a" />
-  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-73c2e6a" />
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-aa6f34f" />
+  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-aa6f34f" />
   <style>
     .tos-filters { display:flex; gap:12px; flex-wrap:wrap; align-items:end; background:#fff; padding:18px; border-radius:14px; box-shadow:0 2px 8px rgba(0,0,0,0.05); margin-bottom:20px; }
     .tos-filters .form-group { min-width:180px; flex:1; margin-bottom:0; }
@@ -206,21 +206,22 @@
   </footer>
   
   <!-- Binago ang cache-busting version para sa tos-engine.js -->
-  <script src="../config.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/app.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/version-sync.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/store.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/ui-helpers.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/mastery-scales.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/sync.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/competency-analysis.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/exam-blueprint.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/tos-engine.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/teacher-auth.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/teacher-cloud.js?v=1.3.0-73c2e6a"></script>
-  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-73c2e6a"></script>
+  <script src="../config.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/app.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/version-sync.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/store.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/ui-helpers.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/mastery-scales.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/sync.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/competency-analysis.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/exam-blueprint.js?v=1.0.0"></script>
+  <script src="../assets/js/tos-engine.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-cloud.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/retake.js?v=1.0.0"></script>
+  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-aa6f34f"></script>
   <script src="https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js"></script>
-  <script src="tos-word.js?v=1.3.0-73c2e6a"></script>
+  <script src="tos-word.js?v=1.3.0"></script>
   <script>
     (function() {
       'use strict';
@@ -412,14 +413,17 @@
         var least = (bp.least || []).map(function (r, i) {
           var row = tos.rows.find(function (x) { return x.code === r.code; }) || {};
           var pct = r.mps != null ? Math.round((r.mps <= 1 ? r.mps * 100 : r.mps) * 10) / 10 + '%' : '';
-          return '<li><strong>' + escapeHtml(row.shortLabel || r.code) + '</strong> — ' + pct + ' MPS · ' + (row.items || '') + ' items</li>';
+          return '<li><strong>' + escapeHtml(row.shortLabel || r.code) + '</strong> — ' + pct + ' MPS</li>';
         }).join('');
         var mix = (bp.lots != null ? bp.lots : '') + ' LOTS / ' + (bp.hots != null ? bp.hots : '') + ' HOTS';
+        var oldRule = t.finalized && !(bp.rule && bp.rule.basis === 'hours');
+        var oldNote = oldRule ? '<div style="margin-top:8px;padding:8px 10px;background:#fff3e0;border-radius:8px;color:#e65100;"><strong>⚠️ Luma ang pagkaka-finalize</strong> (dagdag na items sa least learned). Hindi ito sumusunod sa oras ng Budget of Work. Pindutin ang <strong>Unfinalize</strong>, tapos <strong>Finalize TE</strong> ulit — kung wala pang kumuha ng TE.</div>' : '';
         if (t.finalized) {
           box.innerHTML = '<div class="tos-alert success"><span style="font-size:1.2rem;">🔒</span><div style="flex:1;">' +
             '<strong>Naka-finalize ang Term Exam</strong> (' + escapeHtml(new Date(bp.savedAt || bp.createdAt).toLocaleString()) + ') · ' + tos.totalItems + ' items · ' + mix +
             '<div style="margin-top:4px;">Ito ang mga tanong na lalabas sa online TE, sa Printable Exam, sa Answer Key at sa Item Analysis.</div>' +
-            (least ? '<div style="margin-top:6px;">Least learned na dinagdagan ng items:</div><ol style="margin:4px 0 0 18px;padding:0;">' + least + '</ol>' : '') +
+            (least ? '<div style="margin-top:6px;">★ Least learned (ST1 + ST2) — bantayan sa Item Analysis at Remediation:</div><ol style="margin:4px 0 0 18px;padding:0;">' + least + '</ol>' : '') +
+            oldNote +
             '<button id="btn-te-unfinalize" class="btn btn-outline" style="margin-top:10px;padding:6px 14px;font-size:0.8rem;">🔓 Unfinalize</button>' +
             '</div></div>';
           document.getElementById('btn-te-unfinalize').onclick = unfinalizeTE;
@@ -427,7 +431,8 @@
           box.innerHTML = '<div class="tos-alert warn"><span style="font-size:1.2rem;">📝</span><div style="flex:1;">' +
             '<strong>DRAFT — hindi pa naka-finalize ang Term Exam.</strong> ' + tos.totalItems + ' items · ' + mix +
             '<div style="margin-top:4px;">Mula sa ' + t.poolSize + ' tanong, pinili ang 60: ' +
-            (least ? 'ang Top ' + (bp.least || []).length + ' least learned (ST1 + ST2, lahat ng section) ay may tig-' + ((bp.rule && bp.rule.leastItems) || 8) + ' items, ang iba ay mas kaunti.' : 'wala pang ST data, kaya pantay ang hatian.') +
+            'ang bilang ng items bawat competency ay ayon sa <strong>oras sa Budget of Work</strong> (% Weight = oras ÷ kabuuang oras), 70% LOTS / 30% HOTS.' +
+            (least ? ' May ★ ang Top ' + (bp.least || []).length + ' least learned (ST1 + ST2) para makita mo — hindi nito binabago ang bilang ng items.' : '') +
             ' Pindutin ang <strong>Finalize TE</strong> para ito na ang gamitin ng lahat: online TE, Printable Exam, Answer Key at Item Analysis.</div>' +
             (least ? '<ol style="margin:6px 0 0 18px;padding:0;">' + least + '</ol>' : '') +
             '<div style="margin-top:6px;">Tip: i-finalize kapag naka-sync na ang ST1 at ST2 ng lahat, at bago mag-print o magbukas ng TE.</div>' +

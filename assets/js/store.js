@@ -465,6 +465,45 @@ const Store = (() => {
     return res;
   }
 
+  // Retakes (v1.15): same as Code.gs _mergeRetakes / Retake.merge — union of attempts by time
+  function mergeRetakeRecord(a, b) {
+    if (!isPlainObject(a)) return b || a;
+    if (!isPlainObject(b)) return a;
+    const seen = {}, all = [];
+    (a.attempts || []).concat(b.attempts || []).forEach(x => {
+      if (!isPlainObject(x)) return;
+      const tt = Date.parse(x.timestamp || ''); const k = isNaN(tt) ? String(x.timestamp || '') : String(Math.floor(tt / 1000));
+      if (seen[k]) { if (!seen[k].formCode && x.formCode) Object.assign(seen[k], clone(x)); return; }
+      seen[k] = clone(x); all.push(seen[k]);
+    });
+    const t = (o) => { const v = Date.parse((o && (o.timestamp || o.at)) || ''); return isNaN(v) ? 0 : v; };
+    all.sort((x, y) => t(x) - t(y));
+    all.forEach((x, i) => { x.n = i + 1; });
+    const out = { attempts: all, extraAllowed: Math.max(Number(a.extraAllowed) || 0, Number(b.extraAllowed) || 0) };
+    const p = (t(a.practice) >= t(b.practice) ? a.practice : b.practice) || null;
+    if (p) out.practice = clone(p);
+    out.updatedAt = a.updatedAt > (b.updatedAt || '') ? a.updatedAt : (b.updatedAt || a.updatedAt);
+    return out;
+  }
+
+  /** Add one retake attempt (or practice / extraAllowed) for term/id. */
+  function saveRetake(lrn, term, id, patch) {
+    const scores = getScores(lrn);
+    scores[term] = scores[term] || {};
+    scores[term].retakes = scores[term].retakes || {};
+    const cur = scores[term].retakes[id] || { attempts: [] };
+    const inc = { attempts: patch.attempt ? [patch.attempt] : [], extraAllowed: patch.extraAllowed || 0, updatedAt: new Date().toISOString() };
+    if (patch.practice) inc.practice = patch.practice;
+    scores[term].retakes[id] = mergeRetakeRecord(cur, inc);
+    set('scores_' + lrn, scores);
+    return scores[term].retakes[id];
+  }
+
+  function getRetake(lrn, term, id) {
+    const s = getScores(lrn);
+    return (s[term] && s[term].retakes && s[term].retakes[id]) || null;
+  }
+
   function mergeScoreMaps(base, inc) {
     const out = clone(isPlainObject(base) ? base : {});
     if (!isPlainObject(inc)) return out;
@@ -477,6 +516,7 @@ const Store = (() => {
         if (!isPlainObject(out[term][type])) out[term][type] = {};
         Object.keys(items).forEach(id => {
           if (!isPlainObject(items[id])) return;
+          if (type === 'retakes') { out[term][type][id] = mergeRetakeRecord(out[term][type][id], clone(items[id])); return; }
           out[term][type][id] = mergeScoreEntry(out[term][type][id], clone(items[id]));
         });
       });
@@ -888,6 +928,9 @@ const Store = (() => {
     logout,
     saveScore,
     getScores,
+    saveRetake,
+    getRetake,
+    mergeRetakeRecord,
     saveProgress,
     getProgress,
     saveBadges,

@@ -1,274 +1,577 @@
 {
-  "title": "Quiz 3 — Life Science, Cells & Organ Systems",
-  "coverage": "Weeks 5–8",
-  "competencies": [
-    "GENSCI-11-T2-W5-C1",
-    "GENSCI-11-T2-W6-C1",
-    "GENSCI-11-T2-W7-C1",
-    "GENSCI-11-T2-W8-C1"
-  ],
-  "items": 20,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "Which theme of life explains why you sweat on a hot day?",
-      "options": [
-        "Homeostasis",
-        "Heredity",
-        "Interdependence",
-        "Reproduction"
-      ],
-      "correct": "Homeostasis",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q2",
-      "text": "Which order shows levels of organization from simplest to most complex?",
-      "options": [
-        "Cell, tissue, organ, organ system",
-        "Organ, tissue, cell, organ system",
-        "Tissue, cell, organ system, organ",
-        "Organ system, organ, cell, tissue"
-      ],
-      "correct": "Cell, tissue, organ, organ system",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q3",
-      "text": "Why are the alveoli in the lungs so tiny and numerous?",
-      "options": [
-        "They give a huge surface for gas exchange",
-        "They make the lungs heavy enough to stay in place",
-        "They store food for the lungs during exercise",
-        "They keep dust from ever entering the windpipe"
-      ],
-      "correct": "They give a huge surface for gas exchange",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "A smoker's alveoli are damaged, and he tires quickly even when walking. Which chain of effects is MOST accurate?",
-      "options": [
-        "Less gas exchange → less oxygen in blood → less ATP in muscles",
-        "More gas exchange → more oxygen → muscles work far too hard",
-        "Less blood → more oxygen → muscles stop needing ATP",
-        "Damaged alveoli → more carbon dioxide → stronger leg muscles"
-      ],
-      "correct": "Less gas exchange → less oxygen in blood → less ATP in muscles",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q5",
-      "text": "A student must diagram how the respiratory and circulatory systems work together. Which link is MOST important to show?",
-      "options": [
-        "Oxygen moving from alveoli into capillaries",
-        "Food moving from the stomach into the lungs",
-        "Bones storing oxygen for the heart muscles",
-        "Nerves carrying blood from the brain to lungs"
-      ],
-      "correct": "Oxygen moving from alveoli into capillaries",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Creating"
-    },
-    {
-      "id": "q6",
-      "text": "Which organelle builds proteins?",
-      "options": [
-        "Ribosome",
-        "Vacuole",
-        "Cell wall",
-        "Chloroplast"
-      ],
-      "correct": "Ribosome",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q7",
-      "text": "Which process moves water across a membrane toward the side with more solute?",
-      "options": [
-        "Osmosis",
-        "Active transport",
-        "Endocytosis",
-        "Photosynthesis"
-      ],
-      "correct": "Osmosis",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q8",
-      "text": "About how many ATP does aerobic respiration release from one glucose?",
-      "options": [
-        "36–38",
-        "2",
-        "6",
-        "About 100"
-      ],
-      "correct": "36–38",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q9",
-      "text": "Why do muscle cells contain many mitochondria?",
-      "options": [
-        "They need lots of ATP for movement",
-        "They store water for the whole body",
-        "They make glucose from sunlight",
-        "They carry oxygen in the blood"
-      ],
-      "correct": "They need lots of ATP for movement",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q10",
-      "text": "Wilted kangkong becomes crisp again after soaking in plain water. Which explanation is correct?",
-      "options": [
-        "Water entered the cells by osmosis",
-        "Salt entered the cells by diffusion",
-        "Sugar left the cells by active transport",
-        "Air entered the cells by endocytosis"
-      ],
-      "correct": "Water entered the cells by osmosis",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q11",
-      "text": "Which tissue carries sugar from the leaves to the roots?",
-      "options": [
-        "Phloem",
-        "Xylem",
-        "Stomata",
-        "Root hairs"
-      ],
-      "correct": "Phloem",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "What pulls water up the xylem of a tall tree?",
-      "options": [
-        "Evaporation from leaves (transpiration)",
-        "Roots pushing water with strong muscles",
-        "Gravity pulling water up from the soil",
-        "Sunlight heating the trunk to boil water"
-      ],
-      "correct": "Evaporation from leaves (transpiration)",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q13",
-      "text": "What is the main job of root hairs?",
-      "options": [
-        "Increase surface area for absorbing water",
-        "Make food for the plant by photosynthesis",
-        "Carry sugar to the flowers and the fruits",
-        "Release oxygen into the soil around them"
-      ],
-      "correct": "Increase surface area for absorbing water",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "A tree is girdled — a full ring of bark is removed. The leaves stay green for weeks, but the tree later dies. Why the delay?",
-      "options": [
-        "Xylem still carries water, but roots slowly starve",
-        "Phloem still carries sugar, but xylem stops at once",
-        "The leaves keep making water for the roots below",
-        "The bark grows back quickly and then falls off"
-      ],
-      "correct": "Xylem still carries water, but roots slowly starve",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q15",
-      "text": "A gardener waters plants at noon on a hot, windy day, and they still wilt by afternoon. Which advice is BEST?",
-      "options": [
-        "Water in the early morning and add mulch",
-        "Water at noon twice as often in the heat",
-        "Cut off the roots so the plant needs less",
-        "Remove the leaves so it stops making food"
-      ],
-      "correct": "Water in the early morning and add mulch",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q16",
-      "text": "Which part of the brain detects changes in body temperature?",
-      "options": [
-        "Hypothalamus",
-        "Cerebrum",
-        "Cerebellum",
-        "Medulla oblongata"
-      ],
-      "correct": "Hypothalamus",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q17",
-      "text": "How does a vaccine protect a person?",
-      "options": [
-        "It trains the immune system to make memory cells",
-        "It kills every germ in the body for a whole year",
-        "It replaces white blood cells with new medicine",
-        "It raises body temperature to burn off all germs"
-      ],
-      "correct": "It trains the immune system to make memory cells",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "What happens to skin blood vessels when you are cold?",
-      "options": [
-        "They narrow to keep heat in",
-        "They widen to let heat out",
-        "They fill with sweat to warm",
-        "They burst to release warmth"
-      ],
-      "correct": "They narrow to keep heat in",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q19",
-      "text": "Which describes an asthma attack?",
-      "options": [
-        "Bronchioles narrow and breathing gets hard",
-        "Alveoli grow larger and hold more air",
-        "The heart stops beating for a moment",
-        "The trachea fills with blood from the nose"
-      ],
-      "correct": "Bronchioles narrow and breathing gets hard",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q20",
-      "text": "A boy gets a fever and his neck lymph nodes swell during a sore throat. What does this show?",
-      "options": [
-        "His immune system is actively fighting an infection",
-        "His lymph nodes are storing extra food for later",
-        "His nervous system has stopped working properly",
-        "His old vaccines have now been completely used up"
-      ],
-      "correct": "His immune system is actively fighting an infection",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Analyzing"
-    }
-  ]
+ "title": "Quiz 3 — Life Science, Cells & Organ Systems",
+ "coverage": "Weeks 5–8",
+ "competencies": [
+  "GENSCI-11-T2-W5-C1",
+  "GENSCI-11-T2-W6-C1",
+  "GENSCI-11-T2-W7-C1",
+  "GENSCI-11-T2-W8-C1"
+ ],
+ "items": 20,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which theme of life explains why you sweat on a hot day?",
+   "options": [
+    "Homeostasis",
+    "Heredity",
+    "Interdependence",
+    "Reproduction"
+   ],
+   "correct": "Homeostasis",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q2",
+   "text": "Which order shows levels of organization from simplest to most complex?",
+   "options": [
+    "Cell, tissue, organ, organ system",
+    "Organ, tissue, cell, organ system",
+    "Tissue, cell, organ system, organ",
+    "Organ system, organ, cell, tissue"
+   ],
+   "correct": "Cell, tissue, organ, organ system",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q3",
+   "text": "Why are the alveoli in the lungs so tiny and numerous?",
+   "options": [
+    "They give a huge surface for gas exchange",
+    "They make the lungs heavy enough to stay in place",
+    "They store food for the lungs during exercise",
+    "They keep dust from ever entering the windpipe"
+   ],
+   "correct": "They give a huge surface for gas exchange",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "A smoker's alveoli are damaged, and he tires quickly even when walking. Which chain of effects is MOST accurate?",
+   "options": [
+    "Less gas exchange → less oxygen in blood → less ATP in muscles",
+    "More gas exchange → more oxygen → muscles work far too hard",
+    "Less blood → more oxygen → muscles stop needing ATP",
+    "Damaged alveoli → more carbon dioxide → stronger leg muscles"
+   ],
+   "correct": "Less gas exchange → less oxygen in blood → less ATP in muscles",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q5",
+   "text": "A student must diagram how the respiratory and circulatory systems work together. Which link is MOST important to show?",
+   "options": [
+    "Oxygen moving from alveoli into capillaries",
+    "Food moving from the stomach into the lungs",
+    "Bones storing oxygen for the heart muscles",
+    "Nerves carrying blood from the brain to lungs"
+   ],
+   "correct": "Oxygen moving from alveoli into capillaries",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Creating"
+  },
+  {
+   "id": "q6",
+   "text": "Which organelle builds proteins?",
+   "options": [
+    "Ribosome",
+    "Vacuole",
+    "Cell wall",
+    "Chloroplast"
+   ],
+   "correct": "Ribosome",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q7",
+   "text": "Which process moves water across a membrane toward the side with more solute?",
+   "options": [
+    "Osmosis",
+    "Active transport",
+    "Endocytosis",
+    "Photosynthesis"
+   ],
+   "correct": "Osmosis",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q8",
+   "text": "About how many ATP does aerobic respiration release from one glucose?",
+   "options": [
+    "36–38",
+    "2",
+    "6",
+    "About 100"
+   ],
+   "correct": "36–38",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q9",
+   "text": "Why do muscle cells contain many mitochondria?",
+   "options": [
+    "They need lots of ATP for movement",
+    "They store water for the whole body",
+    "They make glucose from sunlight",
+    "They carry oxygen in the blood"
+   ],
+   "correct": "They need lots of ATP for movement",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q10",
+   "text": "Wilted kangkong becomes crisp again after soaking in plain water. Which explanation is correct?",
+   "options": [
+    "Water entered the cells by osmosis",
+    "Salt entered the cells by diffusion",
+    "Sugar left the cells by active transport",
+    "Air entered the cells by endocytosis"
+   ],
+   "correct": "Water entered the cells by osmosis",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q11",
+   "text": "Which tissue carries sugar from the leaves to the roots?",
+   "options": [
+    "Phloem",
+    "Xylem",
+    "Stomata",
+    "Root hairs"
+   ],
+   "correct": "Phloem",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "What pulls water up the xylem of a tall tree?",
+   "options": [
+    "Evaporation from leaves (transpiration)",
+    "Roots pushing water with strong muscles",
+    "Gravity pulling water up from the soil",
+    "Sunlight heating the trunk to boil water"
+   ],
+   "correct": "Evaporation from leaves (transpiration)",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q13",
+   "text": "What is the main job of root hairs?",
+   "options": [
+    "Increase surface area for absorbing water",
+    "Make food for the plant by photosynthesis",
+    "Carry sugar to the flowers and the fruits",
+    "Release oxygen into the soil around them"
+   ],
+   "correct": "Increase surface area for absorbing water",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "A tree is girdled — a full ring of bark is removed. The leaves stay green for weeks, but the tree later dies. Why the delay?",
+   "options": [
+    "Xylem still carries water, but roots slowly starve",
+    "Phloem still carries sugar, but xylem stops at once",
+    "The leaves keep making water for the roots below",
+    "The bark grows back quickly and then falls off"
+   ],
+   "correct": "Xylem still carries water, but roots slowly starve",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q15",
+   "text": "A gardener waters plants at noon on a hot, windy day, and they still wilt by afternoon. Which advice is BEST?",
+   "options": [
+    "Water in the early morning and add mulch",
+    "Water at noon twice as often in the heat",
+    "Cut off the roots so the plant needs less",
+    "Remove the leaves so it stops making food"
+   ],
+   "correct": "Water in the early morning and add mulch",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q16",
+   "text": "Which part of the brain detects changes in body temperature?",
+   "options": [
+    "Hypothalamus",
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla oblongata"
+   ],
+   "correct": "Hypothalamus",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q17",
+   "text": "How does a vaccine protect a person?",
+   "options": [
+    "It trains the immune system to make memory cells",
+    "It kills every germ in the body for a whole year",
+    "It replaces white blood cells with new medicine",
+    "It raises body temperature to burn off all germs"
+   ],
+   "correct": "It trains the immune system to make memory cells",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "What happens to skin blood vessels when you are cold?",
+   "options": [
+    "They narrow to keep heat in",
+    "They widen to let heat out",
+    "They fill with sweat to warm",
+    "They burst to release warmth"
+   ],
+   "correct": "They narrow to keep heat in",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q19",
+   "text": "Which describes an asthma attack?",
+   "options": [
+    "Bronchioles narrow and breathing gets hard",
+    "Alveoli grow larger and hold more air",
+    "The heart stops beating for a moment",
+    "The trachea fills with blood from the nose"
+   ],
+   "correct": "Bronchioles narrow and breathing gets hard",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q20",
+   "text": "A boy gets a fever and his neck lymph nodes swell during a sore throat. What does this show?",
+   "options": [
+    "His immune system is actively fighting an infection",
+    "His lymph nodes are storing extra food for later",
+    "His nervous system has stopped working properly",
+    "His old vaccines have now been completely used up"
+   ],
+   "correct": "His immune system is actively fighting an infection",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "r2-quiz3-01",
+   "text": "The correct order of the levels of organization is",
+   "options": [
+    "cell → tissue → organ → organ system → organism",
+    "organ → cell → tissue → organism → organ system",
+    "tissue → cell → organism → organ → organ system",
+    "organism → organ → cell → tissue → organ system"
+   ],
+   "correct": "cell → tissue → organ → organ system → organism",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-02",
+   "text": "A group of similar cells working together forms a",
+   "options": [
+    "tissue",
+    "organ",
+    "organism",
+    "organ system"
+   ],
+   "correct": "tissue",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-03",
+   "text": "The basic unit of structure and function of living things is the",
+   "options": [
+    "cell",
+    "tissue",
+    "organ",
+    "organ system"
+   ],
+   "correct": "cell",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-04",
+   "text": "\"Structure fits function\" means that",
+   "options": [
+    "the shape of a part matches what it does",
+    "all body parts have the same shape",
+    "function does not depend on structure",
+    "parts work better when they are larger"
+   ],
+   "correct": "the shape of a part matches what it does",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-05",
+   "text": "Red blood cells are flexible and disc-shaped so they can",
+   "options": [
+    "pass through capillaries carrying oxygen",
+    "digest food inside the small intestine",
+    "send nerve signals to the brain quickly",
+    "produce hormones for the whole body"
+   ],
+   "correct": "pass through capillaries carrying oxygen",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-06",
+   "text": "Cells without a nucleus, like bacteria, are",
+   "options": [
+    "prokaryotic",
+    "eukaryotic",
+    "multicellular",
+    "plant cells"
+   ],
+   "correct": "prokaryotic",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-07",
+   "text": "The organelle where cellular respiration produces most ATP is the",
+   "options": [
+    "mitochondrion",
+    "chloroplast",
+    "ribosome",
+    "cell wall only"
+   ],
+   "correct": "mitochondrion",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-08",
+   "text": "Plant cells differ from animal cells because plant cells have",
+   "options": [
+    "a cell wall and chloroplasts",
+    "a nucleus and mitochondria",
+    "a cell membrane and cytoplasm",
+    "ribosomes and a nucleolus"
+   ],
+   "correct": "a cell wall and chloroplasts",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-09",
+   "text": "The cell membrane is described as selective because it",
+   "options": [
+    "lets some substances pass and blocks others",
+    "lets every kind of substance pass freely",
+    "blocks all substances from ever entering",
+    "is made only of solid sugar molecules"
+   ],
+   "correct": "lets some substances pass and blocks others",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-10",
+   "text": "A cell has more dissolved solute inside than the water around it. What will happen?",
+   "options": [
+    "Water will enter the cell",
+    "Water will leave the cell",
+    "Nothing will move at all",
+    "The cell wall will dissolve"
+   ],
+   "correct": "Water will enter the cell",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-11",
+   "text": "The two main systems of a flowering plant are the",
+   "options": [
+    "root system and shoot system",
+    "nervous and skeletal systems",
+    "digestive and excretory systems",
+    "leaf and flower systems"
+   ],
+   "correct": "root system and shoot system",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-12",
+   "text": "Water and minerals move up from the roots through the",
+   "options": [
+    "xylem",
+    "phloem",
+    "cuticle",
+    "stomata"
+   ],
+   "correct": "xylem",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-13",
+   "text": "Sugars made in leaves are carried to other parts through the",
+   "options": [
+    "phloem",
+    "xylem",
+    "root hairs",
+    "guard cells"
+   ],
+   "correct": "phloem",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-14",
+   "text": "A farmer mulches the soil around vegetables. What is the main benefit?",
+   "options": [
+    "The soil stays moist for longer",
+    "The plants get more sunlight",
+    "The roots get more salt",
+    "The leaves lose more water"
+   ],
+   "correct": "The soil stays moist for longer",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-15",
+   "text": "On a windy, hot day, which happens to transpiration?",
+   "options": [
+    "It increases, so more water is needed",
+    "It stops, so the plant needs no water",
+    "It decreases, so roots absorb less",
+    "It does not change at all"
+   ],
+   "correct": "It increases, so more water is needed",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-16",
+   "text": "Normal human body temperature is about",
+   "options": [
+    "37 °C",
+    "27 °C",
+    "47 °C",
+    "33 °C"
+   ],
+   "correct": "37 °C",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-17",
+   "text": "The part of the brain that acts as the body's thermostat is the",
+   "options": [
+    "hypothalamus",
+    "cerebellum",
+    "medulla only",
+    "spinal cord"
+   ],
+   "correct": "hypothalamus",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-18",
+   "text": "After a vaccine, a person meets the real germ. What will the immune system do?",
+   "options": [
+    "Respond quickly and strongly with memory cells",
+    "Respond slowly as if it were the first time",
+    "Do nothing because the germ is harmless",
+    "Destroy the vaccine instead of the germ"
+   ],
+   "correct": "Respond quickly and strongly with memory cells",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-19",
+   "text": "During an asthma attack, the whole body is affected because",
+   "options": [
+    "narrow bronchioles lower the oxygen reaching the blood",
+    "the heart stops pumping blood to the lungs completely",
+    "the bones lose calcium during the whole attack",
+    "the stomach stops digesting all food in the body"
+   ],
+   "correct": "narrow bronchioles lower the oxygen reaching the blood",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz3-20",
+   "text": "A player tears an ACL. Why does this affect the whole body's movement?",
+   "options": [
+    "The knee becomes unstable for walking",
+    "The heart can no longer pump blood to the legs",
+    "The lungs stop sending oxygen to the knee joint",
+    "The brain can no longer send any nerve signals"
+   ],
+   "correct": "The knee becomes unstable for walking",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

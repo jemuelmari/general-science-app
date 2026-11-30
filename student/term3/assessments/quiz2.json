@@ -1,272 +1,575 @@
 {
-  "title": "Quiz 2 — Philippine Geology & Biodiversity",
-  "coverage": "Weeks 3–4",
-  "competencies": [
-    "GENSCI-11-T3-W3-C1",
-    "GENSCI-11-T3-W4-C1"
-  ],
-  "items": 20,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "What happens at a convergent plate boundary?",
-      "options": [
-        "Plates move toward each other",
-        "Plates move away from each other",
-        "Plates slide past each other sideways",
-        "Plates stay perfectly still forever"
-      ],
-      "correct": "Plates move toward each other",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q2",
-      "text": "Which layer do tectonic plates move over?",
-      "options": [
-        "Asthenosphere",
-        "Inner core",
-        "Outer core",
-        "Crust only (top layer)"
-      ],
-      "correct": "Asthenosphere",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q3",
-      "text": "Why does the Philippines have many active volcanoes?",
-      "options": [
-        "Subducting plates beneath them produce magma",
-        "The islands sit on a divergent ridge in the ocean",
-        "Hot ocean water melts the rocks along the coast",
-        "Typhoons bring heat that melts the mountains"
-      ],
-      "correct": "Subducting plates beneath them produce magma",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "What is the Philippine Trench?",
-      "options": [
-        "A deep trench where a plate subducts",
-        "A long, wide river valley in central Luzon",
-        "A canal dug for ships between islands",
-        "A shallow reef area off Palawan"
-      ],
-      "correct": "A deep trench where a plate subducts",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "Which kind of motion happens along the Philippine Fault Zone?",
-      "options": [
-        "Blocks slide horizontally past each other",
-        "Plates pull apart to form a new ocean",
-        "One plate sinks straight into the mantle",
-        "Magma pours out along the fault all year round"
-      ],
-      "correct": "Blocks slide horizontally past each other",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "Which evidence shows that some Philippine mountains were once under the sea?",
-      "options": [
-        "Marine fossils and limestone up high",
-        "Snow found on top of the highest peaks",
-        "Rivers that flow down to the sea",
-        "Volcanic ash on the slopes of mountains"
-      ],
-      "correct": "Marine fossils and limestone up high",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q7",
-      "text": "Why are parts of Palawan geologically different from Luzon's volcanic arc?",
-      "options": [
-        "They are continental pieces from Asia",
-        "They were formed only by very recent eruptions",
-        "They are made entirely of floating pumice rock",
-        "They rose from the sea floor during a typhoon"
-      ],
-      "correct": "They are continental pieces from Asia",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q8",
-      "text": "A map shows earthquakes getting deeper as you move west from the Philippine Trench. What does this tell a geologist?",
-      "options": [
-        "A plate is sinking at an angle beneath the islands",
-        "The islands are slowly floating eastward on the water",
-        "Earthquakes happen only near the surface of land",
-        "The trench is quickly filling with river sediment"
-      ],
-      "correct": "A plate is sinking at an angle beneath the islands",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q9",
-      "text": "Why does the Philippines have both many volcanoes AND many strong earthquakes?",
-      "options": [
-        "It lies on converging plates and active faults",
-        "It lies far away from any plate boundary on Earth",
-        "It receives very heavy rain every single year",
-        "It has many rivers that shake the ground"
-      ],
-      "correct": "It lies on converging plates and active faults",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q10",
-      "text": "A town plans to build a new school directly on a mapped active fault line because the land is cheap. Which judgment is BEST?",
-      "options": [
-        "Unsafe — choose a site away from the fault",
-        "Safe — faults only move once every million years",
-        "Safe — buildings on faults are always stronger",
-        "Unsafe — but only because the land is too cheap"
-      ],
-      "correct": "Unsafe — choose a site away from the fault",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q11",
-      "text": "How many climate types does PAGASA use for the Philippines?",
-      "options": [
-        "Four",
-        "Two",
-        "Three",
-        "Five"
-      ],
-      "correct": "Four",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q12",
-      "text": "Which monsoon brings cool, drier air from about November to February?",
-      "options": [
-        "Amihan",
-        "Habagat",
-        "Trade wind",
-        "Sea breeze"
-      ],
-      "correct": "Amihan",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q13",
-      "text": "How were the Chocolate Hills of Bohol formed?",
-      "options": [
-        "Uplifted, eroded limestone",
-        "Lava domes that cooled quickly",
-        "Soil piled up by early farmers",
-        "Sand dunes blown in by the wind"
-      ],
-      "correct": "Uplifted, eroded limestone",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "What does it mean when a species is endemic to the Philippines?",
-      "options": [
-        "It is found naturally only in the Philippines",
-        "It has spread to almost every country in the world",
-        "It was brought in from another country",
-        "It has been extinct for many centuries"
-      ],
-      "correct": "It is found naturally only in the Philippines",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "Why do the Philippines have so many endemic species?",
-      "options": [
-        "Isolated islands let species evolve apart",
-        "The islands are all connected by bridges",
-        "The climate is cold and dry all year",
-        "Animals are brought in from other countries"
-      ],
-      "correct": "Isolated islands let species evolve apart",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q16",
-      "text": "Which landform is human-made?",
-      "options": [
-        "Banaue Terraces",
-        "Mayon Volcano",
-        "Chocolate Hills",
-        "Tubbataha Reefs Park"
-      ],
-      "correct": "Banaue Terraces",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q17",
-      "text": "What is the MAIN threat to Philippine biodiversity?",
-      "options": [
-        "Habitat loss",
-        "Too much rainfall",
-        "Cold weather",
-        "Strong sunlight"
-      ],
-      "correct": "Habitat loss",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "A farmer moves from western Luzon (Type I) to Eastern Samar (Type II). How should he adjust his planting plan?",
-      "options": [
-        "Expect no dry season; heavy rain late in the year",
-        "Expect six dry months, just like in western Luzon before",
-        "Expect snow during December and January",
-        "Expect no rain at all for most of the year"
-      ],
-      "correct": "Expect no dry season; heavy rain late in the year",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q19",
-      "text": "A mountain has lowland forest at the base, mossy forest higher up, and grassland near the top. What BEST explains this pattern?",
-      "options": [
-        "Conditions change with elevation",
-        "The soil gets saltier closer to the summit",
-        "The Sun is nearer to the top of the mountain",
-        "People planted each forest type on purpose"
-      ],
-      "correct": "Conditions change with elevation",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q20",
-      "text": "Two plans aim to save the Philippine Eagle: A protects large forest areas; B breeds a few eagles in a city zoo. Which is MORE effective long-term?",
-      "options": [
-        "Plan A — eagles need large wild forests",
-        "Plan B — zoos alone can replace the forests completely",
-        "Plan B — eagles prefer to live in busy cities",
-        "Plan A — because forests make eagles grow faster"
-      ],
-      "correct": "Plan A — eagles need large wild forests",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Evaluating"
-    }
-  ]
+ "title": "Quiz 2 — Philippine Geology & Biodiversity",
+ "coverage": "Weeks 3–4",
+ "competencies": [
+  "GENSCI-11-T3-W3-C1",
+  "GENSCI-11-T3-W4-C1"
+ ],
+ "items": 20,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "What happens at a convergent plate boundary?",
+   "options": [
+    "Plates move toward each other",
+    "Plates move away from each other",
+    "Plates slide past each other sideways",
+    "Plates stay perfectly still forever"
+   ],
+   "correct": "Plates move toward each other",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q2",
+   "text": "Which layer do tectonic plates move over?",
+   "options": [
+    "Asthenosphere",
+    "Inner core",
+    "Outer core",
+    "Crust only (top layer)"
+   ],
+   "correct": "Asthenosphere",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q3",
+   "text": "Why does the Philippines have many active volcanoes?",
+   "options": [
+    "Subducting plates beneath them produce magma",
+    "The islands sit on a divergent ridge in the ocean",
+    "Hot ocean water melts the rocks along the coast",
+    "Typhoons bring heat that melts the mountains"
+   ],
+   "correct": "Subducting plates beneath them produce magma",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "What is the Philippine Trench?",
+   "options": [
+    "A deep trench where a plate subducts",
+    "A long, wide river valley in central Luzon",
+    "A canal dug for ships between islands",
+    "A shallow reef area off Palawan"
+   ],
+   "correct": "A deep trench where a plate subducts",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "Which kind of motion happens along the Philippine Fault Zone?",
+   "options": [
+    "Blocks slide horizontally past each other",
+    "Plates pull apart to form a new ocean",
+    "One plate sinks straight into the mantle",
+    "Magma pours out along the fault all year round"
+   ],
+   "correct": "Blocks slide horizontally past each other",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "Which evidence shows that some Philippine mountains were once under the sea?",
+   "options": [
+    "Marine fossils and limestone up high",
+    "Snow found on top of the highest peaks",
+    "Rivers that flow down to the sea",
+    "Volcanic ash on the slopes of mountains"
+   ],
+   "correct": "Marine fossils and limestone up high",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q7",
+   "text": "Why are parts of Palawan geologically different from Luzon's volcanic arc?",
+   "options": [
+    "They are continental pieces from Asia",
+    "They were formed only by very recent eruptions",
+    "They are made entirely of floating pumice rock",
+    "They rose from the sea floor during a typhoon"
+   ],
+   "correct": "They are continental pieces from Asia",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q8",
+   "text": "A map shows earthquakes getting deeper as you move west from the Philippine Trench. What does this tell a geologist?",
+   "options": [
+    "A plate is sinking at an angle beneath the islands",
+    "The islands are slowly floating eastward on the water",
+    "Earthquakes happen only near the surface of land",
+    "The trench is quickly filling with river sediment"
+   ],
+   "correct": "A plate is sinking at an angle beneath the islands",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q9",
+   "text": "Why does the Philippines have both many volcanoes AND many strong earthquakes?",
+   "options": [
+    "It lies on converging plates and active faults",
+    "It lies far away from any plate boundary on Earth",
+    "It receives very heavy rain every single year",
+    "It has many rivers that shake the ground"
+   ],
+   "correct": "It lies on converging plates and active faults",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q10",
+   "text": "A town plans to build a new school directly on a mapped active fault line because the land is cheap. Which judgment is BEST?",
+   "options": [
+    "Unsafe — choose a site away from the fault",
+    "Safe — faults only move once every million years",
+    "Safe — buildings on faults are always stronger",
+    "Unsafe — but only because the land is too cheap"
+   ],
+   "correct": "Unsafe — choose a site away from the fault",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q11",
+   "text": "How many climate types does PAGASA use for the Philippines?",
+   "options": [
+    "Four",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "correct": "Four",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q12",
+   "text": "Which monsoon brings cool, drier air from about November to February?",
+   "options": [
+    "Amihan",
+    "Habagat",
+    "Trade wind",
+    "Sea breeze"
+   ],
+   "correct": "Amihan",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q13",
+   "text": "How were the Chocolate Hills of Bohol formed?",
+   "options": [
+    "Uplifted, eroded limestone",
+    "Lava domes that cooled quickly",
+    "Soil piled up by early farmers",
+    "Sand dunes blown in by the wind"
+   ],
+   "correct": "Uplifted, eroded limestone",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "What does it mean when a species is endemic to the Philippines?",
+   "options": [
+    "It is found naturally only in the Philippines",
+    "It has spread to almost every country in the world",
+    "It was brought in from another country",
+    "It has been extinct for many centuries"
+   ],
+   "correct": "It is found naturally only in the Philippines",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "Why do the Philippines have so many endemic species?",
+   "options": [
+    "Isolated islands let species evolve apart",
+    "The islands are all connected by bridges",
+    "The climate is cold and dry all year",
+    "Animals are brought in from other countries"
+   ],
+   "correct": "Isolated islands let species evolve apart",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q16",
+   "text": "Which landform is human-made?",
+   "options": [
+    "Banaue Terraces",
+    "Mayon Volcano",
+    "Chocolate Hills",
+    "Tubbataha Reefs Park"
+   ],
+   "correct": "Banaue Terraces",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q17",
+   "text": "What is the MAIN threat to Philippine biodiversity?",
+   "options": [
+    "Habitat loss",
+    "Too much rainfall",
+    "Cold weather",
+    "Strong sunlight"
+   ],
+   "correct": "Habitat loss",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "A farmer moves from western Luzon (Type I) to Eastern Samar (Type II). How should he adjust his planting plan?",
+   "options": [
+    "Expect no dry season; heavy rain late in the year",
+    "Expect six dry months, just like in western Luzon before",
+    "Expect snow during December and January",
+    "Expect no rain at all for most of the year"
+   ],
+   "correct": "Expect no dry season; heavy rain late in the year",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q19",
+   "text": "A mountain has lowland forest at the base, mossy forest higher up, and grassland near the top. What BEST explains this pattern?",
+   "options": [
+    "Conditions change with elevation",
+    "The soil gets saltier closer to the summit",
+    "The Sun is nearer to the top of the mountain",
+    "People planted each forest type on purpose"
+   ],
+   "correct": "Conditions change with elevation",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q20",
+   "text": "Two plans aim to save the Philippine Eagle: A protects large forest areas; B breeds a few eagles in a city zoo. Which is MORE effective long-term?",
+   "options": [
+    "Plan A — eagles need large wild forests",
+    "Plan B — zoos alone can replace the forests completely",
+    "Plan B — eagles prefer to live in busy cities",
+    "Plan A — because forests make eagles grow faster"
+   ],
+   "correct": "Plan A — eagles need large wild forests",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "r3-quiz2-01",
+   "text": "The outermost solid layer of Earth is the",
+   "options": [
+    "crust",
+    "mantle",
+    "outer core",
+    "inner core"
+   ],
+   "correct": "crust",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-02",
+   "text": "The rigid outer shell made of the crust and upper mantle is the",
+   "options": [
+    "lithosphere",
+    "asthenosphere",
+    "hydrosphere",
+    "atmosphere"
+   ],
+   "correct": "lithosphere",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-03",
+   "text": "Tectonic plates move because of",
+   "options": [
+    "convection in the mantle",
+    "winds blowing over the oceans",
+    "the Moon pulling on the crust",
+    "rain eroding the mountains"
+   ],
+   "correct": "convection in the mantle",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-04",
+   "text": "The soft, flowing layer of the upper mantle on which plates move is the",
+   "options": [
+    "asthenosphere",
+    "lithosphere",
+    "crust and mantle",
+    "inner core"
+   ],
+   "correct": "asthenosphere",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-05",
+   "text": "When an oceanic plate sinks below another plate, it forms a",
+   "options": [
+    "trench and a line of volcanoes",
+    "wide valley with no volcanoes",
+    "flat plain with no earthquakes",
+    "chain of coral islands only"
+   ],
+   "correct": "trench and a line of volcanoes",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-06",
+   "text": "The Philippines lies between the Philippine Sea Plate and the",
+   "options": [
+    "Eurasian (Sunda) Plate",
+    "Pacific Antarctic Plate",
+    "North American Plate",
+    "African Plate"
+   ],
+   "correct": "Eurasian (Sunda) Plate",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-07",
+   "text": "The narrow zone of crust between the two main plates in the Philippines is the",
+   "options": [
+    "Philippine Mobile Belt",
+    "Mid-Atlantic Ridge",
+    "Ring of Ice Belt",
+    "Great Rift Valley"
+   ],
+   "correct": "Philippine Mobile Belt",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-08",
+   "text": "A map shows a deep trench east of Samar and volcanoes west of it. What process is happening?",
+   "options": [
+    "Subduction of an oceanic plate",
+    "Two plates pulling apart from each other",
+    "A hot spot under the island",
+    "Wind erosion of the coast"
+   ],
+   "correct": "Subduction of an oceanic plate",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-09",
+   "text": "Why does the Philippines have many earthquakes and volcanoes?",
+   "options": [
+    "It lies where active plates meet",
+    "It is far from any plate boundary",
+    "It has the thickest crust on Earth",
+    "Its many rivers make the ground shake"
+   ],
+   "correct": "It lies where active plates meet",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-10",
+   "text": "A family wants to build a house. Which step best uses knowledge of Philippine geology?",
+   "options": [
+    "Check the site on a hazard map for faults",
+    "Choose the lot with the best view only",
+    "Build near the river for easy water",
+    "Pick the cheapest lot without checking"
+   ],
+   "correct": "Check the site on a hazard map for faults",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-11",
+   "text": "The northeast monsoon in the Philippines is called",
+   "options": [
+    "Amihan",
+    "Habagat",
+    "Bagyo",
+    "Ipo-ipo"
+   ],
+   "correct": "Amihan",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-12",
+   "text": "The southwest monsoon that brings heavy rain is called",
+   "options": [
+    "Habagat",
+    "Amihan",
+    "Buhawi",
+    "Daluyong"
+   ],
+   "correct": "Habagat",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-13",
+   "text": "The Philippines gets many typhoons because it lies in the",
+   "options": [
+    "typhoon belt of the Pacific",
+    "middle of a large dry desert",
+    "polar region near the Arctic",
+    "center of a large continent"
+   ],
+   "correct": "typhoon belt of the Pacific",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-14",
+   "text": "A rain shadow forms on the side of a mountain that",
+   "options": [
+    "faces away from the moist wind",
+    "faces the moist wind from the ocean",
+    "is covered by the thickest forest",
+    "has the highest peak of the range"
+   ],
+   "correct": "faces away from the moist wind",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-15",
+   "text": "PAGASA classifies Philippine climate into how many types (Modified Coronas)?",
+   "options": [
+    "Four",
+    "Two",
+    "Three",
+    "Six"
+   ],
+   "correct": "Four",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-16",
+   "text": "The Philippines has a tropical maritime climate, which means it is",
+   "options": [
+    "warm and humid, with wet and dry seasons",
+    "cold, with snow falling every December",
+    "dry, with almost no rain all year",
+    "cool, with four seasons like Japan"
+   ],
+   "correct": "warm and humid, with wet and dry seasons",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-17",
+   "text": "A species found naturally in only one place is called",
+   "options": [
+    "endemic",
+    "invasive",
+    "extinct",
+    "migratory"
+   ],
+   "correct": "endemic",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-18",
+   "text": "A map shows heavy rain on the eastern coast from November to April. Which wind brings it?",
+   "options": [
+    "The Amihan from the northeast",
+    "The Habagat from the southwest",
+    "Sea breezes from the west only",
+    "Polar winds from the south"
+   ],
+   "correct": "The Amihan from the northeast",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-19",
+   "text": "Why does Mindanao have fewer typhoons than Luzon?",
+   "options": [
+    "It lies south of the main typhoon track",
+    "It has many more mountains than Luzon",
+    "It is much closer to the Arctic region",
+    "It has no coastline or seas at all"
+   ],
+   "correct": "It lies south of the main typhoon track",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz2-20",
+   "text": "Which plan best protects an endemic species in a Philippine forest?",
+   "options": [
+    "Protect its habitat and stop logging",
+    "Move all the animals into a city zoo",
+    "Cut part of the forest for a new road",
+    "Hunt its predators until they disappear"
+   ],
+   "correct": "Protect its habitat and stop logging",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

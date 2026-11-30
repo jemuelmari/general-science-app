@@ -1,6 +1,12 @@
 /* ============================================================
    quiz-engine.js — Quiz / ST / TE engine
-   Version: 2.3.0
+   Version: 2.4.0
+   Changelog v2.4.0 (Remediation):
+     - A retake is a PARALLEL FORM from the pool (same items per competency and
+       LOTS/HOTS; new questions on the competencies the learner missed).
+     - Retakes are saved apart (Store.saveRetake); the first attempt stays for
+       Item Analysis. Pass/lock use the grade score (CONFIG.RETAKE_SCORE_RULE).
+     - Pools: the first attempt uses defaultIds; keyRev is the whole bank.
    Changelog v2.3.0:
      - FIX: Term Exam score was never found (saved as scores.te.te) → a student
        who already passed the TE could take it again. Now read correctly.
@@ -82,6 +88,19 @@ const QuizEngine = (() => {
       allowRetake: config.allowRetake === true
     };
 
+    // v2.4.0: banks can be POOLS (original form + retake questions). The first attempt
+    // uses the original form (defaultIds); a retake builds a parallel form from the pool.
+    ctx.pool = Array.isArray(config.pool) && config.pool.length ? config.pool : config.questions;
+    if (!config.pool && Array.isArray(config.defaultIds) && config.defaultIds.length &&
+        config.questions.length > (Number(config.items) || config.defaultIds.length)) {
+      const byId = {};
+      config.questions.forEach(q => { byId[String(q.id)] = q; });
+      ctx.questions = config.defaultIds.map(id => byId[String(id)]).filter(Boolean);
+    }
+    ctx.keyRev = _keyFingerprint(ctx.pool);   // same as the published bank (server key check)
+    ctx.retake = null;
+    await _ensureScript('Retake', 'retake.js?v=1.0.0');
+
     // Another device may already hold a score / lock for this assessment: pull first
     // (max 4s, silent when offline), THEN apply any teacher unlock on top of it.
     try {
@@ -100,14 +119,15 @@ const QuizEngine = (() => {
 
     const scores = Store.getScores(ctx.lrn);
     const prev = _getPrevScore(scores, ctx.term, ctx.type, ctx.id);
+    const eff = _effective(prev);
 
-    if (prev && prev.score !== undefined && prev.percent >= ctx.passScore) {
-      renderPassedReview(prev);
+    if (eff && eff.score !== undefined && eff.percent >= ctx.passScore) {
+      renderPassedReview(eff);
       return;
     }
 
-    if (prev && prev.percent !== undefined && prev.percent < ctx.passScore) {
-      renderRetryScreen(prev);
+    if (prev && prev.percent !== undefined && eff.percent < ctx.passScore) {
+      renderRetryScreen(eff);
       return;
     }
 
@@ -159,6 +179,54 @@ const QuizEngine = (() => {
     } catch (e) {
       console.warn('[QuizEngine] Redeemed-code check failed:', e.message);
     }
+  }
+
+  /* ---------- v2.4.0: retakes ---------- */
+  function _ensureScript(globalName, file) {
+    if (typeof window[globalName] !== 'undefined') return Promise.resolve(true);
+    return new Promise(function (resolve) {
+      try {
+        var me = document.querySelector('script[src*="quiz-engine.js"]');
+        if (!me) { resolve(false); return; }
+        var el = document.createElement('script');
+        el.src = me.src.replace(/quiz-engine\.js(\?.*)?$/, file);
+        el.onload = function () { resolve(true); };
+        el.onerror = function () { resolve(false); };
+        document.head.appendChild(el);
+      } catch (e) { resolve(false); }
+    });
+  }
+  function _retakeRec() {
+    return (typeof Store.getRetake === 'function') ? Store.getRetake(ctx.lrn, ctx.term, ctx.id) : null;
+  }
+  function _effective(first) {
+    if (!first || typeof Retake === 'undefined') return first;
+    return Retake.effective(first, _retakeRec());
+  }
+  // [{id, comp, ok}] of one attempt
+  function _results(att) {
+    return ((att && att.itemResults) || []).map(function (r) {
+      return { id: String(r.questionId), comp: r.competency, ok: !!r.correct };
+    }).filter(function (r) { return r.id && r.id !== 'null'; });
+  }
+
+  /** Prepare a parallel retake form (same TOS, fresh questions where the learner is weak). */
+  function prepareRetake() {
+    const first = _getPrevScore(Store.getScores(ctx.lrn), ctx.term, ctx.type, ctx.id);
+    let rr = _retakeRec();
+    if (Retake.left(rr) <= 0) {
+      // the teacher unlocked it again after the last allowed retake: one extra
+      rr = Store.saveRetake(ctx.lrn, ctx.term, ctx.id, { extraAllowed: (Number(rr && rr.extraAllowed) || 0) + 1 });
+    }
+    const plan = Retake.planRetake({
+      pool: ctx.pool, baseIds: ctx.questions.map(function (q) { return String(q.id); }),
+      first: first, rr: rr, lrn: ctx.lrn, testKey: ctx.term + '-' + ctx.id, resultsOf: _results
+    });
+    const byId = {};
+    ctx.pool.forEach(function (q) { byId[String(q.id)] = q; });
+    ctx.retake = { n: plan.n, weak: plan.weak, ids: plan.ids, formCode: plan.formCode, fresh: plan.fresh,
+      questions: plan.ids.map(function (id) { return byId[id]; }).filter(Boolean) };
+    return ctx.retake;
   }
 
   /* ---------- v2.2.0 helpers ---------- */
@@ -229,8 +297,9 @@ const QuizEngine = (() => {
         <div style="text-align:center;padding:20px 0;">
           <div style="font-size:3rem;">📝</div>
           <h2 style="color:var(--color-primary-dark);margin:12px 0;">${ctx.title}</h2>
-          <p class="text-muted">${ctx.questions.length} items · ${mins} minutes · Set ${ctx.setLetter}</p>
+          <p class="text-muted">${ctx.retake ? ctx.retake.questions.length : ctx.questions.length} items · ${mins} minutes · ${ctx.retake ? '<strong>Retake ' + ctx.retake.n + '</strong>' : 'Set ' + ctx.setLetter}</p>
         </div>
+        ${ctx.retake ? `<div class="alert alert-warning" style="text-align:left;"><strong>🔁 Retake ${ctx.retake.n}</strong><p style="margin-top:6px;font-size:0.88rem;">Same number of items per competency as the original test. ${ctx.retake.fresh} question(s) are new, focused on the competencies you missed.</p></div>` : ''}
         <div class="alert alert-info">
           <strong>📋 Instructions</strong>
           <ul style="margin:8px 0 0 20px;font-size:0.9rem;">
@@ -333,6 +402,9 @@ const QuizEngine = (() => {
     const container = document.getElementById('quiz-root');
     if (!container) return;
     const percent = prev.percent || 0;
+    const rr = _retakeRec();
+    const used = typeof Retake !== 'undefined' ? Retake.attempts(rr).length : 0;
+    const mx = typeof Retake !== 'undefined' ? Retake.maxRetakes() : 2;
 
     container.innerHTML = `
       <div class="card" style="max-width:640px;margin:0 auto;">
@@ -341,11 +413,12 @@ const QuizEngine = (() => {
           <div style="font-size:3rem;">📖</div>
           <h2 style="color:var(--color-primary-dark);margin:12px 0;">Previous Attempt</h2>
           <p class="text-muted">Your previous score: <strong>${percent}%</strong> (${prev.score}/${prev.total})</p>
-          <p class="text-muted text-small">Passing score: ${ctx.passScore}%</p>
+          <p class="text-muted text-small">Passing score: ${ctx.passScore}% · Retakes used: ${used} of ${mx}${used >= mx ? ' (extra retake allowed by your teacher)' : ''}</p>
+          ${prev.retakes && prev.retakes.length ? `<p class="text-muted text-small">First attempt ${prev.firstPercent}% · ${prev.retakes.map(r => 'Retake ' + r.n + ': ' + r.percent + '%').join(' · ')}</p>` : ''}
         </div>
         <div class="alert alert-warning" style="text-align:left;">
           <strong>📖 Below passing score</strong>
-          <p style="margin-top:6px;font-size:0.88rem;">Please review your previous attempt below, then try again when ready.</p>
+          <p style="margin-top:6px;font-size:0.88rem;">Do the <a href="../../remediation.html?term=${ctx.term}&id=${ctx.id}" style="font-weight:700;">📚 Remediation Practice</a> first. Your retake has the same number of items per competency, with new questions on the competencies you missed.</p>
         </div>
         <div style="display:flex;gap:12px;margin-top:20px;">
           <button id="quiz-retry" class="btn btn-primary" style="flex:1;">🔄 Retake Now</button>
@@ -353,7 +426,10 @@ const QuizEngine = (() => {
         </div>
       </div>
     `;
-    document.getElementById('quiz-retry').addEventListener('click', () => renderIntro());
+    document.getElementById('quiz-retry').addEventListener('click', () => {
+      if (typeof Retake !== 'undefined' && typeof Store.saveRetake === 'function') prepareRetake();
+      renderIntro();
+    });
   }
 
   async function startQuiz() {
@@ -362,7 +438,9 @@ const QuizEngine = (() => {
     try {
       if (ok && typeof Randomize !== 'undefined' && Randomize.generateSet) {
         const assessmentId = ctx.term + '-' + ctx.id;
-        shuffledSet = Randomize.generateSet({ questions: ctx.questions }, assessmentId, ctx.setLetter);
+        shuffledSet = ctx.retake
+          ? Randomize.generateSet({ questions: ctx.retake.questions }, assessmentId + '-R' + ctx.retake.n + '-' + ctx.lrn, 'A')
+          : Randomize.generateSet({ questions: ctx.questions }, assessmentId, ctx.setLetter);
       }
     } catch (e) {
       console.warn('[QuizEngine] Randomize failed:', e.message);
@@ -430,7 +508,7 @@ const QuizEngine = (() => {
   }
 
   /* ---------- v2.3.0: attempt state that survives reloads ---------- */
-  function _stateKey() { return 'gsa_v1_attempt_' + ctx.lrn + '_' + ctx.term + '_' + ctx.id; }
+  function _stateKey() { return 'gsa_v1_attempt_' + ctx.lrn + '_' + ctx.term + '_' + ctx.id + (ctx.retake ? '_R' + ctx.retake.n : ''); }
   function _loadAttemptState() {
     try {
       const raw = localStorage.getItem(_stateKey());
@@ -617,24 +695,42 @@ const QuizEngine = (() => {
 
     const payload = {
       score: scoreResult.correct, total: scoreResult.total, percent: scorePercent, passed,
-      timeUsed, itemResults: scoreResult.itemResults, set: ctx.setLetter, timestamp, keyRev: ctx.keyRev
+      timeUsed, itemResults: scoreResult.itemResults, set: ctx.retake ? 'R' + ctx.retake.n : ctx.setLetter, timestamp, keyRev: ctx.keyRev
     };
 
-    Store.saveScore(ctx.lrn, ctx.term, ctx.type, ctx.id, payload);
-    console.log('[QuizEngine] Score saved:', ctx.term, ctx.id, '=', scorePercent + '%', passed ? '(PASS)' : '(FAIL)');
+    let gradePassed = passed;
+    if (ctx.retake) {
+      // A retake never replaces the first attempt: it is kept with the retakes
+      const att = Object.assign({}, payload, {
+        n: ctx.retake.n, retake: ctx.retake.n, formIds: ctx.retake.ids, formCode: ctx.retake.formCode,
+        weak: ctx.retake.weak, source: 'online',
+        itemResults: payload.itemResults.map(function (r) {
+          return { questionId: r.questionId, given: r.given, expected: r.expected, correct: r.correct, competency: r.competency };
+        })
+      });
+      Store.saveRetake(ctx.lrn, ctx.term, ctx.id, { attempt: att });
+      const eff = _effective(_getPrevScore(Store.getScores(ctx.lrn), ctx.term, ctx.type, ctx.id));
+      gradePassed = !!(eff && eff.percent >= ctx.passScore);
+      payload.grade = eff;
+      console.log('[QuizEngine] Retake', ctx.retake.n, 'saved:', scorePercent + '%', '→ grade', eff && eff.percent);
+    } else {
+      Store.saveScore(ctx.lrn, ctx.term, ctx.type, ctx.id, payload);
+      console.log('[QuizEngine] Score saved:', ctx.term, ctx.id, '=', scorePercent + '%', passed ? '(PASS)' : '(FAIL)');
+    }
 
     try {
       if (typeof SyncAuto !== 'undefined' && SyncAuto.enqueue) {
         SyncAuto.enqueue(ctx.lrn, ctx.term, ctx.id, {
           score: payload.score, total: payload.total,
-          itemResults: payload.itemResults, set: payload.set, timestamp: payload.timestamp, keyRev: payload.keyRev
+          itemResults: payload.itemResults, set: payload.set, timestamp: payload.timestamp, keyRev: payload.keyRev,
+          retake: ctx.retake ? ctx.retake.n : undefined
         });
       }
     } catch (e) {
       console.warn('[QuizEngine] Auto-enqueue failed:', e.message);
     }
 
-    if (!passed || forceLock) {
+    if (!gradePassed || forceLock) {
       const lockKey = `${ctx.term}_${ctx.id}`;
       const reason = forceLock ? 'tab-switch' : 'failed';
       Store.lockAssessment(ctx.lrn, lockKey, reason, scorePercent);
@@ -688,10 +784,15 @@ const QuizEngine = (() => {
           <div><div style="font-size:2rem;font-weight:800;color:${result.passed ? 'var(--color-success)' : 'var(--color-warning)'};">${result.percent}%</div><div class="text-small text-muted">Score</div></div>
           <div><div style="font-size:2rem;font-weight:800;color:var(--color-text-muted);">${APP.formatTime(result.timeUsed)}</div><div class="text-small text-muted">Time Used</div></div>
         </div>
-        ${!result.passed ? `
+        ${result.grade ? `
+          <div class="alert alert-info" style="text-align:left;margin-top:16px;">
+            <strong>🔁 Retake ${ctx.retake.n} saved</strong>
+            <p style="margin-top:6px;font-size:0.9rem;">First attempt: ${result.grade.firstPercent}% · This retake: ${result.percent}% · <strong>Score for your grade: ${result.grade.percent}%</strong> (${result.grade.gradeRule === 'average' ? 'average of your first attempt and your best retake, never lower than the first' : result.grade.gradeRule === 'highest' ? 'your best attempt' : 'your latest attempt'}).</p>
+          </div>` : ''}
+        ${(result.grade ? result.grade.percent < ctx.passScore : !result.passed) ? `
           <div class="alert alert-warning" style="text-align:left;margin-top:16px;">
             <strong>📖 Below passing score</strong>
-            <p style="margin-top:6px;font-size:0.9rem;">You need ${ctx.passScore}% to pass. Please review the lesson and ask your teacher to unlock this assessment for a retake.</p>
+            <p style="margin-top:6px;font-size:0.9rem;">You need ${ctx.passScore}% to pass. Do the <a href="../../remediation.html?term=${ctx.term}&id=${ctx.id}" style="font-weight:700;">📚 Remediation Practice</a> on the competencies you missed, then ask your teacher for a retake code.</p>
           </div>
         ` : `
           <div class="alert alert-success" style="text-align:left;margin-top:16px;">

@@ -52,7 +52,7 @@
   function users(section) {
     return CLOUD.filter((u) => !section || u.section === section);
   }
-  const recOf = (u, term, id) => TeacherCloud.getRecord((u.progress && u.progress.scores) || {}, term, id);
+  const recOf = (u, term, id) => TeacherCloud.getGradeRecord((u.progress && u.progress.scores) || {}, term, id);
   const numScore = (r) => (r && r.score !== null && r.score !== undefined && r.score !== '' && isFinite(Number(r.score))) ? Number(r.score) : null;
   const sexOf = (u) => /^m/i.test(String(u.sex || '').trim()) ? 'M' : /^f/i.test(String(u.sex || '').trim()) ? 'F' : '';
   const ecrName = (u) => {

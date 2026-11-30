@@ -1,404 +1,857 @@
 {
-  "title": "Summative Test 1 — Chemical Reactions & Safety",
-  "coverage": "Weeks 1–4",
-  "competencies": [
-    "GENSCI-11-T2-W1-C1",
-    "GENSCI-11-T2-W2-C1",
-    "GENSCI-11-T2-W3-C1",
-    "GENSCI-11-T2-W4-C1"
-  ],
-  "items": 30,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "Substances present at the START of a chemical reaction are called…",
-      "options": [
-        "Reactants",
-        "Products",
-        "Catalysts",
-        "Precipitates"
-      ],
-      "correct": "Reactants",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q2",
-      "text": "What are the products when an acid reacts with a carbonate?",
-      "options": [
-        "A salt, water and carbon dioxide",
-        "A salt and hydrogen gas only",
-        "Oxygen and water vapor only",
-        "Carbon monoxide and black soot only"
-      ],
-      "correct": "A salt, water and carbon dioxide",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q3",
-      "text": "Which observation is the STRONGEST evidence of a chemical change?",
-      "options": [
-        "A new gas forms when two substances mix",
-        "A solid melts when it is heated slowly",
-        "A liquid takes the shape of its new container",
-        "A sugar cube breaks into smaller grains"
-      ],
-      "correct": "A new gas forms when two substances mix",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "Why does iron rust faster near the sea?",
-      "options": [
-        "Salt and moisture speed up its reaction with oxygen",
-        "Sea breezes are cold and freeze the iron's outer surface",
-        "Sunlight at the beach melts the protective paint",
-        "Sea air has no oxygen, so iron reacts with salt"
-      ],
-      "correct": "Salt and moisture speed up its reaction with oxygen",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "Which is an example of DECOMPOSITION?",
-      "options": [
-        "Hydrogen peroxide breaking into water and oxygen",
-        "LPG burning with oxygen in a kitchen stove",
-        "Vinegar reacting with baking soda in a cup",
-        "Zinc reacting with an acid to release hydrogen gas"
-      ],
-      "correct": "Hydrogen peroxide breaking into water and oxygen",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "Why is carbon monoxide called a silent killer?",
-      "options": [
-        "It has no color or smell but blocks oxygen in blood",
-        "It makes a loud noise that damages the ear",
-        "It smells sweet, so people breathe in more",
-        "It only affects people who are already asleep in bed at night"
-      ],
-      "correct": "It has no color or smell but blocks oxygen in blood",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q7",
-      "text": "Puto made with old, damp baking powder comes out flat. Which explanation applies reaction knowledge correctly?",
-      "options": [
-        "The acid and bicarbonate already reacted, so little CO₂ was left",
-        "The damp powder turned into heavy salt that pressed the batter flat",
-        "Moisture made the powder release too much hydrogen gas",
-        "Old baking powder only reacts in very cold water"
-      ],
-      "correct": "The acid and bicarbonate already reacted, so little CO₂ was left",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q8",
-      "text": "A student needs to identify a gas from a reaction. A lit splint makes a squeaky pop. Which reaction most likely produced it?",
-      "options": [
-        "Acid reacting with a metal",
-        "Acid reacting with a carbonate",
-        "Complete combustion of LPG",
-        "Decomposition of limestone"
-      ],
-      "correct": "Acid reacting with a metal",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q9",
-      "text": "What does the law of conservation of mass state?",
-      "options": [
-        "Atoms are rearranged, not created or destroyed",
-        "Products always weigh more than the reactants",
-        "Mass disappears whenever a gas is produced",
-        "Only solids keep their mass in reactions"
-      ],
-      "correct": "Atoms are rearranged, not created or destroyed",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q10",
-      "text": "How many hydrogen atoms are in 3H₂O?",
-      "options": [
-        "6",
-        "3",
-        "2",
-        "5"
-      ],
-      "correct": "6",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q11",
-      "text": "Which equation represents cellular respiration?",
-      "options": [
-        "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy",
-        "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂",
-        "2H₂ + O₂ → 2H₂O + light energy",
-        "CH₄ + 2O₂ → CO₂ + 2H₂O + heat energy"
-      ],
-      "correct": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "Where does photosynthesis take place?",
-      "options": [
-        "Chloroplasts",
-        "Mitochondria",
-        "Ribosomes",
-        "Vacuoles"
-      ],
-      "correct": "Chloroplasts",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q13",
-      "text": "Which is ANABOLISM?",
-      "options": [
-        "Joining amino acids to build muscle proteins",
-        "Breaking down glucose to release usable energy",
-        "Digesting rice starch into simple sugars",
-        "Breaking fat into smaller fatty acids"
-      ],
-      "correct": "Joining amino acids to build muscle proteins",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "Why do enzymes matter in body cells?",
-      "options": [
-        "They speed up reactions at body temperature",
-        "They provide all the energy for every reaction",
-        "They are used up after each reaction",
-        "They slow reactions so cells stay safe"
-      ],
-      "correct": "They speed up reactions at body temperature",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "Which coefficients balance __Fe + __O₂ → __Fe₂O₃?",
-      "options": [
-        "4, 3, 2",
-        "2, 3, 1",
-        "1, 1, 1",
-        "3, 2, 2"
-      ],
-      "correct": "4, 3, 2",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q16",
-      "text": "A runner breathes faster and deeper during a race. Which reasoning BEST uses the respiration equation?",
-      "options": [
-        "More glucose is broken down, needing more O₂ and releasing more CO₂",
-        "More glucose is made, so the lungs release extra oxygen into the air",
-        "Less ATP is needed, so the lungs work harder to cool the body",
-        "Photosynthesis in the muscles needs more carbon dioxide to work"
-      ],
-      "correct": "More glucose is broken down, needing more O₂ and releasing more CO₂",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q17",
-      "text": "Which property shows that seawater is a solution, not a suspension?",
-      "options": [
-        "Its particles do not settle or filter out",
-        "It is blue when seen from far away",
-        "It has many fish and seaweed living in it",
-        "It moves in waves along the shoreline"
-      ],
-      "correct": "Its particles do not settle or filter out",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "Air is a solution. Which is its solvent?",
-      "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Carbon dioxide",
-        "Water vapor"
-      ],
-      "correct": "Nitrogen",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q19",
-      "text": "What happens to the solubility of most solids as water gets hotter?",
-      "options": [
-        "It increases",
-        "It decreases",
-        "It stays the same",
-        "It drops to zero"
-      ],
-      "correct": "It increases",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q20",
-      "text": "Which is a DILUTE solution?",
-      "options": [
-        "A spoon of sugar in a large pitcher of water",
-        "A cup of sugar in a small glass of water",
-        "Thick brine used to preserve dried fish (tuyo)",
-        "Syrup made by boiling sugar until thick"
-      ],
-      "correct": "A spoon of sugar in a large pitcher of water",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q21",
-      "text": "What causes saltwater intrusion in coastal wells?",
-      "options": [
-        "Over-pumping lets seawater seep into fresh groundwater",
-        "Rainwater carries dissolved salt down from the rain clouds",
-        "Fish release extra salt into the underground water",
-        "Sunlight turns the fresh water into salty water"
-      ],
-      "correct": "Over-pumping lets seawater seep into fresh groundwater",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q22",
-      "text": "A 2-liter (2,000 mL) bottle of juice drink contains 10% real juice. How much real juice is in it?",
-      "options": [
-        "200 mL",
-        "20 mL",
-        "100 mL",
-        "1,800 mL"
-      ],
-      "correct": "200 mL",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q23",
-      "text": "In a salt-and-plant experiment, the 0% salt seedlings grew 10 cm, the 1% grew 6 cm and the 3% grew 1 cm. What is the BEST conclusion?",
-      "options": [
-        "More salt reduced plant growth",
-        "Salt had no effect on plant growth",
-        "More salt helped the plants grow taller",
-        "The 0% group had the most salt stress"
-      ],
-      "correct": "More salt reduced plant growth",
-      "competency": "GENSCI-11-T2-W3-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q24",
-      "text": "What does the GHS corrosion pictogram warn about?",
-      "options": [
-        "Burns to skin and eyes; damages metal",
-        "Fire risk near heat and open flames",
-        "Harm to fish and other aquatic life",
-        "Gas stored in tanks under very high pressure"
-      ],
-      "correct": "Burns to skin and eyes; damages metal",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q25",
-      "text": "Why must bleach and ammonia cleaners never be mixed?",
-      "options": [
-        "They react and release toxic chloramine gas",
-        "They cancel out and stop cleaning entirely",
-        "They form a solid that clogs the drain pipes",
-        "They turn into water and lose all their smell"
-      ],
-      "correct": "They react and release toxic chloramine gas",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q26",
-      "text": "What is the safest way to smell a chemical in the lab?",
-      "options": [
-        "Waft the vapor gently toward your nose",
-        "Put your nose right over the opening",
-        "Pour some on your hand and sniff it closely",
-        "Taste a small drop with your tongue"
-      ],
-      "correct": "Waft the vapor gently toward your nose",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q27",
-      "text": "Why do phosphate detergents cause fish kills in creeks?",
-      "options": [
-        "They feed algae; decay then uses up oxygen",
-        "They poison fish directly within minutes",
-        "They make the creek water too hot for fish",
-        "They block sunlight with a layer of soap"
-      ],
-      "correct": "They feed algae; decay then uses up oxygen",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q28",
-      "text": "A cleaner splashes into your eye. What should you do FIRST?",
-      "options": [
-        "Rinse with clean running water for 15–20 minutes",
-        "Rub the eye gently to remove the cleaner quickly",
-        "Wait to see if the stinging stops after an hour",
-        "Put a few drops of vinegar in the eye to neutralize"
-      ],
-      "correct": "Rinse with clean running water for 15–20 minutes",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q29",
-      "text": "Two plans aim to protect a coastal rice area from salty wells. Plan A limits pumping and plants mangroves; Plan B digs deeper wells. Which is BETTER?",
-      "options": [
-        "Plan A — it reduces the cause of intrusion",
-        "Plan B — deeper wells always reach fresh water",
-        "Plan B — it is faster and has no side effects",
-        "Plan A — because mangroves make the soil salty"
-      ],
-      "correct": "Plan A — it reduces the cause of intrusion",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q30",
-      "text": "Your class must create a table on wastewater effects for your barangay. Which set of columns is MOST useful?",
-      "options": [
-        "Source, effect on ecosystem, way to minimize it",
-        "Color, smell, price and brand of each product",
-        "Name of owner, address and phone number",
-        "Date, weather and the number of students present"
-      ],
-      "correct": "Source, effect on ecosystem, way to minimize it",
-      "competency": "GENSCI-11-T2-W4-C1",
-      "bloomLevel": "Creating"
-    }
-  ]
+ "title": "Summative Test 1 — Chemical Reactions & Safety",
+ "coverage": "Weeks 1–4",
+ "competencies": [
+  "GENSCI-11-T2-W1-C1",
+  "GENSCI-11-T2-W2-C1",
+  "GENSCI-11-T2-W3-C1",
+  "GENSCI-11-T2-W4-C1"
+ ],
+ "items": 30,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Substances present at the START of a chemical reaction are called…",
+   "options": [
+    "Reactants",
+    "Products",
+    "Catalysts",
+    "Precipitates"
+   ],
+   "correct": "Reactants",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q2",
+   "text": "What are the products when an acid reacts with a carbonate?",
+   "options": [
+    "A salt, water and carbon dioxide",
+    "A salt and hydrogen gas only",
+    "Oxygen and water vapor only",
+    "Carbon monoxide and black soot only"
+   ],
+   "correct": "A salt, water and carbon dioxide",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q3",
+   "text": "Which observation is the STRONGEST evidence of a chemical change?",
+   "options": [
+    "A new gas forms when two substances mix",
+    "A solid melts when it is heated slowly",
+    "A liquid takes the shape of its new container",
+    "A sugar cube breaks into smaller grains"
+   ],
+   "correct": "A new gas forms when two substances mix",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "Why does iron rust faster near the sea?",
+   "options": [
+    "Salt and moisture speed up its reaction with oxygen",
+    "Sea breezes are cold and freeze the iron's outer surface",
+    "Sunlight at the beach melts the protective paint",
+    "Sea air has no oxygen, so iron reacts with salt"
+   ],
+   "correct": "Salt and moisture speed up its reaction with oxygen",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "Which is an example of DECOMPOSITION?",
+   "options": [
+    "Hydrogen peroxide breaking into water and oxygen",
+    "LPG burning with oxygen in a kitchen stove",
+    "Vinegar reacting with baking soda in a cup",
+    "Zinc reacting with an acid to release hydrogen gas"
+   ],
+   "correct": "Hydrogen peroxide breaking into water and oxygen",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "Why is carbon monoxide called a silent killer?",
+   "options": [
+    "It has no color or smell but blocks oxygen in blood",
+    "It makes a loud noise that damages the ear",
+    "It smells sweet, so people breathe in more",
+    "It only affects people who are already asleep in bed at night"
+   ],
+   "correct": "It has no color or smell but blocks oxygen in blood",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q7",
+   "text": "Puto made with old, damp baking powder comes out flat. Which explanation applies reaction knowledge correctly?",
+   "options": [
+    "The acid and bicarbonate already reacted, so little CO₂ was left",
+    "The damp powder turned into heavy salt that pressed the batter flat",
+    "Moisture made the powder release too much hydrogen gas",
+    "Old baking powder only reacts in very cold water"
+   ],
+   "correct": "The acid and bicarbonate already reacted, so little CO₂ was left",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q8",
+   "text": "A student needs to identify a gas from a reaction. A lit splint makes a squeaky pop. Which reaction most likely produced it?",
+   "options": [
+    "Acid reacting with a metal",
+    "Acid reacting with a carbonate",
+    "Complete combustion of LPG",
+    "Decomposition of limestone"
+   ],
+   "correct": "Acid reacting with a metal",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q9",
+   "text": "What does the law of conservation of mass state?",
+   "options": [
+    "Atoms are rearranged, not created or destroyed",
+    "Products always weigh more than the reactants",
+    "Mass disappears whenever a gas is produced",
+    "Only solids keep their mass in reactions"
+   ],
+   "correct": "Atoms are rearranged, not created or destroyed",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q10",
+   "text": "How many hydrogen atoms are in 3H₂O?",
+   "options": [
+    "6",
+    "3",
+    "2",
+    "5"
+   ],
+   "correct": "6",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q11",
+   "text": "Which equation represents cellular respiration?",
+   "options": [
+    "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy",
+    "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂",
+    "2H₂ + O₂ → 2H₂O + light energy",
+    "CH₄ + 2O₂ → CO₂ + 2H₂O + heat energy"
+   ],
+   "correct": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "Where does photosynthesis take place?",
+   "options": [
+    "Chloroplasts",
+    "Mitochondria",
+    "Ribosomes",
+    "Vacuoles"
+   ],
+   "correct": "Chloroplasts",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q13",
+   "text": "Which is ANABOLISM?",
+   "options": [
+    "Joining amino acids to build muscle proteins",
+    "Breaking down glucose to release usable energy",
+    "Digesting rice starch into simple sugars",
+    "Breaking fat into smaller fatty acids"
+   ],
+   "correct": "Joining amino acids to build muscle proteins",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "Why do enzymes matter in body cells?",
+   "options": [
+    "They speed up reactions at body temperature",
+    "They provide all the energy for every reaction",
+    "They are used up after each reaction",
+    "They slow reactions so cells stay safe"
+   ],
+   "correct": "They speed up reactions at body temperature",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "Which coefficients balance __Fe + __O₂ → __Fe₂O₃?",
+   "options": [
+    "4, 3, 2",
+    "2, 3, 1",
+    "1, 1, 1",
+    "3, 2, 2"
+   ],
+   "correct": "4, 3, 2",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q16",
+   "text": "A runner breathes faster and deeper during a race. Which reasoning BEST uses the respiration equation?",
+   "options": [
+    "More glucose is broken down, needing more O₂ and releasing more CO₂",
+    "More glucose is made, so the lungs release extra oxygen into the air",
+    "Less ATP is needed, so the lungs work harder to cool the body",
+    "Photosynthesis in the muscles needs more carbon dioxide to work"
+   ],
+   "correct": "More glucose is broken down, needing more O₂ and releasing more CO₂",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q17",
+   "text": "Which property shows that seawater is a solution, not a suspension?",
+   "options": [
+    "Its particles do not settle or filter out",
+    "It is blue when seen from far away",
+    "It has many fish and seaweed living in it",
+    "It moves in waves along the shoreline"
+   ],
+   "correct": "Its particles do not settle or filter out",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "Air is a solution. Which is its solvent?",
+   "options": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Water vapor"
+   ],
+   "correct": "Nitrogen",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q19",
+   "text": "What happens to the solubility of most solids as water gets hotter?",
+   "options": [
+    "It increases",
+    "It decreases",
+    "It stays the same",
+    "It drops to zero"
+   ],
+   "correct": "It increases",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q20",
+   "text": "Which is a DILUTE solution?",
+   "options": [
+    "A spoon of sugar in a large pitcher of water",
+    "A cup of sugar in a small glass of water",
+    "Thick brine used to preserve dried fish (tuyo)",
+    "Syrup made by boiling sugar until thick"
+   ],
+   "correct": "A spoon of sugar in a large pitcher of water",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q21",
+   "text": "What causes saltwater intrusion in coastal wells?",
+   "options": [
+    "Over-pumping lets seawater seep into fresh groundwater",
+    "Rainwater carries dissolved salt down from the rain clouds",
+    "Fish release extra salt into the underground water",
+    "Sunlight turns the fresh water into salty water"
+   ],
+   "correct": "Over-pumping lets seawater seep into fresh groundwater",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q22",
+   "text": "A 2-liter (2,000 mL) bottle of juice drink contains 10% real juice. How much real juice is in it?",
+   "options": [
+    "200 mL",
+    "20 mL",
+    "100 mL",
+    "1,800 mL"
+   ],
+   "correct": "200 mL",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q23",
+   "text": "In a salt-and-plant experiment, the 0% salt seedlings grew 10 cm, the 1% grew 6 cm and the 3% grew 1 cm. What is the BEST conclusion?",
+   "options": [
+    "More salt reduced plant growth",
+    "Salt had no effect on plant growth",
+    "More salt helped the plants grow taller",
+    "The 0% group had the most salt stress"
+   ],
+   "correct": "More salt reduced plant growth",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q24",
+   "text": "What does the GHS corrosion pictogram warn about?",
+   "options": [
+    "Burns to skin and eyes; damages metal",
+    "Fire risk near heat and open flames",
+    "Harm to fish and other aquatic life",
+    "Gas stored in tanks under very high pressure"
+   ],
+   "correct": "Burns to skin and eyes; damages metal",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q25",
+   "text": "Why must bleach and ammonia cleaners never be mixed?",
+   "options": [
+    "They react and release toxic chloramine gas",
+    "They cancel out and stop cleaning entirely",
+    "They form a solid that clogs the drain pipes",
+    "They turn into water and lose all their smell"
+   ],
+   "correct": "They react and release toxic chloramine gas",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q26",
+   "text": "What is the safest way to smell a chemical in the lab?",
+   "options": [
+    "Waft the vapor gently toward your nose",
+    "Put your nose right over the opening",
+    "Pour some on your hand and sniff it closely",
+    "Taste a small drop with your tongue"
+   ],
+   "correct": "Waft the vapor gently toward your nose",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q27",
+   "text": "Why do phosphate detergents cause fish kills in creeks?",
+   "options": [
+    "They feed algae; decay then uses up oxygen",
+    "They poison fish directly within minutes",
+    "They make the creek water too hot for fish",
+    "They block sunlight with a layer of soap"
+   ],
+   "correct": "They feed algae; decay then uses up oxygen",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q28",
+   "text": "A cleaner splashes into your eye. What should you do FIRST?",
+   "options": [
+    "Rinse with clean running water for 15–20 minutes",
+    "Rub the eye gently to remove the cleaner quickly",
+    "Wait to see if the stinging stops after an hour",
+    "Put a few drops of vinegar in the eye to neutralize"
+   ],
+   "correct": "Rinse with clean running water for 15–20 minutes",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q29",
+   "text": "Two plans aim to protect a coastal rice area from salty wells. Plan A limits pumping and plants mangroves; Plan B digs deeper wells. Which is BETTER?",
+   "options": [
+    "Plan A — it reduces the cause of intrusion",
+    "Plan B — deeper wells always reach fresh water",
+    "Plan B — it is faster and has no side effects",
+    "Plan A — because mangroves make the soil salty"
+   ],
+   "correct": "Plan A — it reduces the cause of intrusion",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q30",
+   "text": "Your class must create a table on wastewater effects for your barangay. Which set of columns is MOST useful?",
+   "options": [
+    "Source, effect on ecosystem, way to minimize it",
+    "Color, smell, price and brand of each product",
+    "Name of owner, address and phone number",
+    "Date, weather and the number of students present"
+   ],
+   "correct": "Source, effect on ecosystem, way to minimize it",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Creating"
+  },
+  {
+   "id": "r2-st1-01",
+   "text": "When an acid reacts with an active metal, the gas produced is",
+   "options": [
+    "hydrogen",
+    "carbon dioxide",
+    "nitrogen",
+    "oxygen"
+   ],
+   "correct": "hydrogen",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-02",
+   "text": "Combustion needs fuel, heat and",
+   "options": [
+    "oxygen",
+    "nitrogen",
+    "water",
+    "carbon dioxide"
+   ],
+   "correct": "oxygen",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-03",
+   "text": "A blue flame on an LPG stove shows",
+   "options": [
+    "complete combustion",
+    "incomplete combustion",
+    "decomposition",
+    "an acid reaction"
+   ],
+   "correct": "complete combustion",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-04",
+   "text": "A yellow, sooty flame on an LPG stove means",
+   "options": [
+    "incomplete combustion is happening",
+    "the fuel has turned into water",
+    "complete combustion is happening",
+    "the stove is using pure oxygen"
+   ],
+   "correct": "incomplete combustion is happening",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-05",
+   "text": "A family plans to use a charcoal stove inside a closed room. What is the best advice?",
+   "options": [
+    "Do not, because carbon monoxide can build up",
+    "Do it, because charcoal gives off only oxygen",
+    "Do it, because smoke kills mosquitoes",
+    "Do not, because charcoal makes the room cold"
+   ],
+   "correct": "Do not, because carbon monoxide can build up",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-06",
+   "text": "Zinc dropped into hydrochloric acid bubbles, but copper does not. What does this show?",
+   "options": [
+    "Zinc is more reactive with acid than copper",
+    "Copper is more reactive with acid than zinc",
+    "Both metals react the same with all acids",
+    "The acid works only on shiny metals"
+   ],
+   "correct": "Zinc is more reactive with acid than copper",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-07",
+   "text": "Which is the correct word equation for burning methane in air?",
+   "options": [
+    "methane + oxygen → carbon dioxide + water",
+    "methane → carbon + hydrogen gas",
+    "methane + water → oxygen + hydrogen",
+    "carbon dioxide + water → methane + oxygen"
+   ],
+   "correct": "methane + oxygen → carbon dioxide + water",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-08",
+   "text": "A neighbor wants to mix bleach and muriatic acid for a stronger cleaner. Which response is best?",
+   "options": [
+    "Warn them that the mix releases toxic chlorine gas",
+    "Tell them it makes a gentler cleaner for the tiles",
+    "Say it only changes the color of the liquid mix",
+    "Suggest heating the mix so that it works faster"
+   ],
+   "correct": "Warn them that the mix releases toxic chlorine gas",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-09",
+   "text": "The products of aerobic respiration are",
+   "options": [
+    "carbon dioxide, water and ATP",
+    "glucose and oxygen only",
+    "lactic acid and alcohol only",
+    "starch, fat and some protein"
+   ],
+   "correct": "carbon dioxide, water and ATP",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-10",
+   "text": "The green pigment that absorbs light for photosynthesis is",
+   "options": [
+    "chlorophyll",
+    "hemoglobin",
+    "carotene only",
+    "keratin"
+   ],
+   "correct": "chlorophyll",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-11",
+   "text": "The energy currency molecule made in cellular respiration is",
+   "options": [
+    "ATP",
+    "DNA",
+    "CO₂",
+    "RNA"
+   ],
+   "correct": "ATP",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-12",
+   "text": "Photosynthesis and respiration are described as opposite because",
+   "options": [
+    "one process uses what the other makes",
+    "both happen only at night in all living things",
+    "both produce oxygen gas for the atmosphere",
+    "neither process involves any change in energy"
+   ],
+   "correct": "one process uses what the other makes",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-13",
+   "text": "The sum of all chemical reactions in the body is",
+   "options": [
+    "metabolism",
+    "digestion",
+    "circulation",
+    "excretion"
+   ],
+   "correct": "metabolism",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-14",
+   "text": "Catabolism differs from anabolism because catabolism",
+   "options": [
+    "breaks large molecules into smaller ones",
+    "builds large molecules from smaller ones",
+    "happens only in plant cells",
+    "needs no enzymes to proceed"
+   ],
+   "correct": "breaks large molecules into smaller ones",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-15",
+   "text": "A student says, \"Plants do not respire because they photosynthesize.\" Which reply is correct?",
+   "options": [
+    "Plants do both; they respire all the time",
+    "Plants respire only when they are dying",
+    "Plants photosynthesize only at night",
+    "Plants use only fermentation for energy"
+   ],
+   "correct": "Plants do both; they respire all the time",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-16",
+   "text": "A runner feels muscle burn after a sprint. Which explains it?",
+   "options": [
+    "Anaerobic respiration made lactic acid",
+    "Photosynthesis made too much glucose",
+    "The muscles produced extra oxygen",
+    "The muscles turned water into alcohol"
+   ],
+   "correct": "Anaerobic respiration made lactic acid",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-17",
+   "text": "Sugar dissolves faster and more in hot tea because most solids",
+   "options": [
+    "dissolve better in hotter water",
+    "dissolve better in cold water",
+    "cannot dissolve in liquids",
+    "dissolve only when stirred"
+   ],
+   "correct": "dissolve better in hotter water",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-18",
+   "text": "Soft drinks go flat faster when warm because gases",
+   "options": [
+    "dissolve less in warm liquids",
+    "dissolve more in warm liquids",
+    "turn into solids when heated",
+    "cannot leave a closed bottle"
+   ],
+   "correct": "dissolve less in warm liquids",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-19",
+   "text": "Vinegar is about 5% acetic acid. This tells its",
+   "options": [
+    "concentration",
+    "temperature",
+    "density",
+    "boiling point"
+   ],
+   "correct": "concentration",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-20",
+   "text": "Seawater entering farm wells near the coast is called",
+   "options": [
+    "saltwater intrusion",
+    "thermal pollution",
+    "acid rain",
+    "eutrophication of wells"
+   ],
+   "correct": "saltwater intrusion",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-21",
+   "text": "Salty soil makes plants wilt because water moves out of root cells by",
+   "options": [
+    "osmosis",
+    "combustion",
+    "photosynthesis",
+    "condensation"
+   ],
+   "correct": "osmosis",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-22",
+   "text": "Farmers in a coastal barangay face saltwater intrusion. Which response is best?",
+   "options": [
+    "Plant salt-tolerant rice varieties",
+    "Add more salt to the fields",
+    "Use only seawater for irrigation",
+    "Burn the fields after each harvest"
+   ],
+   "correct": "Plant salt-tolerant rice varieties",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-23",
+   "text": "Patis and bagoong keep for a long time without spoiling. Which explains why?",
+   "options": [
+    "The high salt draws water out of microbes",
+    "The salt adds oxygen that kills the fish",
+    "The fish slowly turns into salt over time",
+    "Salt raises the temperature inside the jar"
+   ],
+   "correct": "The high salt draws water out of microbes",
+   "competency": "GENSCI-11-T2-W3-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-24",
+   "text": "Chemicals should be stored",
+   "options": [
+    "labeled and out of children's reach",
+    "in empty soft drink bottles for reuse",
+    "near the stove so they are easy to use",
+    "beside food inside the kitchen cabinet"
+   ],
+   "correct": "labeled and out of children's reach",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-25",
+   "text": "If a chemical splashes into the eyes, the first aid is to",
+   "options": [
+    "rinse with plenty of clean water",
+    "rub the eyes hard with a dry cloth",
+    "put a few drops of oil into the eyes",
+    "wait and see if it stops hurting"
+   ],
+   "correct": "rinse with plenty of clean water",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-26",
+   "text": "If someone inhales strong chemical fumes, the first step is to",
+   "options": [
+    "move them to fresh air",
+    "give them milk to drink",
+    "let them lie in the same room",
+    "spray water on the fumes"
+   ],
+   "correct": "move them to fresh air",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-27",
+   "text": "Untreated wastewater with too many nutrients harms rivers by causing",
+   "options": [
+    "algal blooms that use up oxygen",
+    "clean water with more fish",
+    "cooler water that fish prefer",
+    "the river to turn into salt"
+   ],
+   "correct": "algal blooms that use up oxygen",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-28",
+   "text": "Lead and mercury are examples of",
+   "options": [
+    "heavy metals",
+    "noble gases",
+    "organic fertilizers",
+    "food additives"
+   ],
+   "correct": "heavy metals",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-29",
+   "text": "A GHS skull and crossbones pictogram means the chemical is",
+   "options": [
+    "acutely toxic",
+    "flammable only",
+    "harmless to touch",
+    "good for the skin"
+   ],
+   "correct": "acutely toxic",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st1-30",
+   "text": "A student must dilute concentrated sulfuric acid. Which step is correct?",
+   "options": [
+    "Add the acid slowly to the water",
+    "Pour water quickly into the acid bottle",
+    "Mix them inside a sealed plastic bottle",
+    "Heat the acid first to make it thinner"
+   ],
+   "correct": "Add the acid slowly to the water",
+   "competency": "GENSCI-11-T2-W4-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20",
+  "q21",
+  "q22",
+  "q23",
+  "q24",
+  "q25",
+  "q26",
+  "q27",
+  "q28",
+  "q29",
+  "q30"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

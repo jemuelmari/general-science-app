@@ -1,404 +1,857 @@
 {
-  "title": "Summative Test 1 — Earth, Greenhouse & Philippine Geology",
-  "coverage": "Weeks 1–4",
-  "competencies": [
-    "GENSCI-11-T3-W1-C1",
-    "GENSCI-11-T3-W2-C1",
-    "GENSCI-11-T3-W3-C1",
-    "GENSCI-11-T3-W4-C1"
-  ],
-  "items": 30,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "About how much of Earth's surface is covered by water?",
-      "options": [
-        "71%",
-        "29%",
-        "50%",
-        "97%"
-      ],
-      "correct": "71%",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q2",
-      "text": "What is Earth's average surface temperature?",
-      "options": [
-        "About 15 °C",
-        "About −63 °C",
-        "About 100 °C",
-        "About 464 °C"
-      ],
-      "correct": "About 15 °C",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q3",
-      "text": "Why do scientists call Earth's position the habitable (Goldilocks) zone?",
-      "options": [
-        "Water can stay liquid there",
-        "The Sun is smallest from there",
-        "Planets there have no air at all",
-        "Every planet there has life"
-      ],
-      "correct": "Water can stay liquid there",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "Which feature protects Earth's atmosphere from being stripped away by the solar wind?",
-      "options": [
-        "The magnetic field",
-        "The ozone layer only",
-        "The deep ocean water",
-        "The Moon's gravity"
-      ],
-      "correct": "The magnetic field",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "Why is the ozone layer important for life on land?",
-      "options": [
-        "It absorbs harmful UV rays",
-        "It makes oxygen for breathing",
-        "It keeps the oceans liquid",
-        "It holds the Moon in orbit"
-      ],
-      "correct": "It absorbs harmful UV rays",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "Mars has polar ice and signs of old rivers, but no liquid surface water today. Why?",
-      "options": [
-        "It is too cold, with very thin air",
-        "It is too hot, with very thick air",
-        "It has too much oxygen in its air",
-        "It is the planet closest to the Sun"
-      ],
-      "correct": "It is too cold, with very thin air",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q7",
-      "text": "Two planets are at the same distance from their star. Planet X has a thick CO₂ atmosphere; Planet Y has almost none. Which is likely warmer, and why?",
-      "options": [
-        "X — its atmosphere traps more heat",
-        "Y — no air lets more heat stay in",
-        "Both equal — only distance matters",
-        "Y — thin air always makes it hot"
-      ],
-      "correct": "X — its atmosphere traps more heat",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q8",
-      "text": "A news post says Venus is hot ONLY because it is near the Sun. Which evaluation is BEST?",
-      "options": [
-        "Incomplete — its thick CO₂ air is the main cause",
-        "Correct — distance is the only cause of heat",
-        "Correct — Venus is the closest planet to the Sun",
-        "Incomplete — Venus is actually a cold planet"
-      ],
-      "correct": "Incomplete — its thick CO₂ air is the main cause",
-      "competency": "GENSCI-11-T3-W1-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q9",
-      "text": "What does the greenhouse effect do?",
-      "options": [
-        "Traps some heat, keeping Earth warm",
-        "Blocks all sunlight from reaching us",
-        "Makes the ozone layer grow thicker",
-        "Pulls carbon dioxide into the soil"
-      ],
-      "correct": "Traps some heat, keeping Earth warm",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q10",
-      "text": "Which radiation do greenhouse gases absorb?",
-      "options": [
-        "Infrared",
-        "Visible light",
-        "Ultraviolet",
-        "Gamma rays"
-      ],
-      "correct": "Infrared",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q11",
-      "text": "Which source releases large amounts of CO₂?",
-      "options": [
-        "Burning coal, oil and gas",
-        "Planting trees and mangroves",
-        "Using wind and solar power",
-        "Riding bikes and walking"
-      ],
-      "correct": "Burning coal, oil and gas",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "Which gas is stronger per molecule than CO₂ and comes from rice paddies?",
-      "options": [
-        "Methane",
-        "Oxygen",
-        "Nitrogen",
-        "Argon"
-      ],
-      "correct": "Methane",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q13",
-      "text": "What is albedo?",
-      "options": [
-        "How much sunlight a surface reflects",
-        "How much rain a place gets in a year",
-        "How deep the ocean is near a coast",
-        "How fast the wind blows in a storm"
-      ],
-      "correct": "How much sunlight a surface reflects",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "Why is the natural greenhouse effect good for life?",
-      "options": [
-        "Without it, Earth would be too cold",
-        "It removes all CO₂ from the air",
-        "It makes typhoons much weaker every year",
-        "It blocks all UV rays from the Sun"
-      ],
-      "correct": "Without it, Earth would be too cold",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "A barangay replaces dark asphalt roofs with white roofs on public buildings. How does this affect heat?",
-      "options": [
-        "More sunlight is reflected, so buildings stay cooler",
-        "More sunlight is absorbed, so buildings get warmer",
-        "Roof color has no effect on how much heat is absorbed",
-        "White roofs release more carbon dioxide into the air"
-      ],
-      "correct": "More sunlight is reflected, so buildings stay cooler",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q16",
-      "text": "Arctic ice is melting, and warming there is faster than the global average. Which feedback BEST explains this?",
-      "options": [
-        "Less ice exposes dark water that absorbs more heat",
-        "More ice forms and reflects even more sunlight",
-        "Melting ice releases cold air that cools the planet",
-        "Dark water reflects more sunlight than white ice"
-      ],
-      "correct": "Less ice exposes dark water that absorbs more heat",
-      "competency": "GENSCI-11-T3-W2-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q17",
-      "text": "What are tectonic plates?",
-      "options": [
-        "Moving slabs of lithosphere",
-        "Layers of liquid iron in the core",
-        "Clouds of ash above the volcanoes",
-        "Flat coral reefs along the coasts"
-      ],
-      "correct": "Moving slabs of lithosphere",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "At which boundary does one plate sink beneath another?",
-      "options": [
-        "Convergent (subduction)",
-        "Divergent (spreading)",
-        "Transform (sliding)",
-        "Passive (no motion at all)"
-      ],
-      "correct": "Convergent (subduction)",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q19",
-      "text": "What landform forms where an oceanic plate sinks?",
-      "options": [
-        "A deep ocean trench",
-        "A wide, flat desert",
-        "A mid-ocean ridge",
-        "A shallow lagoon"
-      ],
-      "correct": "A deep ocean trench",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q20",
-      "text": "What is the Pacific Ring of Fire?",
-      "options": [
-        "A volcano-and-quake belt around the Pacific",
-        "A ring of coral reefs near the equator line",
-        "A ring of deserts around Australia and Asia",
-        "A chain of forest fires in the Pacific islands"
-      ],
-      "correct": "A volcano-and-quake belt around the Pacific",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q21",
-      "text": "Which process formed volcanic islands like those in the Philippines?",
-      "options": [
-        "Subduction magma rising and piling up",
-        "Coral reefs sinking into deep water",
-        "Glaciers carving out large valleys",
-        "Rivers dropping mud into the ocean"
-      ],
-      "correct": "Subduction magma rising and piling up",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q22",
-      "text": "Rocks in Palawan match rocks of mainland Asia, while Luzon's rocks are younger and volcanic. What does this show?",
-      "options": [
-        "The islands came from pieces of different origins",
-        "All Philippine islands formed in one volcanic eruption",
-        "Palawan formed from the youngest lava of Mayon",
-        "Luzon broke off from Australia only last century"
-      ],
-      "correct": "The islands came from pieces of different origins",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q23",
-      "text": "Students must make a cross-section model of how Philippine volcanoes form. Which sequence is MOST accurate?",
-      "options": [
-        "Plate sinks → mantle melts → magma rises → volcano",
-        "Volcano forms → magma sinks → plate rises → trench fills",
-        "Rain falls → rocks melt → lava cools → ocean forms",
-        "Coral grows → reef sinks → plate melts → island floats"
-      ],
-      "correct": "Plate sinks → mantle melts → magma rises → volcano",
-      "competency": "GENSCI-11-T3-W3-C1",
-      "bloomLevel": "Creating"
-    },
-    {
-      "id": "q24",
-      "text": "Which monsoon brings heavy rain to western Luzon from about June to September?",
-      "options": [
-        "Habagat",
-        "Amihan",
-        "Trade winds",
-        "Land breeze"
-      ],
-      "correct": "Habagat",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q25",
-      "text": "Which describes Climate Type IV?",
-      "options": [
-        "Rain spread evenly all year",
-        "Six dry months and six wet months",
-        "No rain at all during the whole year",
-        "Snow in December and rain in May"
-      ],
-      "correct": "Rain spread evenly all year",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q26",
-      "text": "Which feature makes the Puerto Princesa Underground River a karst landscape?",
-      "options": [
-        "It flows through dissolved limestone",
-        "It flows over cooled volcanic lava",
-        "It is fed by melting mountain snow and ice",
-        "It was dug by early Filipino miners"
-      ],
-      "correct": "It flows through dissolved limestone",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q27",
-      "text": "Why is the Philippines part of the Coral Triangle important?",
-      "options": [
-        "It has the richest marine life",
-        "It has the coldest waters on Earth",
-        "It has no coral reefs at all",
-        "It has the deepest desert in Asia"
-      ],
-      "correct": "It has the richest marine life",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q28",
-      "text": "A biologist finds a frog species only on one mountain in Mindanao. How should she classify it?",
-      "options": [
-        "Endemic",
-        "Invasive",
-        "Extinct",
-        "Migratory"
-      ],
-      "correct": "Endemic",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q29",
-      "text": "The eastern side of the Sierra Madre is much wetter than its western side during Amihan. What BEST explains this?",
-      "options": [
-        "Moist winds drop rain on windward slopes",
-        "The western side is closer to the equator",
-        "The eastern side has more volcanoes",
-        "The western side faces the wide Pacific Ocean"
-      ],
-      "correct": "Moist winds drop rain on windward slopes",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q30",
-      "text": "A province plans to clear a large forest for a new road through Philippine Eagle habitat. Which recommendation is BEST?",
-      "options": [
-        "Reroute the road to keep the forest connected",
-        "Proceed — eagles can live in roadside trees",
-        "Proceed — forests regrow fully in one year",
-        "Reroute — but only to save construction money"
-      ],
-      "correct": "Reroute the road to keep the forest connected",
-      "competency": "GENSCI-11-T3-W4-C1",
-      "bloomLevel": "Evaluating"
-    }
-  ]
+ "title": "Summative Test 1 — Earth, Greenhouse & Philippine Geology",
+ "coverage": "Weeks 1–4",
+ "competencies": [
+  "GENSCI-11-T3-W1-C1",
+  "GENSCI-11-T3-W2-C1",
+  "GENSCI-11-T3-W3-C1",
+  "GENSCI-11-T3-W4-C1"
+ ],
+ "items": 30,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "About how much of Earth's surface is covered by water?",
+   "options": [
+    "71%",
+    "29%",
+    "50%",
+    "97%"
+   ],
+   "correct": "71%",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q2",
+   "text": "What is Earth's average surface temperature?",
+   "options": [
+    "About 15 °C",
+    "About −63 °C",
+    "About 100 °C",
+    "About 464 °C"
+   ],
+   "correct": "About 15 °C",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q3",
+   "text": "Why do scientists call Earth's position the habitable (Goldilocks) zone?",
+   "options": [
+    "Water can stay liquid there",
+    "The Sun is smallest from there",
+    "Planets there have no air at all",
+    "Every planet there has life"
+   ],
+   "correct": "Water can stay liquid there",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "Which feature protects Earth's atmosphere from being stripped away by the solar wind?",
+   "options": [
+    "The magnetic field",
+    "The ozone layer only",
+    "The deep ocean water",
+    "The Moon's gravity"
+   ],
+   "correct": "The magnetic field",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "Why is the ozone layer important for life on land?",
+   "options": [
+    "It absorbs harmful UV rays",
+    "It makes oxygen for breathing",
+    "It keeps the oceans liquid",
+    "It holds the Moon in orbit"
+   ],
+   "correct": "It absorbs harmful UV rays",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "Mars has polar ice and signs of old rivers, but no liquid surface water today. Why?",
+   "options": [
+    "It is too cold, with very thin air",
+    "It is too hot, with very thick air",
+    "It has too much oxygen in its air",
+    "It is the planet closest to the Sun"
+   ],
+   "correct": "It is too cold, with very thin air",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q7",
+   "text": "Two planets are at the same distance from their star. Planet X has a thick CO₂ atmosphere; Planet Y has almost none. Which is likely warmer, and why?",
+   "options": [
+    "X — its atmosphere traps more heat",
+    "Y — no air lets more heat stay in",
+    "Both equal — only distance matters",
+    "Y — thin air always makes it hot"
+   ],
+   "correct": "X — its atmosphere traps more heat",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q8",
+   "text": "A news post says Venus is hot ONLY because it is near the Sun. Which evaluation is BEST?",
+   "options": [
+    "Incomplete — its thick CO₂ air is the main cause",
+    "Correct — distance is the only cause of heat",
+    "Correct — Venus is the closest planet to the Sun",
+    "Incomplete — Venus is actually a cold planet"
+   ],
+   "correct": "Incomplete — its thick CO₂ air is the main cause",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q9",
+   "text": "What does the greenhouse effect do?",
+   "options": [
+    "Traps some heat, keeping Earth warm",
+    "Blocks all sunlight from reaching us",
+    "Makes the ozone layer grow thicker",
+    "Pulls carbon dioxide into the soil"
+   ],
+   "correct": "Traps some heat, keeping Earth warm",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q10",
+   "text": "Which radiation do greenhouse gases absorb?",
+   "options": [
+    "Infrared",
+    "Visible light",
+    "Ultraviolet",
+    "Gamma rays"
+   ],
+   "correct": "Infrared",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q11",
+   "text": "Which source releases large amounts of CO₂?",
+   "options": [
+    "Burning coal, oil and gas",
+    "Planting trees and mangroves",
+    "Using wind and solar power",
+    "Riding bikes and walking"
+   ],
+   "correct": "Burning coal, oil and gas",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "Which gas is stronger per molecule than CO₂ and comes from rice paddies?",
+   "options": [
+    "Methane",
+    "Oxygen",
+    "Nitrogen",
+    "Argon"
+   ],
+   "correct": "Methane",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q13",
+   "text": "What is albedo?",
+   "options": [
+    "How much sunlight a surface reflects",
+    "How much rain a place gets in a year",
+    "How deep the ocean is near a coast",
+    "How fast the wind blows in a storm"
+   ],
+   "correct": "How much sunlight a surface reflects",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "Why is the natural greenhouse effect good for life?",
+   "options": [
+    "Without it, Earth would be too cold",
+    "It removes all CO₂ from the air",
+    "It makes typhoons much weaker every year",
+    "It blocks all UV rays from the Sun"
+   ],
+   "correct": "Without it, Earth would be too cold",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "A barangay replaces dark asphalt roofs with white roofs on public buildings. How does this affect heat?",
+   "options": [
+    "More sunlight is reflected, so buildings stay cooler",
+    "More sunlight is absorbed, so buildings get warmer",
+    "Roof color has no effect on how much heat is absorbed",
+    "White roofs release more carbon dioxide into the air"
+   ],
+   "correct": "More sunlight is reflected, so buildings stay cooler",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q16",
+   "text": "Arctic ice is melting, and warming there is faster than the global average. Which feedback BEST explains this?",
+   "options": [
+    "Less ice exposes dark water that absorbs more heat",
+    "More ice forms and reflects even more sunlight",
+    "Melting ice releases cold air that cools the planet",
+    "Dark water reflects more sunlight than white ice"
+   ],
+   "correct": "Less ice exposes dark water that absorbs more heat",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q17",
+   "text": "What are tectonic plates?",
+   "options": [
+    "Moving slabs of lithosphere",
+    "Layers of liquid iron in the core",
+    "Clouds of ash above the volcanoes",
+    "Flat coral reefs along the coasts"
+   ],
+   "correct": "Moving slabs of lithosphere",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "At which boundary does one plate sink beneath another?",
+   "options": [
+    "Convergent (subduction)",
+    "Divergent (spreading)",
+    "Transform (sliding)",
+    "Passive (no motion at all)"
+   ],
+   "correct": "Convergent (subduction)",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q19",
+   "text": "What landform forms where an oceanic plate sinks?",
+   "options": [
+    "A deep ocean trench",
+    "A wide, flat desert",
+    "A mid-ocean ridge",
+    "A shallow lagoon"
+   ],
+   "correct": "A deep ocean trench",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q20",
+   "text": "What is the Pacific Ring of Fire?",
+   "options": [
+    "A volcano-and-quake belt around the Pacific",
+    "A ring of coral reefs near the equator line",
+    "A ring of deserts around Australia and Asia",
+    "A chain of forest fires in the Pacific islands"
+   ],
+   "correct": "A volcano-and-quake belt around the Pacific",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q21",
+   "text": "Which process formed volcanic islands like those in the Philippines?",
+   "options": [
+    "Subduction magma rising and piling up",
+    "Coral reefs sinking into deep water",
+    "Glaciers carving out large valleys",
+    "Rivers dropping mud into the ocean"
+   ],
+   "correct": "Subduction magma rising and piling up",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q22",
+   "text": "Rocks in Palawan match rocks of mainland Asia, while Luzon's rocks are younger and volcanic. What does this show?",
+   "options": [
+    "The islands came from pieces of different origins",
+    "All Philippine islands formed in one volcanic eruption",
+    "Palawan formed from the youngest lava of Mayon",
+    "Luzon broke off from Australia only last century"
+   ],
+   "correct": "The islands came from pieces of different origins",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q23",
+   "text": "Students must make a cross-section model of how Philippine volcanoes form. Which sequence is MOST accurate?",
+   "options": [
+    "Plate sinks → mantle melts → magma rises → volcano",
+    "Volcano forms → magma sinks → plate rises → trench fills",
+    "Rain falls → rocks melt → lava cools → ocean forms",
+    "Coral grows → reef sinks → plate melts → island floats"
+   ],
+   "correct": "Plate sinks → mantle melts → magma rises → volcano",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Creating"
+  },
+  {
+   "id": "q24",
+   "text": "Which monsoon brings heavy rain to western Luzon from about June to September?",
+   "options": [
+    "Habagat",
+    "Amihan",
+    "Trade winds",
+    "Land breeze"
+   ],
+   "correct": "Habagat",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q25",
+   "text": "Which describes Climate Type IV?",
+   "options": [
+    "Rain spread evenly all year",
+    "Six dry months and six wet months",
+    "No rain at all during the whole year",
+    "Snow in December and rain in May"
+   ],
+   "correct": "Rain spread evenly all year",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q26",
+   "text": "Which feature makes the Puerto Princesa Underground River a karst landscape?",
+   "options": [
+    "It flows through dissolved limestone",
+    "It flows over cooled volcanic lava",
+    "It is fed by melting mountain snow and ice",
+    "It was dug by early Filipino miners"
+   ],
+   "correct": "It flows through dissolved limestone",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q27",
+   "text": "Why is the Philippines part of the Coral Triangle important?",
+   "options": [
+    "It has the richest marine life",
+    "It has the coldest waters on Earth",
+    "It has no coral reefs at all",
+    "It has the deepest desert in Asia"
+   ],
+   "correct": "It has the richest marine life",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q28",
+   "text": "A biologist finds a frog species only on one mountain in Mindanao. How should she classify it?",
+   "options": [
+    "Endemic",
+    "Invasive",
+    "Extinct",
+    "Migratory"
+   ],
+   "correct": "Endemic",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q29",
+   "text": "The eastern side of the Sierra Madre is much wetter than its western side during Amihan. What BEST explains this?",
+   "options": [
+    "Moist winds drop rain on windward slopes",
+    "The western side is closer to the equator",
+    "The eastern side has more volcanoes",
+    "The western side faces the wide Pacific Ocean"
+   ],
+   "correct": "Moist winds drop rain on windward slopes",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q30",
+   "text": "A province plans to clear a large forest for a new road through Philippine Eagle habitat. Which recommendation is BEST?",
+   "options": [
+    "Reroute the road to keep the forest connected",
+    "Proceed — eagles can live in roadside trees",
+    "Proceed — forests regrow fully in one year",
+    "Reroute — but only to save construction money"
+   ],
+   "correct": "Reroute the road to keep the forest connected",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "r3-st1-01",
+   "text": "Earth's distance from the Sun is important because it",
+   "options": [
+    "allows water to stay liquid",
+    "makes Earth the hottest planet",
+    "stops Earth from rotating",
+    "keeps Earth from having seasons"
+   ],
+   "correct": "allows water to stay liquid",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-02",
+   "text": "Water is called the universal solvent, which helps life because it",
+   "options": [
+    "carries nutrients dissolved in it",
+    "keeps all substances from ever mixing",
+    "stops cells from taking in salts",
+    "turns every solid into a gas"
+   ],
+   "correct": "carries nutrients dissolved in it",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-03",
+   "text": "Earth's magnetic field helps life by",
+   "options": [
+    "deflecting charged particles from the Sun",
+    "making each day on the planet much longer",
+    "pulling the Moon much closer to Earth",
+    "warming the oceans from deep inside"
+   ],
+   "correct": "deflecting charged particles from the Sun",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-04",
+   "text": "Which inner planet is closest to the Sun?",
+   "options": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Neptune"
+   ],
+   "correct": "Mercury",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-05",
+   "text": "Which evidence best shows that Venus is hotter than Mercury even though it is farther from the Sun?",
+   "options": [
+    "Its thick CO₂ air traps heat",
+    "It has more liquid water than Mercury",
+    "It has a stronger magnetic field than Earth",
+    "It rotates faster than Mercury does"
+   ],
+   "correct": "Its thick CO₂ air traps heat",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-06",
+   "text": "A town dumps waste into its river. Which of Earth's life-supporting features is it harming?",
+   "options": [
+    "Clean, liquid water",
+    "The magnetic field",
+    "The ozone layer",
+    "The distance from the Sun"
+   ],
+   "correct": "Clean, liquid water",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-07",
+   "text": "Which action best protects Earth's ozone layer?",
+   "options": [
+    "Stopping the use of CFC products",
+    "Burning more coal to make electricity",
+    "Cutting forests to plant more crops",
+    "Using more plastic bags at the market"
+   ],
+   "correct": "Stopping the use of CFC products",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-08",
+   "text": "Scientists search for planets in the \"habitable zone\". What makes this zone important?",
+   "options": [
+    "Water can stay liquid there",
+    "Planets there have no atmosphere at all",
+    "Planets there are made only of gas",
+    "The Sun cannot be seen from those planets"
+   ],
+   "correct": "Water can stay liquid there",
+   "competency": "GENSCI-11-T3-W1-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-09",
+   "text": "The enhanced greenhouse effect is caused mainly by",
+   "options": [
+    "extra greenhouse gases from people",
+    "natural volcanoes erupting every single day",
+    "the Sun becoming smaller each year",
+    "the Moon reflecting more light to Earth"
+   ],
+   "correct": "extra greenhouse gases from people",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-10",
+   "text": "Which is a greenhouse gas?",
+   "options": [
+    "Methane",
+    "Nitrogen",
+    "Argon",
+    "Helium"
+   ],
+   "correct": "Methane",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-11",
+   "text": "Melting sea ice speeds up warming because",
+   "options": [
+    "darker water absorbs more sunlight",
+    "ice reflects more heat than snow does",
+    "water reflects all the sunlight away",
+    "melting ice produces cold air"
+   ],
+   "correct": "darker water absorbs more sunlight",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-12",
+   "text": "A feedback loop that makes warming stronger is called a",
+   "options": [
+    "positive feedback loop",
+    "negative feedback loop",
+    "neutral feedback loop",
+    "closed feedback loop"
+   ],
+   "correct": "positive feedback loop",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-13",
+   "text": "Alternate wetting and drying in rice fields helps the climate because it",
+   "options": [
+    "cutting methane from flooded soil",
+    "adding more water vapor to the atmosphere",
+    "increasing the carbon dioxide from rice",
+    "keeping the soil frozen through the night"
+   ],
+   "correct": "cutting methane from flooded soil",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-14",
+   "text": "Planting trees and mangroves helps reduce warming because they",
+   "options": [
+    "absorb carbon dioxide from the air",
+    "release extra methane into the air",
+    "reflect all sunlight back to space",
+    "stop the Sun's rays from arriving"
+   ],
+   "correct": "absorb carbon dioxide from the air",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-15",
+   "text": "Which statement best compares the natural and enhanced greenhouse effects?",
+   "options": [
+    "Natural keeps Earth livable; enhanced adds warming",
+    "Natural cools Earth; enhanced only warms Earth",
+    "Both are caused only by erupting volcanoes",
+    "Both stop working when the Sun sets at night"
+   ],
+   "correct": "Natural keeps Earth livable; enhanced adds warming",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-16",
+   "text": "A barangay can fund only one project. Which best lowers emissions and helps people?",
+   "options": [
+    "Solar lights for streets and the clinic",
+    "A new diesel generator for town parties",
+    "More plastic bags for the public market",
+    "A larger dump site beside the river bank"
+   ],
+   "correct": "Solar lights for streets and the clinic",
+   "competency": "GENSCI-11-T3-W2-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-17",
+   "text": "Many Philippine islands were built as volcanic island arcs because",
+   "options": [
+    "magma rose along subduction zones",
+    "rivers carried sand far into the sea",
+    "glaciers pushed the rocks together",
+    "winds piled up dust over time"
+   ],
+   "correct": "magma rose along subduction zones",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-18",
+   "text": "Finding marine fossils high on a Philippine mountain shows that",
+   "options": [
+    "the land was once seafloor that was uplifted",
+    "fish once lived on top of the mountain",
+    "people carried the fossils up there long ago",
+    "rainwater turned the rocks into fossils"
+   ],
+   "correct": "the land was once seafloor that was uplifted",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-19",
+   "text": "Palawan and Mindoro are thought to be",
+   "options": [
+    "drifted continental fragments",
+    "young volcanic island arcs",
+    "coral islands only, no rock",
+    "large floating blocks of ice"
+   ],
+   "correct": "drifted continental fragments",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-20",
+   "text": "When sea levels were lower during ice ages, some Philippine islands were",
+   "options": [
+    "joined by land bridges",
+    "completely underwater",
+    "covered by deserts",
+    "attached to Australia"
+   ],
+   "correct": "joined by land bridges",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-21",
+   "text": "An online tool used in the Philippines to check hazards at a location is",
+   "options": [
+    "HazardHunterPH",
+    "PhilGEPS",
+    "eGov PH",
+    "DOST Starbooks"
+   ],
+   "correct": "HazardHunterPH",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-22",
+   "text": "Coral limestone is found on many uplifted Philippine coasts. What does this suggest?",
+   "options": [
+    "These areas were once shallow seas",
+    "These areas were once dry, sandy deserts",
+    "These areas were once glaciers",
+    "These areas were once volcanoes"
+   ],
+   "correct": "These areas were once shallow seas",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-23",
+   "text": "Which evidence best supports the idea that plates move?",
+   "options": [
+    "Matching rocks and fossils across oceans",
+    "The color of the soil in the rice fields",
+    "The height of the coconut trees on islands",
+    "The amount of rain that falls in a month"
+   ],
+   "correct": "Matching rocks and fossils across oceans",
+   "competency": "GENSCI-11-T3-W3-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-24",
+   "text": "The Philippines is called megadiverse because it has",
+   "options": [
+    "many species for its land area",
+    "the largest land area in all of Asia",
+    "only a few kinds of animals and plants",
+    "no endemic plants found in its forests"
+   ],
+   "correct": "many species for its land area",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-25",
+   "text": "Islands have many unique species because",
+   "options": [
+    "isolation lets them evolve separately",
+    "all islands share the very same climate",
+    "animals are unable to live on islands",
+    "islands have no plants growing on them"
+   ],
+   "correct": "isolation lets them evolve separately",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-26",
+   "text": "The Philippines is part of the Coral Triangle, known for its",
+   "options": [
+    "very high marine biodiversity",
+    "lack of any coral reefs",
+    "very cold ocean waters",
+    "frozen and icy sea floor"
+   ],
+   "correct": "very high marine biodiversity",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-27",
+   "text": "The main threat to Philippine biodiversity is",
+   "options": [
+    "habitat loss from human activities",
+    "too much rainfall falling in the forests",
+    "animals eating too many fruits",
+    "the country's warm temperature"
+   ],
+   "correct": "habitat loss from human activities",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-28",
+   "text": "The Chocolate Hills are found in the province of",
+   "options": [
+    "Bohol",
+    "Batanes",
+    "Benguet",
+    "Bataan"
+   ],
+   "correct": "Bohol",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-29",
+   "text": "A biodiversity hotspot is an area that has",
+   "options": [
+    "many endemic species under threat",
+    "no living things of any kind at all",
+    "only farm animals and planted crops",
+    "ice and snow covering it all year"
+   ],
+   "correct": "many endemic species under threat",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-st1-30",
+   "text": "Using a cross-section of a mountain, which side would you expect to be drier?",
+   "options": [
+    "The side away from the moist wind",
+    "The side facing the moist wind",
+    "The very top in the rainy season",
+    "Both sides receive the same rain"
+   ],
+   "correct": "The side away from the moist wind",
+   "competency": "GENSCI-11-T3-W4-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20",
+  "q21",
+  "q22",
+  "q23",
+  "q24",
+  "q25",
+  "q26",
+  "q27",
+  "q28",
+  "q29",
+  "q30"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

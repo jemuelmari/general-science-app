@@ -18,7 +18,7 @@
 
 const CONFIG = {
   APP_NAME: 'General Science',
-  VERSION: '1.3.3',
+  VERSION: '1.4.0',
   GRADE_LEVEL: 11,
   SECTIONS: ['ACADEMIC A', 'ACADEMIC B'],
   TERMS: ['term1', 'term2', 'term3'],
@@ -55,6 +55,15 @@ const CONFIG = {
   // Raw % needed to PASS a quiz / ST / TE (raw 70 = transmuted 75).
   // Below this the assessment locks and a retake request is needed.
   PASSING_PERCENT: 70,
+
+  // Retakes (Remediation): at most this many per quiz / ST / TE (a teacher-issued
+  // code can still allow one more). The first attempt stays for Item Analysis.
+  MAX_RETAKES: 2,
+  // Score that goes to the grade after a retake:
+  //  'average' — average of the first attempt and the best retake, never lower than
+  //              the first (like the Recomputed Final Grade of DO 15, s. 2026)
+  //  'highest' — best attempt   ·   'latest' — last attempt
+  RETAKE_SCORE_RULE: 'average',
 
   // Term 1 PT1 used to be saved as Term 2 PT1 (fixed). Put the date/time when
   // Term 2 PT1 was REALLY opened (e.g. '2026-11-20T00:00:00+08:00') to move older

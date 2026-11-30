@@ -61,6 +61,22 @@ const TeacherCloud = (() => {
     return (t[b] && t[b][id]) || null;
   }
 
+  /** The retake record of term/id (Remediation), or null. */
+  function getRetakes(scores, term, id) {
+    const t = (scores || {})[term] || {};
+    return (t.retakes && t.retakes[id]) || null;
+  }
+
+  /**
+   * The record for GRADES: the first attempt combined with its retakes by
+   * CONFIG.RETAKE_SCORE_RULE (see retake.js). Item results stay the first attempt's.
+   */
+  function getGradeRecord(scores, term, id) {
+    const first = getRecord(scores, term, id);
+    if (!first || typeof Retake === 'undefined') return first;
+    return Retake.effective(first, getRetakes(scores, term, id));
+  }
+
   /** Write a score record in the canonical shape. */
   function setRecord(scores, term, id, rec) {
     const b = BUCKET_OF(id);
@@ -158,6 +174,7 @@ const TeacherCloud = (() => {
     const best = {}; // lrn|term|assessment -> list
     attempts.forEach(a => {
       if (!a.itemResults || !a.itemResults.length) return;
+      if (/^R\d/.test(String(a.set || ''))) return;   // retake attempts never fill the first attempt
       const k = a.lrn + '|' + a.term + '|' + a.assessment;
       (best[k] = best[k] || []).push(a);
     });
@@ -226,5 +243,5 @@ const TeacherCloud = (() => {
 
   function lastExtras() { return _last; }
 
-  return { fetchStudents, hydrateStore, saveOverrides, deleteOverride, lastExtras, getRecord, setRecord, percentOf, BUCKET_OF };
+  return { fetchStudents, hydrateStore, saveOverrides, deleteOverride, lastExtras, getRecord, getRetakes, getGradeRecord, setRecord, percentOf, BUCKET_OF };
 })();

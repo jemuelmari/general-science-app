@@ -1,404 +1,857 @@
 {
-  "title": "Summative Test 2 — Life Science & Organ Systems",
-  "coverage": "Weeks 5–8",
-  "competencies": [
-    "GENSCI-11-T2-W5-C1",
-    "GENSCI-11-T2-W6-C1",
-    "GENSCI-11-T2-W7-C1",
-    "GENSCI-11-T2-W8-C1"
-  ],
-  "items": 30,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "What does cell theory state?",
-      "options": [
-        "All living things are made of cells",
-        "All cells are made of living organs",
-        "Only animals are made of many cells",
-        "Cells form from non-living matter"
-      ],
-      "correct": "All living things are made of cells",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q2",
-      "text": "A group of similar cells working together forms a…",
-      "options": [
-        "Tissue",
-        "Organ",
-        "Organism",
-        "Organ system"
-      ],
-      "correct": "Tissue",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q3",
-      "text": "Why are red blood cells shaped like flattened discs with a dent?",
-      "options": [
-        "More surface and room for carrying oxygen",
-        "To store DNA in a much larger nucleus",
-        "To make blood thicker and flow slowly",
-        "To produce hormones for body heat control"
-      ],
-      "correct": "More surface and room for carrying oxygen",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "Why do villi line the small intestine?",
-      "options": [
-        "They increase the area for absorbing food",
-        "They push food back up into the stomach",
-        "They produce bile to break down the fats",
-        "They store air for the lungs to use later"
-      ],
-      "correct": "They increase the area for absorbing food",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "Bees pollinate flowers while flowers give bees nectar. Which theme of life is this?",
-      "options": [
-        "Interdependence",
-        "Homeostasis",
-        "Heredity",
-        "Cell theory of life"
-      ],
-      "correct": "Interdependence",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "A plant's roots are damaged by a flood, and its leaves wilt within days. Which idea BEST explains this?",
-      "options": [
-        "Parts of a system depend on each other",
-        "Leaves and roots work completely alone",
-        "Flood water poisons only the leaves",
-        "Roots make food that leaves need"
-      ],
-      "correct": "Parts of a system depend on each other",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q7",
-      "text": "Which comparison BEST shows that an organ can do what single cells cannot?",
-      "options": [
-        "The heart pumps blood; one heart cell cannot",
-        "One muscle cell can lift a whole sack of rice",
-        "A tissue is always larger than a full organ",
-        "Cells and organs have exactly the same jobs"
-      ],
-      "correct": "The heart pumps blood; one heart cell cannot",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q8",
-      "text": "You must diagram structure and function in a leaf. Which pair of labels is MOST accurate?",
-      "options": [
-        "Flat, wide blade → captures more light",
-        "Thick bark layer → absorbs water from soil",
-        "Root hairs on the leaf → store sugar",
-        "Hard shell → protects seeds from rain"
-      ],
-      "correct": "Flat, wide blade → captures more light",
-      "competency": "GENSCI-11-T2-W5-C1",
-      "bloomLevel": "Creating"
-    },
-    {
-      "id": "q9",
-      "text": "Which structure controls what enters and leaves the cell?",
-      "options": [
-        "Cell membrane",
-        "Cell wall (plants)",
-        "Nucleus",
-        "Vacuole"
-      ],
-      "correct": "Cell membrane",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q10",
-      "text": "Which organelle contains the cell's DNA in plants and animals?",
-      "options": [
-        "Nucleus",
-        "Ribosome",
-        "Vacuole",
-        "Mitochondrion"
-      ],
-      "correct": "Nucleus",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q11",
-      "text": "How does oxygen enter a cell from the blood?",
-      "options": [
-        "By diffusion from high to low concentration",
-        "By active transport using a lot of ATP",
-        "By osmosis together with water molecules",
-        "By endocytosis inside large membrane pockets"
-      ],
-      "correct": "By diffusion from high to low concentration",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "How do white blood cells take in whole bacteria?",
-      "options": [
-        "Endocytosis — the membrane wraps around them",
-        "Osmosis — water carries them through pores",
-        "Diffusion — they slip through tiny gaps",
-        "Photosynthesis — they turn them into simple sugar"
-      ],
-      "correct": "Endocytosis — the membrane wraps around them",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q13",
-      "text": "Which stage of respiration happens in the cytoplasm and needs no oxygen?",
-      "options": [
-        "Glycolysis",
-        "Krebs cycle",
-        "Electron transport",
-        "Photosynthesis"
-      ],
-      "correct": "Glycolysis",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "What are the products of anaerobic respiration in human muscles?",
-      "options": [
-        "Lactic acid and a little ATP",
-        "Alcohol and carbon dioxide gas",
-        "Glucose and oxygen gas",
-        "Water and a lot of ATP"
-      ],
-      "correct": "Lactic acid and a little ATP",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q15",
-      "text": "Cucumber slices are soaked in salty vinegar for atchara and become limp. What happened?",
-      "options": [
-        "Water left the cucumber cells by osmosis",
-        "Salt entered and made the cells swell",
-        "Vinegar added more water into the cucumber",
-        "Heat in the jar cooked the cucumber"
-      ],
-      "correct": "Water left the cucumber cells by osmosis",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q16",
-      "text": "A person with anemia has too little hemoglobin. Which effect on their cells is MOST likely?",
-      "options": [
-        "Less oxygen arrives, so less ATP is made",
-        "More glucose enters every cell at once",
-        "Cells switch to doing photosynthesis",
-        "Mitochondria start making their own hemoglobin"
-      ],
-      "correct": "Less oxygen arrives, so less ATP is made",
-      "competency": "GENSCI-11-T2-W6-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q17",
-      "text": "Which tissue carries water and minerals from roots to leaves?",
-      "options": [
-        "Xylem",
-        "Phloem",
-        "Epidermis",
-        "Cuticle"
-      ],
-      "correct": "Xylem",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "What are stomata?",
-      "options": [
-        "Pores on leaves for gas exchange",
-        "Tubes that carry sugar downward",
-        "Hairs on roots that take in water",
-        "Cells that store starch in roots"
-      ],
-      "correct": "Pores on leaves for gas exchange",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q19",
-      "text": "In plant transport, which part is usually a SOURCE of sugar?",
-      "options": [
-        "Mature leaves",
-        "Growing fruits",
-        "Storage roots",
-        "New flower buds"
-      ],
-      "correct": "Mature leaves",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q20",
-      "text": "Which condition speeds up transpiration the MOST?",
-      "options": [
-        "Hot, dry and windy weather",
-        "Cool, humid and still air",
-        "Night time with no sunlight",
-        "Rainy days with full clouds"
-      ],
-      "correct": "Hot, dry and windy weather",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q21",
-      "text": "Why does wood make up most of a tree trunk?",
-      "options": [
-        "Old xylem builds up and supports the tree",
-        "Phloem hardens into wood every season",
-        "Leaves fall and are stored inside the trunk",
-        "Roots grow upward and fill the trunk"
-      ],
-      "correct": "Old xylem builds up and supports the tree",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q22",
-      "text": "Celery is placed in red-colored water. After a day, red lines appear in its stalk. What do these lines show?",
-      "options": [
-        "The xylem carried water up the stalk",
-        "The phloem carried sugar to the roots",
-        "The stomata absorbed the colored water",
-        "The leaves made the red color by themselves"
-      ],
-      "correct": "The xylem carried water up the stalk",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q23",
-      "text": "A kamote plant's leaves are all eaten by pests, and its storage roots stop growing. Which explanation BEST links the organs?",
-      "options": [
-        "Without leaves, no sugar is made and sent to the roots",
-        "Without leaves, the roots absorb too much water",
-        "Without leaves, the xylem carries sugar upward",
-        "Without leaves, the roots start photosynthesizing underground"
-      ],
-      "correct": "Without leaves, no sugar is made and sent to the roots",
-      "competency": "GENSCI-11-T2-W7-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q24",
-      "text": "When body temperature rises, what does the hypothalamus trigger?",
-      "options": [
-        "Sweating and widening of skin blood vessels",
-        "Shivering and narrowing of blood vessels",
-        "More thyroid hormone to raise metabolism",
-        "Goosebumps to trap warm air near the skin surface"
-      ],
-      "correct": "Sweating and widening of skin blood vessels",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q25",
-      "text": "Which is part of the FIRST line of defense?",
-      "options": [
-        "Skin and mucus",
-        "Antibodies",
-        "Memory B cells",
-        "Fever"
-      ],
-      "correct": "Skin and mucus",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q26",
-      "text": "What do memory cells do?",
-      "options": [
-        "Respond quickly if the same germ returns",
-        "Store food energy for the whole immune system",
-        "Carry oxygen to the lymph nodes",
-        "Make the skin thicker against germs"
-      ],
-      "correct": "Respond quickly if the same germ returns",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q27",
-      "text": "Which describes a torn ACL?",
-      "options": [
-        "A damaged knee ligament that makes the knee unstable",
-        "A broken arm bone that heals by itself within a few days",
-        "A lung infection that causes heavy coughing",
-        "A burst blood vessel in the brain during sleep"
-      ],
-      "correct": "A damaged knee ligament that makes the knee unstable",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q28",
-      "text": "Why does the body use BOTH nerves and hormones to control temperature?",
-      "options": [
-        "Nerves act fast; hormones give longer-lasting control",
-        "Hormones act fast; nerves give longer-lasting control",
-        "Each system works only during one time of day",
-        "Both systems do exactly the same thing at once"
-      ],
-      "correct": "Nerves act fast; hormones give longer-lasting control",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q29",
-      "text": "After a measles outbreak, unvaccinated children got sick far more than vaccinated ones. What is the BEST conclusion?",
-      "options": [
-        "The vaccine helped build protective immunity",
-        "Measles only infects children who do not eat",
-        "Vaccinated children were never exposed at all",
-        "The vaccine itself caused the measles outbreak"
-      ],
-      "correct": "The vaccine helped build protective immunity",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q30",
-      "text": "A parent says, \"My child is healthy, so vaccines are unnecessary.\" Which response is MOST scientifically sound?",
-      "options": [
-        "Healthy kids can still catch serious diseases; vaccines prevent this",
-        "Healthy children never catch diseases, so the parent is correct",
-        "Vaccines are only useful after a child is already very sick in bed",
-        "Vaccines work only for adults, so the parent is correct"
-      ],
-      "correct": "Healthy kids can still catch serious diseases; vaccines prevent this",
-      "competency": "GENSCI-11-T2-W8-C1",
-      "bloomLevel": "Evaluating"
-    }
-  ]
+ "title": "Summative Test 2 — Life Science & Organ Systems",
+ "coverage": "Weeks 5–8",
+ "competencies": [
+  "GENSCI-11-T2-W5-C1",
+  "GENSCI-11-T2-W6-C1",
+  "GENSCI-11-T2-W7-C1",
+  "GENSCI-11-T2-W8-C1"
+ ],
+ "items": 30,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "What does cell theory state?",
+   "options": [
+    "All living things are made of cells",
+    "All cells are made of living organs",
+    "Only animals are made of many cells",
+    "Cells form from non-living matter"
+   ],
+   "correct": "All living things are made of cells",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q2",
+   "text": "A group of similar cells working together forms a…",
+   "options": [
+    "Tissue",
+    "Organ",
+    "Organism",
+    "Organ system"
+   ],
+   "correct": "Tissue",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q3",
+   "text": "Why are red blood cells shaped like flattened discs with a dent?",
+   "options": [
+    "More surface and room for carrying oxygen",
+    "To store DNA in a much larger nucleus",
+    "To make blood thicker and flow slowly",
+    "To produce hormones for body heat control"
+   ],
+   "correct": "More surface and room for carrying oxygen",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "Why do villi line the small intestine?",
+   "options": [
+    "They increase the area for absorbing food",
+    "They push food back up into the stomach",
+    "They produce bile to break down the fats",
+    "They store air for the lungs to use later"
+   ],
+   "correct": "They increase the area for absorbing food",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "Bees pollinate flowers while flowers give bees nectar. Which theme of life is this?",
+   "options": [
+    "Interdependence",
+    "Homeostasis",
+    "Heredity",
+    "Cell theory of life"
+   ],
+   "correct": "Interdependence",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "A plant's roots are damaged by a flood, and its leaves wilt within days. Which idea BEST explains this?",
+   "options": [
+    "Parts of a system depend on each other",
+    "Leaves and roots work completely alone",
+    "Flood water poisons only the leaves",
+    "Roots make food that leaves need"
+   ],
+   "correct": "Parts of a system depend on each other",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q7",
+   "text": "Which comparison BEST shows that an organ can do what single cells cannot?",
+   "options": [
+    "The heart pumps blood; one heart cell cannot",
+    "One muscle cell can lift a whole sack of rice",
+    "A tissue is always larger than a full organ",
+    "Cells and organs have exactly the same jobs"
+   ],
+   "correct": "The heart pumps blood; one heart cell cannot",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q8",
+   "text": "You must diagram structure and function in a leaf. Which pair of labels is MOST accurate?",
+   "options": [
+    "Flat, wide blade → captures more light",
+    "Thick bark layer → absorbs water from soil",
+    "Root hairs on the leaf → store sugar",
+    "Hard shell → protects seeds from rain"
+   ],
+   "correct": "Flat, wide blade → captures more light",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Creating"
+  },
+  {
+   "id": "q9",
+   "text": "Which structure controls what enters and leaves the cell?",
+   "options": [
+    "Cell membrane",
+    "Cell wall (plants)",
+    "Nucleus",
+    "Vacuole"
+   ],
+   "correct": "Cell membrane",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q10",
+   "text": "Which organelle contains the cell's DNA in plants and animals?",
+   "options": [
+    "Nucleus",
+    "Ribosome",
+    "Vacuole",
+    "Mitochondrion"
+   ],
+   "correct": "Nucleus",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q11",
+   "text": "How does oxygen enter a cell from the blood?",
+   "options": [
+    "By diffusion from high to low concentration",
+    "By active transport using a lot of ATP",
+    "By osmosis together with water molecules",
+    "By endocytosis inside large membrane pockets"
+   ],
+   "correct": "By diffusion from high to low concentration",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "How do white blood cells take in whole bacteria?",
+   "options": [
+    "Endocytosis — the membrane wraps around them",
+    "Osmosis — water carries them through pores",
+    "Diffusion — they slip through tiny gaps",
+    "Photosynthesis — they turn them into simple sugar"
+   ],
+   "correct": "Endocytosis — the membrane wraps around them",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q13",
+   "text": "Which stage of respiration happens in the cytoplasm and needs no oxygen?",
+   "options": [
+    "Glycolysis",
+    "Krebs cycle",
+    "Electron transport",
+    "Photosynthesis"
+   ],
+   "correct": "Glycolysis",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "What are the products of anaerobic respiration in human muscles?",
+   "options": [
+    "Lactic acid and a little ATP",
+    "Alcohol and carbon dioxide gas",
+    "Glucose and oxygen gas",
+    "Water and a lot of ATP"
+   ],
+   "correct": "Lactic acid and a little ATP",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q15",
+   "text": "Cucumber slices are soaked in salty vinegar for atchara and become limp. What happened?",
+   "options": [
+    "Water left the cucumber cells by osmosis",
+    "Salt entered and made the cells swell",
+    "Vinegar added more water into the cucumber",
+    "Heat in the jar cooked the cucumber"
+   ],
+   "correct": "Water left the cucumber cells by osmosis",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q16",
+   "text": "A person with anemia has too little hemoglobin. Which effect on their cells is MOST likely?",
+   "options": [
+    "Less oxygen arrives, so less ATP is made",
+    "More glucose enters every cell at once",
+    "Cells switch to doing photosynthesis",
+    "Mitochondria start making their own hemoglobin"
+   ],
+   "correct": "Less oxygen arrives, so less ATP is made",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q17",
+   "text": "Which tissue carries water and minerals from roots to leaves?",
+   "options": [
+    "Xylem",
+    "Phloem",
+    "Epidermis",
+    "Cuticle"
+   ],
+   "correct": "Xylem",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "What are stomata?",
+   "options": [
+    "Pores on leaves for gas exchange",
+    "Tubes that carry sugar downward",
+    "Hairs on roots that take in water",
+    "Cells that store starch in roots"
+   ],
+   "correct": "Pores on leaves for gas exchange",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q19",
+   "text": "In plant transport, which part is usually a SOURCE of sugar?",
+   "options": [
+    "Mature leaves",
+    "Growing fruits",
+    "Storage roots",
+    "New flower buds"
+   ],
+   "correct": "Mature leaves",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q20",
+   "text": "Which condition speeds up transpiration the MOST?",
+   "options": [
+    "Hot, dry and windy weather",
+    "Cool, humid and still air",
+    "Night time with no sunlight",
+    "Rainy days with full clouds"
+   ],
+   "correct": "Hot, dry and windy weather",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q21",
+   "text": "Why does wood make up most of a tree trunk?",
+   "options": [
+    "Old xylem builds up and supports the tree",
+    "Phloem hardens into wood every season",
+    "Leaves fall and are stored inside the trunk",
+    "Roots grow upward and fill the trunk"
+   ],
+   "correct": "Old xylem builds up and supports the tree",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q22",
+   "text": "Celery is placed in red-colored water. After a day, red lines appear in its stalk. What do these lines show?",
+   "options": [
+    "The xylem carried water up the stalk",
+    "The phloem carried sugar to the roots",
+    "The stomata absorbed the colored water",
+    "The leaves made the red color by themselves"
+   ],
+   "correct": "The xylem carried water up the stalk",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q23",
+   "text": "A kamote plant's leaves are all eaten by pests, and its storage roots stop growing. Which explanation BEST links the organs?",
+   "options": [
+    "Without leaves, no sugar is made and sent to the roots",
+    "Without leaves, the roots absorb too much water",
+    "Without leaves, the xylem carries sugar upward",
+    "Without leaves, the roots start photosynthesizing underground"
+   ],
+   "correct": "Without leaves, no sugar is made and sent to the roots",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q24",
+   "text": "When body temperature rises, what does the hypothalamus trigger?",
+   "options": [
+    "Sweating and widening of skin blood vessels",
+    "Shivering and narrowing of blood vessels",
+    "More thyroid hormone to raise metabolism",
+    "Goosebumps to trap warm air near the skin surface"
+   ],
+   "correct": "Sweating and widening of skin blood vessels",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q25",
+   "text": "Which is part of the FIRST line of defense?",
+   "options": [
+    "Skin and mucus",
+    "Antibodies",
+    "Memory B cells",
+    "Fever"
+   ],
+   "correct": "Skin and mucus",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q26",
+   "text": "What do memory cells do?",
+   "options": [
+    "Respond quickly if the same germ returns",
+    "Store food energy for the whole immune system",
+    "Carry oxygen to the lymph nodes",
+    "Make the skin thicker against germs"
+   ],
+   "correct": "Respond quickly if the same germ returns",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q27",
+   "text": "Which describes a torn ACL?",
+   "options": [
+    "A damaged knee ligament that makes the knee unstable",
+    "A broken arm bone that heals by itself within a few days",
+    "A lung infection that causes heavy coughing",
+    "A burst blood vessel in the brain during sleep"
+   ],
+   "correct": "A damaged knee ligament that makes the knee unstable",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q28",
+   "text": "Why does the body use BOTH nerves and hormones to control temperature?",
+   "options": [
+    "Nerves act fast; hormones give longer-lasting control",
+    "Hormones act fast; nerves give longer-lasting control",
+    "Each system works only during one time of day",
+    "Both systems do exactly the same thing at once"
+   ],
+   "correct": "Nerves act fast; hormones give longer-lasting control",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q29",
+   "text": "After a measles outbreak, unvaccinated children got sick far more than vaccinated ones. What is the BEST conclusion?",
+   "options": [
+    "The vaccine helped build protective immunity",
+    "Measles only infects children who do not eat",
+    "Vaccinated children were never exposed at all",
+    "The vaccine itself caused the measles outbreak"
+   ],
+   "correct": "The vaccine helped build protective immunity",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q30",
+   "text": "A parent says, \"My child is healthy, so vaccines are unnecessary.\" Which response is MOST scientifically sound?",
+   "options": [
+    "Healthy kids can still catch serious diseases; vaccines prevent this",
+    "Healthy children never catch diseases, so the parent is correct",
+    "Vaccines are only useful after a child is already very sick in bed",
+    "Vaccines work only for adults, so the parent is correct"
+   ],
+   "correct": "Healthy kids can still catch serious diseases; vaccines prevent this",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "r2-st2-01",
+   "text": "The small intestine has many villi to",
+   "options": [
+    "absorb more food through a larger surface",
+    "store extra food for the body to use later",
+    "produce new red blood cells for the body",
+    "pump blood through the whole digestive tract"
+   ],
+   "correct": "absorb more food through a larger surface",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-02",
+   "text": "The organ system that moves blood throughout the body is the",
+   "options": [
+    "circulatory system",
+    "digestive system",
+    "respiratory system",
+    "excretory system"
+   ],
+   "correct": "circulatory system",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-03",
+   "text": "The organ system that removes wastes like urea through the kidneys is the",
+   "options": [
+    "excretory system",
+    "nervous system",
+    "muscular system",
+    "respiratory system"
+   ],
+   "correct": "excretory system",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-04",
+   "text": "The respiratory and circulatory systems work together to",
+   "options": [
+    "deliver oxygen and remove carbon dioxide",
+    "digest food and remove the fecal waste",
+    "move the bones and protect the organs",
+    "control the body temperature only"
+   ],
+   "correct": "deliver oxygen and remove carbon dioxide",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-05",
+   "text": "Emphysema affects the whole body because damaged alveoli",
+   "options": [
+    "reduce the oxygen that reaches the blood",
+    "increase the oxygen carried in the blood",
+    "stop the heart from beating at all times",
+    "make all the bones weaker right away"
+   ],
+   "correct": "reduce the oxygen that reaches the blood",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-06",
+   "text": "In a structure–function diagram of the lungs, which pair is correct?",
+   "options": [
+    "Thin alveoli walls — fast gas exchange",
+    "Thick alveoli walls — slower gas exchange",
+    "Long bones — fast gas exchange",
+    "Hard enamel — fast gas exchange"
+   ],
+   "correct": "Thin alveoli walls — fast gas exchange",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-07",
+   "text": "A person's kidneys fail. Which other system is most directly affected?",
+   "options": [
+    "Circulatory — wastes build up in blood",
+    "Skeletal, because bones stop growing",
+    "Integumentary, because hair turns gray",
+    "Reproductive, because cells stop dividing"
+   ],
+   "correct": "Circulatory — wastes build up in blood",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-08",
+   "text": "A student's diagram shows the heart but not the blood vessels. What is the best feedback?",
+   "options": [
+    "Add the vessels to show the connections",
+    "Remove the heart to make it simpler",
+    "Color the heart red and keep it as is",
+    "Add the stomach to fill the space"
+   ],
+   "correct": "Add the vessels to show the connections",
+   "competency": "GENSCI-11-T2-W5-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-09",
+   "text": "Movement of particles from high to low concentration without energy is",
+   "options": [
+    "diffusion",
+    "active transport",
+    "endocytosis",
+    "exocytosis"
+   ],
+   "correct": "diffusion",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-10",
+   "text": "Active transport differs from diffusion because it",
+   "options": [
+    "uses energy to move particles against a gradient",
+    "needs no energy at all to move any particle",
+    "moves only water molecules across the wall",
+    "happens only in dead and dried-out cells"
+   ],
+   "correct": "uses energy to move particles against a gradient",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-11",
+   "text": "Cucumber slices become limp in salted water because water",
+   "options": [
+    "moves out of the cells by osmosis",
+    "moves into the cells by osmosis",
+    "turns into salt inside the cells",
+    "freezes inside the cells"
+   ],
+   "correct": "moves out of the cells by osmosis",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-12",
+   "text": "The first stage of cellular respiration, which happens in the cytoplasm, is",
+   "options": [
+    "glycolysis",
+    "the Krebs cycle",
+    "electron transport chain",
+    "photosynthesis"
+   ],
+   "correct": "glycolysis",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-13",
+   "text": "Muscle and heart cells have many mitochondria because they",
+   "options": [
+    "need a lot of ATP for work",
+    "store fat for the whole body",
+    "make glucose using sunlight",
+    "have no nucleus inside them"
+   ],
+   "correct": "need a lot of ATP for work",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-14",
+   "text": "Iron in the diet is important for cells because it",
+   "options": [
+    "helps blood carry oxygen to cells",
+    "gives cells their green color",
+    "builds the cell wall of animals",
+    "is the main source of energy"
+   ],
+   "correct": "helps blood carry oxygen to cells",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-15",
+   "text": "A person with anemia feels tired easily. Which explains it?",
+   "options": [
+    "Fewer red cells carry oxygen to make ATP",
+    "Too much oxygen reaches the muscles during rest",
+    "The cells make far too much glucose each day",
+    "The heart pumps too much blood to the brain"
+   ],
+   "correct": "Fewer red cells carry oxygen to make ATP",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-16",
+   "text": "A friend skips meals to \"save energy\". Which reply is most accurate?",
+   "options": [
+    "Cells need food to make ATP for all activities",
+    "Cells make ATP from air only, so food is not needed",
+    "Skipping meals makes cells store more energy",
+    "ATP is made only when we sleep"
+   ],
+   "correct": "Cells need food to make ATP for all activities",
+   "competency": "GENSCI-11-T2-W6-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-17",
+   "text": "In plants, a \"source\" is a part that",
+   "options": [
+    "makes or releases sugar",
+    "stores water only",
+    "absorbs light only at night",
+    "uses sugar but makes none"
+   ],
+   "correct": "makes or releases sugar",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-18",
+   "text": "The loss of water vapor from leaves is called",
+   "options": [
+    "transpiration",
+    "respiration",
+    "germination",
+    "guttation"
+   ],
+   "correct": "transpiration",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-19",
+   "text": "Water moves up a tall tree mainly because transpiration",
+   "options": [
+    "pulls a column of water upward",
+    "pushes water down to the roots",
+    "creates sugar in the roots",
+    "stops water from entering roots"
+   ],
+   "correct": "pulls a column of water upward",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-20",
+   "text": "Water vapor leaves the leaf through tiny pores called",
+   "options": [
+    "stomata",
+    "xylem vessels",
+    "root hairs",
+    "phloem tubes"
+   ],
+   "correct": "stomata",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-21",
+   "text": "A tree dies after its bark is removed in a ring (girdling) because",
+   "options": [
+    "sugars can no longer reach the roots",
+    "water can no longer reach the leaves",
+    "the leaves can no longer make oxygen",
+    "the roots grow too fast to support it"
+   ],
+   "correct": "sugars can no longer reach the roots",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-22",
+   "text": "Rice seedlings wilt right after transplanting. What is the best explanation?",
+   "options": [
+    "Damaged roots take in less water at first",
+    "The leaves made too much glucose",
+    "The phloem carries water too fast",
+    "The stomata closed permanently"
+   ],
+   "correct": "Damaged roots take in less water at first",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-23",
+   "text": "Which fertilizer advice is best for a farmer whose plants have weak growth?",
+   "options": [
+    "Use N, P and K fertilizer in the right amounts",
+    "Use as much fertilizer as possible all at once",
+    "Use table salt to make the plants grow stronger",
+    "Stop watering so the roots will grow deeper"
+   ],
+   "correct": "Use N, P and K fertilizer in the right amounts",
+   "competency": "GENSCI-11-T2-W7-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-24",
+   "text": "When the body is too hot, blood vessels in the skin",
+   "options": [
+    "widen (vasodilation) to release heat",
+    "narrow (vasoconstriction) to keep heat",
+    "stop carrying blood completely",
+    "turn the skin blue to cool it"
+   ],
+   "correct": "widen (vasodilation) to release heat",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-25",
+   "text": "Negative feedback in homeostasis",
+   "options": [
+    "reverses a change to return to normal",
+    "makes a change grow bigger and bigger",
+    "stops all body processes for a while",
+    "happens only while a person is asleep"
+   ],
+   "correct": "reverses a change to return to normal",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-26",
+   "text": "Compared with the nervous system, the endocrine system acts",
+   "options": [
+    "more slowly but for a longer time",
+    "faster and for a much shorter time",
+    "only while the person is asleep",
+    "without using any hormones at all"
+   ],
+   "correct": "more slowly but for a longer time",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-27",
+   "text": "Proteins made by the immune system to fight specific germs are",
+   "options": [
+    "antibodies",
+    "enzymes",
+    "hormones",
+    "vitamins"
+   ],
+   "correct": "antibodies",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-28",
+   "text": "Lymph nodes help fight infection because they",
+   "options": [
+    "filter lymph and hold immune cells",
+    "pump blood to the whole body",
+    "digest food for the white cells",
+    "store extra oxygen for later"
+   ],
+   "correct": "filter lymph and hold immune cells",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-29",
+   "text": "A town has low measles vaccination rates. Which plan best protects the community?",
+   "options": [
+    "Raise vaccination to reach herd immunity",
+    "Wait until most people catch measles",
+    "Give antibiotics to everyone each week",
+    "Close all schools for the whole year"
+   ],
+   "correct": "Raise vaccination to reach herd immunity",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Evaluating",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-st2-30",
+   "text": "A student shivers in cold rain. What is shivering for?",
+   "options": [
+    "Muscles contract to produce heat",
+    "Muscles relax to release heat",
+    "Sweat glands cool the skin faster",
+    "Blood vessels widen to lose heat"
+   ],
+   "correct": "Muscles contract to produce heat",
+   "competency": "GENSCI-11-T2-W8-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20",
+  "q21",
+  "q22",
+  "q23",
+  "q24",
+  "q25",
+  "q26",
+  "q27",
+  "q28",
+  "q29",
+  "q30"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

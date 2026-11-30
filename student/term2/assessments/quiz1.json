@@ -1,272 +1,575 @@
 {
-  "title": "Quiz 1 — Chemical Reactions in Everyday Lives",
-  "coverage": "Weeks 1–2",
-  "competencies": [
-    "GENSCI-11-T2-W1-C1",
-    "GENSCI-11-T2-W2-C1"
-  ],
-  "items": 20,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "Which reaction type breaks ONE compound into two or more simpler substances?",
-      "options": [
-        "Decomposition",
-        "Combustion",
-        "Acid + metal",
-        "Acid + carbonate"
-      ],
-      "correct": "Decomposition",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q2",
-      "text": "What gas forms when an acid reacts with a metal such as zinc?",
-      "options": [
-        "Hydrogen",
-        "Oxygen",
-        "Carbon dioxide",
-        "Chlorine"
-      ],
-      "correct": "Hydrogen",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q3",
-      "text": "Which of these is a CHEMICAL change?",
-      "options": [
-        "Rice cooking and turning soft and sticky",
-        "Ice cubes melting in a tall glass of juice",
-        "Sugar dissolving in a cup of hot tea",
-        "A plastic bottle being crushed flat"
-      ],
-      "correct": "Rice cooking and turning soft and sticky",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "Why does baking soda fizz when vinegar is poured on it?",
-      "options": [
-        "The acid and carbonate react to release CO₂",
-        "The vinegar boils as soon as it touches the soda",
-        "Air trapped in the powder is pushed out",
-        "The soda melts into water and then foams"
-      ],
-      "correct": "The acid and carbonate react to release CO₂",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q5",
-      "text": "A candle burns with a steady flame. Which reaction type is this?",
-      "options": [
-        "Combustion",
-        "Decomposition",
-        "Acid + metal",
-        "Neutralization only"
-      ],
-      "correct": "Combustion",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q6",
-      "text": "Why is a yellow, sooty LPG flame a warning sign?",
-      "options": [
-        "It shows incomplete combustion, which can make CO",
-        "It shows the tank is too full of fresh fuel to burn well",
-        "It shows the flame is hotter and much safer",
-        "It shows the gas is turning into pure water"
-      ],
-      "correct": "It shows incomplete combustion, which can make CO",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q7",
-      "text": "Hydrogen peroxide fizzing on a wound gives off which gas?",
-      "options": [
-        "Oxygen",
-        "Hydrogen",
-        "Chlorine",
-        "Nitrogen"
-      ],
-      "correct": "Oxygen",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q8",
-      "text": "A student adds dilute hydrochloric acid to crushed eggshells and holds a burning splint at the mouth of the tube. What will happen?",
-      "options": [
-        "The flame goes out, because CO₂ formed",
-        "The gas pops loudly, because hydrogen formed",
-        "The flame glows brighter, because oxygen formed",
-        "Nothing happens, since eggshells cannot react"
-      ],
-      "correct": "The flame goes out, because CO₂ formed",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q9",
-      "text": "Which product would you use to remove white scale (calcium carbonate) from a kettle, and why?",
-      "options": [
-        "Vinegar, because acid reacts with carbonate",
-        "Salt water, because salt dissolves all minerals",
-        "Cooking oil, because oil softens the scale layer",
-        "Bleach, because it reacts with metal to clean it"
-      ],
-      "correct": "Vinegar, because acid reacts with carbonate",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q10",
-      "text": "A family uses a charcoal stove inside a closed room during a storm. What is the GREATEST danger, and why?",
-      "options": [
-        "Carbon monoxide, from incomplete combustion",
-        "Hydrogen gas, from charcoal reacting with rain",
-        "Oxygen gas, from the charcoal breaking down",
-        "Chlorine gas, from salt in the cooking food"
-      ],
-      "correct": "Carbon monoxide, from incomplete combustion",
-      "competency": "GENSCI-11-T2-W1-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q11",
-      "text": "Why must you change only the coefficients, not the subscripts, when balancing an equation?",
-      "options": [
-        "Changing subscripts makes a different substance",
-        "Subscripts are too small to be changed easily by hand",
-        "Coefficients always have to be odd numbers",
-        "Subscripts show the speed of the reaction"
-      ],
-      "correct": "Changing subscripts makes a different substance",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q12",
-      "text": "What are the REACTANTS of photosynthesis?",
-      "options": [
-        "Carbon dioxide and water",
-        "Glucose and oxygen gas",
-        "Oxygen and water vapor",
-        "Glucose and carbon dioxide"
-      ],
-      "correct": "Carbon dioxide and water",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q13",
-      "text": "In which organelle does most cellular respiration happen?",
-      "options": [
-        "Mitochondria",
-        "Chloroplasts",
-        "Ribosomes",
-        "Nucleus"
-      ],
-      "correct": "Mitochondria",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "Why are photosynthesis and respiration called opposite processes?",
-      "options": [
-        "The products of one are the reactants of the other",
-        "Both need sunlight and happen only during the daytime",
-        "Both produce glucose and release carbon dioxide",
-        "One happens in plants and the other only in rocks"
-      ],
-      "correct": "The products of one are the reactants of the other",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "What is ATP?",
-      "options": [
-        "The energy currency of the cell",
-        "A sugar made in the chloroplast",
-        "A gas released during breathing",
-        "A mineral absorbed by the roots"
-      ],
-      "correct": "The energy currency of the cell",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q16",
-      "text": "Muscles burn during a hard sprint because cells make which substance when oxygen runs short?",
-      "options": [
-        "Lactic acid",
-        "Glucose",
-        "Ethanol",
-        "Oxygen gas (O₂)"
-      ],
-      "correct": "Lactic acid",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q17",
-      "text": "Which is an example of CATABOLISM?",
-      "options": [
-        "Breaking down starch into glucose",
-        "Building proteins from amino acids",
-        "Making new cells during growth",
-        "Storing extra glucose as glycogen"
-      ],
-      "correct": "Breaking down starch into glucose",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q18",
-      "text": "Which coefficients balance __CH₄ + __O₂ → __CO₂ + __H₂O?",
-      "options": [
-        "1, 2, 1, 2",
-        "1, 1, 1, 1",
-        "2, 1, 2, 1",
-        "1, 3, 1, 3"
-      ],
-      "correct": "1, 2, 1, 2",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q19",
-      "text": "A sealed jar has a plant and a mouse. In bright light both stay healthy for a while; in darkness the mouse weakens sooner. What BEST explains this?",
-      "options": [
-        "In darkness the plant stops making oxygen but still uses it",
-        "In darkness the plant makes more oxygen for the mouse",
-        "In darkness the mouse stops respiring and saves all its oxygen",
-        "In darkness carbon dioxide turns back into oxygen"
-      ],
-      "correct": "In darkness the plant stops making oxygen but still uses it",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q20",
-      "text": "Yeast is added to two cups of sugar water. Cup A is warm; Cup B is ice-cold. Cup A foams much more. What is the BEST conclusion?",
-      "options": [
-        "Warmth speeds up yeast fermentation, making more CO₂",
-        "Cold water dissolves more CO₂, so it makes more foam",
-        "Sugar only dissolves in warm water, not in cold water",
-        "Yeast performs photosynthesis faster in warm water"
-      ],
-      "correct": "Warmth speeds up yeast fermentation, making more CO₂",
-      "competency": "GENSCI-11-T2-W2-C1",
-      "bloomLevel": "Analyzing"
-    }
-  ]
+ "title": "Quiz 1 — Chemical Reactions in Everyday Lives",
+ "coverage": "Weeks 1–2",
+ "competencies": [
+  "GENSCI-11-T2-W1-C1",
+  "GENSCI-11-T2-W2-C1"
+ ],
+ "items": 20,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which reaction type breaks ONE compound into two or more simpler substances?",
+   "options": [
+    "Decomposition",
+    "Combustion",
+    "Acid + metal",
+    "Acid + carbonate"
+   ],
+   "correct": "Decomposition",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q2",
+   "text": "What gas forms when an acid reacts with a metal such as zinc?",
+   "options": [
+    "Hydrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Chlorine"
+   ],
+   "correct": "Hydrogen",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q3",
+   "text": "Which of these is a CHEMICAL change?",
+   "options": [
+    "Rice cooking and turning soft and sticky",
+    "Ice cubes melting in a tall glass of juice",
+    "Sugar dissolving in a cup of hot tea",
+    "A plastic bottle being crushed flat"
+   ],
+   "correct": "Rice cooking and turning soft and sticky",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "Why does baking soda fizz when vinegar is poured on it?",
+   "options": [
+    "The acid and carbonate react to release CO₂",
+    "The vinegar boils as soon as it touches the soda",
+    "Air trapped in the powder is pushed out",
+    "The soda melts into water and then foams"
+   ],
+   "correct": "The acid and carbonate react to release CO₂",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q5",
+   "text": "A candle burns with a steady flame. Which reaction type is this?",
+   "options": [
+    "Combustion",
+    "Decomposition",
+    "Acid + metal",
+    "Neutralization only"
+   ],
+   "correct": "Combustion",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q6",
+   "text": "Why is a yellow, sooty LPG flame a warning sign?",
+   "options": [
+    "It shows incomplete combustion, which can make CO",
+    "It shows the tank is too full of fresh fuel to burn well",
+    "It shows the flame is hotter and much safer",
+    "It shows the gas is turning into pure water"
+   ],
+   "correct": "It shows incomplete combustion, which can make CO",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q7",
+   "text": "Hydrogen peroxide fizzing on a wound gives off which gas?",
+   "options": [
+    "Oxygen",
+    "Hydrogen",
+    "Chlorine",
+    "Nitrogen"
+   ],
+   "correct": "Oxygen",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q8",
+   "text": "A student adds dilute hydrochloric acid to crushed eggshells and holds a burning splint at the mouth of the tube. What will happen?",
+   "options": [
+    "The flame goes out, because CO₂ formed",
+    "The gas pops loudly, because hydrogen formed",
+    "The flame glows brighter, because oxygen formed",
+    "Nothing happens, since eggshells cannot react"
+   ],
+   "correct": "The flame goes out, because CO₂ formed",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q9",
+   "text": "Which product would you use to remove white scale (calcium carbonate) from a kettle, and why?",
+   "options": [
+    "Vinegar, because acid reacts with carbonate",
+    "Salt water, because salt dissolves all minerals",
+    "Cooking oil, because oil softens the scale layer",
+    "Bleach, because it reacts with metal to clean it"
+   ],
+   "correct": "Vinegar, because acid reacts with carbonate",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q10",
+   "text": "A family uses a charcoal stove inside a closed room during a storm. What is the GREATEST danger, and why?",
+   "options": [
+    "Carbon monoxide, from incomplete combustion",
+    "Hydrogen gas, from charcoal reacting with rain",
+    "Oxygen gas, from the charcoal breaking down",
+    "Chlorine gas, from salt in the cooking food"
+   ],
+   "correct": "Carbon monoxide, from incomplete combustion",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q11",
+   "text": "Why must you change only the coefficients, not the subscripts, when balancing an equation?",
+   "options": [
+    "Changing subscripts makes a different substance",
+    "Subscripts are too small to be changed easily by hand",
+    "Coefficients always have to be odd numbers",
+    "Subscripts show the speed of the reaction"
+   ],
+   "correct": "Changing subscripts makes a different substance",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q12",
+   "text": "What are the REACTANTS of photosynthesis?",
+   "options": [
+    "Carbon dioxide and water",
+    "Glucose and oxygen gas",
+    "Oxygen and water vapor",
+    "Glucose and carbon dioxide"
+   ],
+   "correct": "Carbon dioxide and water",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q13",
+   "text": "In which organelle does most cellular respiration happen?",
+   "options": [
+    "Mitochondria",
+    "Chloroplasts",
+    "Ribosomes",
+    "Nucleus"
+   ],
+   "correct": "Mitochondria",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "Why are photosynthesis and respiration called opposite processes?",
+   "options": [
+    "The products of one are the reactants of the other",
+    "Both need sunlight and happen only during the daytime",
+    "Both produce glucose and release carbon dioxide",
+    "One happens in plants and the other only in rocks"
+   ],
+   "correct": "The products of one are the reactants of the other",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "What is ATP?",
+   "options": [
+    "The energy currency of the cell",
+    "A sugar made in the chloroplast",
+    "A gas released during breathing",
+    "A mineral absorbed by the roots"
+   ],
+   "correct": "The energy currency of the cell",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q16",
+   "text": "Muscles burn during a hard sprint because cells make which substance when oxygen runs short?",
+   "options": [
+    "Lactic acid",
+    "Glucose",
+    "Ethanol",
+    "Oxygen gas (O₂)"
+   ],
+   "correct": "Lactic acid",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q17",
+   "text": "Which is an example of CATABOLISM?",
+   "options": [
+    "Breaking down starch into glucose",
+    "Building proteins from amino acids",
+    "Making new cells during growth",
+    "Storing extra glucose as glycogen"
+   ],
+   "correct": "Breaking down starch into glucose",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q18",
+   "text": "Which coefficients balance __CH₄ + __O₂ → __CO₂ + __H₂O?",
+   "options": [
+    "1, 2, 1, 2",
+    "1, 1, 1, 1",
+    "2, 1, 2, 1",
+    "1, 3, 1, 3"
+   ],
+   "correct": "1, 2, 1, 2",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q19",
+   "text": "A sealed jar has a plant and a mouse. In bright light both stay healthy for a while; in darkness the mouse weakens sooner. What BEST explains this?",
+   "options": [
+    "In darkness the plant stops making oxygen but still uses it",
+    "In darkness the plant makes more oxygen for the mouse",
+    "In darkness the mouse stops respiring and saves all its oxygen",
+    "In darkness carbon dioxide turns back into oxygen"
+   ],
+   "correct": "In darkness the plant stops making oxygen but still uses it",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q20",
+   "text": "Yeast is added to two cups of sugar water. Cup A is warm; Cup B is ice-cold. Cup A foams much more. What is the BEST conclusion?",
+   "options": [
+    "Warmth speeds up yeast fermentation, making more CO₂",
+    "Cold water dissolves more CO₂, so it makes more foam",
+    "Sugar only dissolves in warm water, not in cold water",
+    "Yeast performs photosynthesis faster in warm water"
+   ],
+   "correct": "Warmth speeds up yeast fermentation, making more CO₂",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "r2-quiz1-01",
+   "text": "In a chemical reaction, the starting substances are called the",
+   "options": [
+    "reactants",
+    "products",
+    "catalysts",
+    "solutions"
+   ],
+   "correct": "reactants",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-02",
+   "text": "In a chemical reaction, the new substances formed are the",
+   "options": [
+    "products",
+    "reactants",
+    "solvents",
+    "mixtures"
+   ],
+   "correct": "products",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-03",
+   "text": "In a chemical reaction, the atoms of the reactants are",
+   "options": [
+    "rearranged to form new substances",
+    "destroyed and replaced by new atoms",
+    "changed into energy and disappear",
+    "kept in the same exact arrangement"
+   ],
+   "correct": "rearranged to form new substances",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-04",
+   "text": "Which is a sign that a chemical reaction took place?",
+   "options": [
+    "A gas forms and bubbles appear",
+    "Ice melts into liquid water",
+    "Sugar dissolves in warm water",
+    "A glass bottle breaks into pieces"
+   ],
+   "correct": "A gas forms and bubbles appear",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-05",
+   "text": "Which is a chemical change?",
+   "options": [
+    "Rice burning in a pot",
+    "Water freezing into ice",
+    "Salt dissolving in water",
+    "Paper being cut into strips"
+   ],
+   "correct": "Rice burning in a pot",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-06",
+   "text": "A reaction in which one reactant breaks down into two or more products is",
+   "options": [
+    "decomposition",
+    "combustion",
+    "acid on a metal",
+    "acid on a carbonate"
+   ],
+   "correct": "decomposition",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-07",
+   "text": "When an acid reacts with a carbonate, the gas produced is",
+   "options": [
+    "carbon dioxide",
+    "hydrogen gas",
+    "oxygen gas",
+    "chlorine gas"
+   ],
+   "correct": "carbon dioxide",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-08",
+   "text": "A student adds vinegar to baking soda and sees bubbles. Which reaction type is this?",
+   "options": [
+    "Acid on a carbonate",
+    "Acid on a metal",
+    "Complete combustion",
+    "Decomposition"
+   ],
+   "correct": "Acid on a carbonate",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-09",
+   "text": "Muriatic acid poured on dirty tiles bubbles on the cement grout. Which gas is likely forming?",
+   "options": [
+    "Carbon dioxide",
+    "Hydrogen gas",
+    "Oxygen gas",
+    "Chlorine gas"
+   ],
+   "correct": "Carbon dioxide",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-10",
+   "text": "A family's kitchen has a sooty pot bottom and a yellow flame. What is the best explanation?",
+   "options": [
+    "Too little oxygen reaches the burner",
+    "Too much oxygen reaches the burner",
+    "The LPG has turned into plain water",
+    "The pot is made of the wrong metal"
+   ],
+   "correct": "Too little oxygen reaches the burner",
+   "competency": "GENSCI-11-T2-W1-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-11",
+   "text": "In a chemical equation, the number written in front of a formula is a",
+   "options": [
+    "coefficient",
+    "subscript",
+    "product",
+    "catalyst"
+   ],
+   "correct": "coefficient",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-12",
+   "text": "In H₂O, the small 2 is called a",
+   "options": [
+    "subscript",
+    "coefficient",
+    "reactant",
+    "product"
+   ],
+   "correct": "subscript",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-13",
+   "text": "The law of conservation of mass states that in a reaction",
+   "options": [
+    "mass is neither created nor destroyed",
+    "mass is lost as heat is given off",
+    "mass doubles when gases are formed",
+    "mass depends on the color of products"
+   ],
+   "correct": "mass is neither created nor destroyed",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-14",
+   "text": "To balance a chemical equation, you may change only the",
+   "options": [
+    "coefficients",
+    "subscripts",
+    "chemical symbols",
+    "arrow direction"
+   ],
+   "correct": "coefficients",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-15",
+   "text": "Photosynthesis takes place mainly in the",
+   "options": [
+    "chloroplasts",
+    "mitochondria",
+    "nucleus",
+    "ribosomes"
+   ],
+   "correct": "chloroplasts",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-16",
+   "text": "Cellular respiration takes place mostly in the",
+   "options": [
+    "mitochondria",
+    "chloroplasts",
+    "cell wall",
+    "vacuole"
+   ],
+   "correct": "mitochondria",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-17",
+   "text": "The products of photosynthesis are",
+   "options": [
+    "glucose and oxygen",
+    "carbon dioxide and water",
+    "ATP and lactic acid",
+    "starch and nitrogen"
+   ],
+   "correct": "glucose and oxygen",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-18",
+   "text": "In 2H₂ + O₂ → 2H₂O, how many hydrogen atoms are on each side?",
+   "options": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "correct": "4",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-19",
+   "text": "Balance: __Mg + O₂ → __MgO. Which coefficients work?",
+   "options": [
+    "2 and 2",
+    "1 and 1",
+    "1 and 2",
+    "2 and 1"
+   ],
+   "correct": "2 and 2",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r2-quiz1-20",
+   "text": "A plant in a sealed jar with a mouse helps the mouse survive longer in light. Why?",
+   "options": [
+    "The plant makes oxygen the mouse uses",
+    "The plant removes all heat from the jar",
+    "The mouse makes glucose for the plant",
+    "The plant gives the mouse more water"
+   ],
+   "correct": "The plant makes oxygen the mouse uses",
+   "competency": "GENSCI-11-T2-W2-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

@@ -1,7 +1,11 @@
 /* ============================================================
    Code.gs — Google Apps Script backend for General Science App
-   Version: 1.14.0 (Finalized Term Exam)
+   Version: 1.15.0 (Remediation: retakes kept apart from the first attempt)
    ------------------------------------------------------------
+   Changelog v1.15.0:
+     - scores[term].retakes[id] = { attempts:[...] }: a retake never replaces the
+       first attempt (Item Analysis); each attempt is verified; merged by time.
+     - Oversize guard drops retake item results first.
    Changelog v1.14.0:
      - ADDED getExamBlueprint (anyone) / saveExamBlueprint / clearExamBlueprint (teacher):
        the 60 Term Exam questions the teacher finalized from the TE pool
@@ -238,7 +242,7 @@ function _dispatch(action, body) {
       case 'deleteSyncCode':         response = deleteSyncCode(body); break;
       case 'getTermAccess':          response = getTermAccess(body); break;
       case 'setTermAccess':          response = setTermAccess(body); break;
-      case 'health':                 response = { ok: true, message: 'GSA backend is running', version: '1.13.0', time: new Date().toISOString() }; break;
+      case 'health':                 response = { ok: true, message: 'GSA backend is running', version: '1.15.0', time: new Date().toISOString() }; break;
       case 'pushAttempt':            response = pushAttempt(body); break;
       case 'pullAttempts':           response = pullAttempts(body); break;
       case 'markUsedBulk':           response = markUsedBulk(body); break;
@@ -284,7 +288,7 @@ function _dispatch(action, body) {
 
 function doGet(e) {
   var action = e.parameter.action;
-  if (action === 'ping') return respond({ ok: true, service: 'GSA Sync Backend', version: '1.13.0', time: new Date().toISOString() });
+  if (action === 'ping') return respond({ ok: true, service: 'GSA Sync Backend', version: '1.15.0', time: new Date().toISOString() });
   if (action === 'count') {
     var sheet = getOrCreateSheet(CONFIG.SYNC_CODES_SHEET);
     return respond({ ok: true, totalCodes: Math.max(0, sheet.getLastRow() - 1) });
@@ -386,6 +390,17 @@ function _stripHeavy(obj) {
 function _safeJson(obj, lrn) {
   var s = JSON.stringify(obj);
   if (s.length <= 45000) return s;
+  // 1st: drop the item results of RETAKE attempts (scores stay; the first attempt keeps its items)
+  try {
+    var lite = _clone(obj);
+    Object.keys((lite && lite.scores) || {}).forEach(function (t) {
+      var rt = lite.scores[t] && lite.scores[t].retakes;
+      if (!rt) return;
+      Object.keys(rt).forEach(function (id) { (rt[id].attempts || []).forEach(function (a) { if (a) delete a.itemResults; }); });
+    });
+    s = JSON.stringify(lite);
+    if (s.length <= 45000) { logAction('syncStudentProgress', lrn, '', 'oversize', 'retake items stripped, len=' + s.length); return s; }
+  } catch (e) {}
   s = JSON.stringify(_stripHeavy(obj));
   logAction('syncStudentProgress', lrn, '', 'oversize', 'progress stripped, len=' + s.length);
   if (s.length > 49000) throw new Error('Progress data too large to store.');
@@ -596,6 +611,10 @@ function _mergeProgressData(existing, incoming) {
         Object.keys(incTypeScores).forEach(function (id) {
           var inc = incTypeScores[id];
           if (!inc || typeof inc !== 'object') return;
+          if (type === 'retakes') {
+            merged.scores[term][type][id] = _mergeRetakes(merged.scores[term][type][id], _verifyRetakes(term, id, inc));
+            return;
+          }
           if (type === 'quizzes' || type === 'st' || type === 'te') inc = _verifyGraded(term, type === 'te' ? 'te' : id, inc);
           merged.scores[term][type][id] = mergeScoreEntry(merged.scores[term][type][id], inc);
         });
@@ -714,6 +733,43 @@ function _verifyGraded(term, id, rec) {
   out.total = total;
   out.percent = Math.round(correct / total * 100);
   out.passed = out.percent >= 70;
+  return out;
+}
+
+/* ===== RETAKES (v1.15.0) — keep in sync with assets/js/retake.js (Retake.merge) =====
+ * scores[term].retakes[id] = { attempts:[{n, score, total, percent, passed, timestamp,
+ *   formIds, formCode, weak, itemResults, source, keyRev}], extraAllowed, practice, updatedAt }
+ * The main record (scores[term][bucket][id]) stays the FIRST attempt. */
+function _verifyRetakes(term, id, rr) {
+  if (!rr || typeof rr !== 'object' || !Array.isArray(rr.attempts)) return rr;
+  var out = _clone(rr);
+  out.attempts = out.attempts.map(function (a) {
+    if (!a || typeof a !== 'object') return a;
+    var v = _verifyGraded(term, id, a);
+    v.passed = v.percent >= CONFIG_PASS_();
+    return v;
+  });
+  return out;
+}
+function CONFIG_PASS_() { return 70; }
+function _mergeRetakes(a, b) {
+  if (!a || typeof a !== 'object') return b || a;
+  if (!b || typeof b !== 'object') return a;
+  var seen = {}, all = [];
+  (a.attempts || []).concat(b.attempts || []).forEach(function (x) {
+    if (!x || typeof x !== 'object') return;
+    var tt = Date.parse(x.timestamp || ''); var k = isNaN(tt) ? String(x.timestamp || '') : String(Math.floor(tt / 1000));
+    if (seen[k]) { if (!seen[k].formCode && x.formCode) Object.keys(x).forEach(function (q) { seen[k][q] = x[q]; }); return; }
+    seen[k] = _clone(x); all.push(seen[k]);
+  });
+  all.sort(function (x, y) { return _tsOf(x.timestamp) - _tsOf(y.timestamp); });
+  all.forEach(function (x, i) { x.n = i + 1; });
+  var out = { attempts: all };
+  out.extraAllowed = Math.max(Number(a.extraAllowed) || 0, Number(b.extraAllowed) || 0);
+  var pa = a.practice, pb = b.practice;
+  var p = (_tsOf(pa) >= _tsOf(pb) ? pa : pb) || null;
+  if (p) out.practice = p;
+  out.updatedAt = new Date().toISOString();
   return out;
 }
 

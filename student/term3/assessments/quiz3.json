@@ -1,275 +1,578 @@
 {
-  "title": "Quiz 3 — Earth Materials, Geohazards & PAGASA",
-  "coverage": "Weeks 5–9",
-  "competencies": [
-    "GENSCI-11-T3-W5-C1",
-    "GENSCI-11-T3-W6-C1",
-    "GENSCI-11-T3-W7-C1",
-    "GENSCI-11-T3-W8-C1",
-    "GENSCI-11-T3-W9-C1"
-  ],
-  "items": 20,
-  "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
-  "questions": [
-    {
-      "id": "q1",
-      "text": "Which rock type forms when magma or lava cools?",
-      "options": [
-        "Igneous",
-        "Sedimentary rock",
-        "Metamorphic rock",
-        "Organic sediment"
-      ],
-      "correct": "Igneous",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q2",
-      "text": "Which Philippine province is famous for marble?",
-      "options": [
-        "Romblon",
-        "Benguet",
-        "Batanes",
-        "Surigao del Norte"
-      ],
-      "correct": "Romblon",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q3",
-      "text": "Why is loam the best soil for most crops?",
-      "options": [
-        "It drains well yet holds water",
-        "It is made almost entirely of sand",
-        "It is sticky clay that holds all water",
-        "It has no organic matter to rot roots"
-      ],
-      "correct": "It drains well yet holds water",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q4",
-      "text": "A mineral sample fizzes when dilute acid is dropped on it. What can you conclude?",
-      "options": [
-        "It contains a carbonate like calcite",
-        "It is made of pure gold metal inside",
-        "It is a type of quartz crystal only",
-        "It is a soft clay mineral from rivers"
-      ],
-      "correct": "It contains a carbonate like calcite",
-      "competency": "GENSCI-11-T3-W5-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q5",
-      "text": "Which agency raises volcano alert levels in the Philippines?",
-      "options": [
-        "PHIVOLCS",
-        "PAGASA (DOST)",
-        "DENR-MGB",
-        "NDRRMC-OCD"
-      ],
-      "correct": "PHIVOLCS",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q6",
-      "text": "What is a lahar?",
-      "options": [
-        "A volcanic mudflow",
-        "A hot cloud of gas",
-        "A crack in the crust",
-        "A wave from an earthquake"
-      ],
-      "correct": "A volcanic mudflow",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q7",
-      "text": "Which is a natural warning sign of a tsunami?",
-      "options": [
-        "The sea suddenly pulls back",
-        "A rainbow forming over the bay",
-        "Calm water at sunset",
-        "Cool breeze from land"
-      ],
-      "correct": "The sea suddenly pulls back",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q8",
-      "text": "Coastal wells are turning salty while the land nearby is slowly sinking. Which single cause BEST explains both?",
-      "options": [
-        "Over-pumping groundwater",
-        "Heavy typhoon rainfall each year",
-        "Planting too many mangrove trees",
-        "Volcanic ash falling on the town"
-      ],
-      "correct": "Over-pumping groundwater",
-      "competency": "GENSCI-11-T3-W6-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q9",
-      "text": "What is a storm surge?",
-      "options": [
-        "Seawater pushed ashore by a storm",
-        "Rain falling very hard for an hour",
-        "A crack forming on a steep hillside",
-        "A wave caused by an undersea quake"
-      ],
-      "correct": "Seawater pushed ashore by a storm",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q10",
-      "text": "Which part of a typhoon has the strongest winds?",
-      "options": [
-        "The eyewall",
-        "The calm eye",
-        "The outer bands",
-        "The trailing edge"
-      ],
-      "correct": "The eyewall",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q11",
-      "text": "Signal No. 2 is raised, but PAGASA also issues a Red rainfall warning for your low-lying area. What should you do?",
-      "options": [
-        "Evacuate — serious flooding is expected",
-        "Stay home — Signal No. 2 means low danger",
-        "Wait — only Signal No. 5 needs evacuation",
-        "Go outside to check how high the river is"
-      ],
-      "correct": "Evacuate — serious flooding is expected",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Applying"
-    },
-    {
-      "id": "q12",
-      "text": "Why did the storm surge during Typhoon Yolanda cause so much damage in Tacloban?",
-      "options": [
-        "Strong winds pushed water into a shallow, narrow bay",
-        "An earthquake happened at the very same time in the bay",
-        "The typhoon was very weak but stayed for a month",
-        "Mangroves along the coast made the waves stronger"
-      ],
-      "correct": "Strong winds pushed water into a shallow, narrow bay",
-      "competency": "GENSCI-11-T3-W7-C1",
-      "bloomLevel": "Analyzing"
-    },
-    {
-      "id": "q13",
-      "text": "What is an ipo-ipo?",
-      "options": [
-        "A small, intense whirlwind",
-        "A long dry period in summer",
-        "A volcanic mudflow on slopes",
-        "A large wave from the open sea"
-      ],
-      "correct": "A small, intense whirlwind",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q14",
-      "text": "Which activity MOST increases landslide risk?",
-      "options": [
-        "Clearing trees on steep slopes",
-        "Planting bamboo along the riverbanks",
-        "Terracing slopes for farming",
-        "Building drains along slopes"
-      ],
-      "correct": "Clearing trees on steep slopes",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q15",
-      "text": "When does a hazard become a disaster?",
-      "options": [
-        "When it badly hurts a vulnerable community",
-        "Whenever it happens far out at sea, away from land",
-        "Only when it is caused by humans",
-        "Every time PAGASA names a typhoon"
-      ],
-      "correct": "When it badly hurts a vulnerable community",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q16",
-      "text": "A city plans to fill a wetland to build a mall. Which judgment about flood risk is BEST?",
-      "options": [
-        "Risky — wetlands store floodwater",
-        "Safe — wetlands cause most floods",
-        "Safe — malls absorb rainwater well",
-        "Risky — but only for the mall itself"
-      ],
-      "correct": "Risky — wetlands store floodwater",
-      "competency": "GENSCI-11-T3-W8-C1",
-      "bloomLevel": "Evaluating"
-    },
-    {
-      "id": "q17",
-      "text": "What does the heat index measure?",
-      "options": [
-        "How hot it feels",
-        "Ground temperature",
-        "Hours of sunlight",
-        "Wind speed only"
-      ],
-      "correct": "How hot it feels",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q18",
-      "text": "Which heat index range is labeled DANGER by PAGASA?",
-      "options": [
-        "42–51 °C",
-        "27–32 °C",
-        "33–41 °C",
-        "20–26 °C"
-      ],
-      "correct": "42–51 °C",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Remembering"
-    },
-    {
-      "id": "q19",
-      "text": "What does PAGASA's iHeatMap show?",
-      "options": [
-        "Current and forecast heat index by place",
-        "Earthquake epicenters across the country",
-        "Water levels of rivers and dams each hour",
-        "Volcano alert levels for every province"
-      ],
-      "correct": "Current and forecast heat index by place",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Understanding"
-    },
-    {
-      "id": "q20",
-      "text": "The iHeatMap forecasts a heat index of 44 °C at 1 p.m. in your town. When should a school schedule its outdoor sports practice?",
-      "options": [
-        "Early morning, before the hottest hours",
-        "At 1 p.m., when the heat is at its peak",
-        "At noon, so practice ends before 1 p.m.",
-        "Any time, since heat index has no effect"
-      ],
-      "correct": "Early morning, before the hottest hours",
-      "competency": "GENSCI-11-T3-W9-C1",
-      "bloomLevel": "Applying"
-    }
-  ]
+ "title": "Quiz 3 — Earth Materials, Geohazards & PAGASA",
+ "coverage": "Weeks 5–9",
+ "competencies": [
+  "GENSCI-11-T3-W5-C1",
+  "GENSCI-11-T3-W6-C1",
+  "GENSCI-11-T3-W7-C1",
+  "GENSCI-11-T3-W8-C1",
+  "GENSCI-11-T3-W9-C1"
+ ],
+ "items": 20,
+ "revision": "2026-11 rev2 — 70:30 LOTS:HOTS, balanced choices, in-scope items only",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which rock type forms when magma or lava cools?",
+   "options": [
+    "Igneous",
+    "Sedimentary rock",
+    "Metamorphic rock",
+    "Organic sediment"
+   ],
+   "correct": "Igneous",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q2",
+   "text": "Which Philippine province is famous for marble?",
+   "options": [
+    "Romblon",
+    "Benguet",
+    "Batanes",
+    "Surigao del Norte"
+   ],
+   "correct": "Romblon",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q3",
+   "text": "Why is loam the best soil for most crops?",
+   "options": [
+    "It drains well yet holds water",
+    "It is made almost entirely of sand",
+    "It is sticky clay that holds all water",
+    "It has no organic matter to rot roots"
+   ],
+   "correct": "It drains well yet holds water",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q4",
+   "text": "A mineral sample fizzes when dilute acid is dropped on it. What can you conclude?",
+   "options": [
+    "It contains a carbonate like calcite",
+    "It is made of pure gold metal inside",
+    "It is a type of quartz crystal only",
+    "It is a soft clay mineral from rivers"
+   ],
+   "correct": "It contains a carbonate like calcite",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q5",
+   "text": "Which agency raises volcano alert levels in the Philippines?",
+   "options": [
+    "PHIVOLCS",
+    "PAGASA (DOST)",
+    "DENR-MGB",
+    "NDRRMC-OCD"
+   ],
+   "correct": "PHIVOLCS",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q6",
+   "text": "What is a lahar?",
+   "options": [
+    "A volcanic mudflow",
+    "A hot cloud of gas",
+    "A crack in the crust",
+    "A wave from an earthquake"
+   ],
+   "correct": "A volcanic mudflow",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q7",
+   "text": "Which is a natural warning sign of a tsunami?",
+   "options": [
+    "The sea suddenly pulls back",
+    "A rainbow forming over the bay",
+    "Calm water at sunset",
+    "Cool breeze from land"
+   ],
+   "correct": "The sea suddenly pulls back",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q8",
+   "text": "Coastal wells are turning salty while the land nearby is slowly sinking. Which single cause BEST explains both?",
+   "options": [
+    "Over-pumping groundwater",
+    "Heavy typhoon rainfall each year",
+    "Planting too many mangrove trees",
+    "Volcanic ash falling on the town"
+   ],
+   "correct": "Over-pumping groundwater",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q9",
+   "text": "What is a storm surge?",
+   "options": [
+    "Seawater pushed ashore by a storm",
+    "Rain falling very hard for an hour",
+    "A crack forming on a steep hillside",
+    "A wave caused by an undersea quake"
+   ],
+   "correct": "Seawater pushed ashore by a storm",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q10",
+   "text": "Which part of a typhoon has the strongest winds?",
+   "options": [
+    "The eyewall",
+    "The calm eye",
+    "The outer bands",
+    "The trailing edge"
+   ],
+   "correct": "The eyewall",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q11",
+   "text": "Signal No. 2 is raised, but PAGASA also issues a Red rainfall warning for your low-lying area. What should you do?",
+   "options": [
+    "Evacuate — serious flooding is expected",
+    "Stay home — Signal No. 2 means low danger",
+    "Wait — only Signal No. 5 needs evacuation",
+    "Go outside to check how high the river is"
+   ],
+   "correct": "Evacuate — serious flooding is expected",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "q12",
+   "text": "Why did the storm surge during Typhoon Yolanda cause so much damage in Tacloban?",
+   "options": [
+    "Strong winds pushed water into a shallow, narrow bay",
+    "An earthquake happened at the very same time in the bay",
+    "The typhoon was very weak but stayed for a month",
+    "Mangroves along the coast made the waves stronger"
+   ],
+   "correct": "Strong winds pushed water into a shallow, narrow bay",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Analyzing"
+  },
+  {
+   "id": "q13",
+   "text": "What is an ipo-ipo?",
+   "options": [
+    "A small, intense whirlwind",
+    "A long dry period in summer",
+    "A volcanic mudflow on slopes",
+    "A large wave from the open sea"
+   ],
+   "correct": "A small, intense whirlwind",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q14",
+   "text": "Which activity MOST increases landslide risk?",
+   "options": [
+    "Clearing trees on steep slopes",
+    "Planting bamboo along the riverbanks",
+    "Terracing slopes for farming",
+    "Building drains along slopes"
+   ],
+   "correct": "Clearing trees on steep slopes",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q15",
+   "text": "When does a hazard become a disaster?",
+   "options": [
+    "When it badly hurts a vulnerable community",
+    "Whenever it happens far out at sea, away from land",
+    "Only when it is caused by humans",
+    "Every time PAGASA names a typhoon"
+   ],
+   "correct": "When it badly hurts a vulnerable community",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q16",
+   "text": "A city plans to fill a wetland to build a mall. Which judgment about flood risk is BEST?",
+   "options": [
+    "Risky — wetlands store floodwater",
+    "Safe — wetlands cause most floods",
+    "Safe — malls absorb rainwater well",
+    "Risky — but only for the mall itself"
+   ],
+   "correct": "Risky — wetlands store floodwater",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Evaluating"
+  },
+  {
+   "id": "q17",
+   "text": "What does the heat index measure?",
+   "options": [
+    "How hot it feels",
+    "Ground temperature",
+    "Hours of sunlight",
+    "Wind speed only"
+   ],
+   "correct": "How hot it feels",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q18",
+   "text": "Which heat index range is labeled DANGER by PAGASA?",
+   "options": [
+    "42–51 °C",
+    "27–32 °C",
+    "33–41 °C",
+    "20–26 °C"
+   ],
+   "correct": "42–51 °C",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Remembering"
+  },
+  {
+   "id": "q19",
+   "text": "What does PAGASA's iHeatMap show?",
+   "options": [
+    "Current and forecast heat index by place",
+    "Earthquake epicenters across the country",
+    "Water levels of rivers and dams each hour",
+    "Volcano alert levels for every province"
+   ],
+   "correct": "Current and forecast heat index by place",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding"
+  },
+  {
+   "id": "q20",
+   "text": "The iHeatMap forecasts a heat index of 44 °C at 1 p.m. in your town. When should a school schedule its outdoor sports practice?",
+   "options": [
+    "Early morning, before the hottest hours",
+    "At 1 p.m., when the heat is at its peak",
+    "At noon, so practice ends before 1 p.m.",
+    "Any time, since heat index has no effect"
+   ],
+   "correct": "Early morning, before the hottest hours",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Applying"
+  },
+  {
+   "id": "r3-quiz3-01",
+   "text": "The resistance of a mineral to being scratched is its",
+   "options": [
+    "hardness",
+    "luster",
+    "streak",
+    "density"
+   ],
+   "correct": "hardness",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-02",
+   "text": "A mineral scratches glass but not quartz. What can you say about its hardness?",
+   "options": [
+    "Harder than glass, softer than quartz",
+    "Softer than both glass and quartz",
+    "Harder than both glass and quartz",
+    "The same hardness as soft talc"
+   ],
+   "correct": "Harder than glass, softer than quartz",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-03",
+   "text": "A rock fizzes when a drop of dilute acid is placed on it. Which rock is it likely?",
+   "options": [
+    "Limestone",
+    "Granite",
+    "Basalt",
+    "Quartzite"
+   ],
+   "correct": "Limestone",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-04",
+   "text": "Water near a mine turns orange and acidic. What is the most likely cause?",
+   "options": [
+    "Acid mine drainage from exposed rock",
+    "Rainwater carrying extra oxygen",
+    "Fish adding iron into the water",
+    "Sunlight heating up the river"
+   ],
+   "correct": "Acid mine drainage from exposed rock",
+   "competency": "GENSCI-11-T3-W5-C1",
+   "bloomLevel": "Analyzing",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-05",
+   "text": "Fast-moving clouds of hot gas and rock from a volcano are",
+   "options": [
+    "pyroclastic flows",
+    "lahars",
+    "lava domes",
+    "ash clouds only"
+   ],
+   "correct": "pyroclastic flows",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-06",
+   "text": "Mudflows of volcanic debris mixed with water are called",
+   "options": [
+    "lahars",
+    "pyroclastic flows",
+    "tsunamis",
+    "storm surges"
+   ],
+   "correct": "lahars",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-07",
+   "text": "PHIVOLCS volcano alert levels range from",
+   "options": [
+    "0 to 5",
+    "1 to 3",
+    "1 to 10",
+    "0 to 2"
+   ],
+   "correct": "0 to 5",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-08",
+   "text": "During an earthquake drill inside a classroom, what should students do?",
+   "options": [
+    "Duck, cover and hold under a sturdy desk",
+    "Run outside while the floor is shaking",
+    "Stand near the windows to watch",
+    "Use the elevator to go downstairs"
+   ],
+   "correct": "Duck, cover and hold under a sturdy desk",
+   "competency": "GENSCI-11-T3-W6-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-09",
+   "text": "Tropical cyclones form over warm ocean water of at least about",
+   "options": [
+    "26.5 °C",
+    "10.0 °C",
+    "0 °C",
+    "50 °C"
+   ],
+   "correct": "26.5 °C",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-10",
+   "text": "In the Northern Hemisphere, a typhoon's winds turn",
+   "options": [
+    "counterclockwise",
+    "clockwise",
+    "in straight lines",
+    "up and down only"
+   ],
+   "correct": "counterclockwise",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-11",
+   "text": "The calm center of a typhoon is the",
+   "options": [
+    "eye",
+    "rim",
+    "band",
+    "wall"
+   ],
+   "correct": "eye",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-12",
+   "text": "The strongest winds of a typhoon are found in the",
+   "options": [
+    "eyewall",
+    "eye",
+    "outer rain bands",
+    "area after it passes"
+   ],
+   "correct": "eyewall",
+   "competency": "GENSCI-11-T3-W7-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-13",
+   "text": "The Ifugao rice terraces are an example of",
+   "options": [
+    "people shaping landforms to farm",
+    "natural erosion with no people involved",
+    "a volcanic crater lake in the mountains",
+    "a coral reef formation along the coast"
+   ],
+   "correct": "people shaping landforms to farm",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-14",
+   "text": "Reclaiming land from Manila Bay can raise flood risk because it",
+   "options": [
+    "changes how water flows and drains",
+    "adds more mangroves along the bay",
+    "makes the bay much deeper and wider",
+    "stops all the rain over the city"
+   ],
+   "correct": "changes how water flows and drains",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-15",
+   "text": "Quarrying and mining raise hazard risk because they",
+   "options": [
+    "remove plants and weaken slopes",
+    "add trees that hold the soil in place",
+    "make the land flatter and much safer",
+    "stop the rivers from flowing at all"
+   ],
+   "correct": "remove plants and weaken slopes",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-16",
+   "text": "A barangay plans to build a school. Using the CLUP and hazard maps, where should it be?",
+   "options": [
+    "On high ground away from faults and rivers",
+    "At the foot of a steep and bare slope",
+    "Beside the river so it is easy to reach",
+    "Near the coast below the high-tide line"
+   ],
+   "correct": "On high ground away from faults and rivers",
+   "competency": "GENSCI-11-T3-W8-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-17",
+   "text": "PAGASA's iHeatMap shows",
+   "options": [
+    "the heat index across the country",
+    "earthquake locations and their depths",
+    "volcano alert levels for each region",
+    "ocean tide levels along the coasts"
+   ],
+   "correct": "the heat index across the country",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Remembering",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-18",
+   "text": "The heat index feels higher than the air temperature when",
+   "options": [
+    "humid air slows the drying of sweat",
+    "the air is dry and the wind is strong",
+    "it is raining heavily over the area",
+    "clouds block the sun completely"
+   ],
+   "correct": "humid air slows the drying of sweat",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-19",
+   "text": "An urban heat island is a city area that is",
+   "options": [
+    "warmer than its surroundings",
+    "cooler than the nearby farms",
+    "covered with snow in December",
+    "always flooded during the year"
+   ],
+   "correct": "warmer than its surroundings",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Understanding",
+   "pool": "retake"
+  },
+  {
+   "id": "r3-quiz3-20",
+   "text": "The iHeatMap shows \"Danger\" for your school tomorrow. What should the school do?",
+   "options": [
+    "Move outdoor activities and give water",
+    "Hold a long outdoor program at noon",
+    "Close all windows and turn off fans",
+    "Tell students to wear thick jackets"
+   ],
+   "correct": "Move outdoor activities and give water",
+   "competency": "GENSCI-11-T3-W9-C1",
+   "bloomLevel": "Applying",
+   "pool": "retake"
+  }
+ ],
+ "defaultIds": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16",
+  "q17",
+  "q18",
+  "q19",
+  "q20"
+ ],
+ "poolNote": "Original form = defaultIds (items per competency from Budget of Work hours, 70% LOTS / 30% HOTS). Other questions are for retakes (Remediation): same TOS, new questions on the competencies a learner missed."
 }

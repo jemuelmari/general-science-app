@@ -236,7 +236,7 @@ window.PrintExam = (function () {
       '<p class="pe-sub">' + esc(sub.join(' · ')) + '</p>' +
       (v.key === 'MASTER' ? '' : '<p class="pe-set">— ' + esc(v.label.toUpperCase()) + ' —</p>') +
       (v.key === 'MASTER' ? '<p class="pe-set">— MASTER COPY —</p>' : '') +
-      '<table class="pe-info"><tr><td>Name: ______________________________</td><td>Section: ____________________</td></tr>' +
+      '<table class="pe-info"><tr><td>Name: ' + (v.studentName ? '<b>' + esc(v.studentName) + '</b>' : '______________________________') + '</td><td>Section: ' + (v.section ? '<b>' + esc(v.section) + '</b>' : '____________________') + '</td></tr>' +
       '<tr><td>Date: ____________________</td><td>Score: ________ / ' + v.items.length + '</td></tr></table>' +
       '<div class="pe-dir"><b>Directions:</b> ' + esc(o.directions) + '</div>';
   }
@@ -590,8 +590,33 @@ window.PrintExam = (function () {
     };
   }
 
+  /**
+   * Retake papers (Remediation): one version per learner, each with its own
+   * parallel form. plans: [{ name, section, n, formCode, set (Randomize.generateSet result) }]
+   */
+  function buildRetakeModel(bank, termNo, assessmentId, plans, opts) {
+    var meta = ASSESSMENTS[assessmentId] || { label: assessmentId, minutes: 0 };
+    return {
+      school: window.SCHOOL_INFO || {},
+      bank: Object.assign({}, bank, { title: (bank.title || meta.label) + ' — RETAKE' }),
+      termNo: termNo,
+      assessmentId: assessmentId,
+      assessmentLabel: meta.label + ' — Retake',
+      minutes: meta.minutes,
+      versions: plans.map(function (p) {
+        return {
+          key: 'R' + p.n, label: 'Retake ' + p.n + ' · Form ' + p.formCode + (p.name ? ' · ' + p.name : ''),
+          studentName: p.name, section: p.section,
+          items: p.set.questions.map(function (q) { return toItem(q); })
+        };
+      }),
+      opts: opts
+    };
+  }
+
   return {
     PAPERS: PAPERS,
+    buildRetakeModel: buildRetakeModel,
     ASSESSMENTS: ASSESSMENTS,
     DIR_WITH_BLANK: DIR_WITH_BLANK,
     DIR_NO_BLANK: DIR_NO_BLANK,
