@@ -185,12 +185,22 @@ var body = {
   function wireRubricTotal() {
     var inputs = document.querySelectorAll('.rubric-input');
     var totalEl = document.getElementById('rubric-total');
-    if (!totalEl) return;
+    // Green "Total Score" box on teacher/pt-grade.html (was never updated: always showed 0)
+    var gradeTotalEl = document.getElementById('grade-total');
+    if (!totalEl && !gradeTotalEl) return;
     function update() {
       var r = computeTotal();
-      totalEl.textContent = r.total + ' / ' + r.max;
+      if (totalEl) totalEl.textContent = r.total + ' / ' + r.max;
+      if (gradeTotalEl) {
+        gradeTotalEl.textContent = r.total;
+        var maxEl = gradeTotalEl.nextElementSibling;
+        if (maxEl && r.max) maxEl.textContent = '/' + r.max;
+      }
     }
-    inputs.forEach(function(inp) { inp.addEventListener('input', update); });
+    inputs.forEach(function(inp) {
+      inp.addEventListener('input', update);
+      inp.addEventListener('change', update);
+    });
     update();
   }
 
