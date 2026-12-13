@@ -287,6 +287,41 @@ const ItemAnalysisDepEd = (() => {
     } finally { btn.disabled = false; }
   }
 
-  return { render, buildXlsx, _last: () => last };
+  /* ---------- report blocks for Print / Word (ia-export.js) ---------- */
+  function exportBlocks() {
+    if (!last || !last.res || !last.res.examinees) return [];
+    const rows = last.res.rows, desc = last.desc, s = last.summary || summary(rows), f = last.findings || findings(rows, desc);
+    const startOf = {}; groups(rows).forEach((g) => { startOf[g.start] = g; });
+    const out = [{ type: 'h', text: 'Item Analysis — DepEd School Format' }, {
+      type: 'table', widths: [6, 28, 13, 9, 8, 16, 20],
+      head: ['Item No.', 'Learning Competency / Skill Description', 'Cognitive Domain', 'Correct Responses', '% Success', 'Mastery Level', 'Intervention Plan'],
+      rows: rows.map((r, i) => {
+        const g = startOf[i];
+        const row = [{ t: r.no, align: 'c' }];
+        if (g) row.push({ t: (desc[r.code] || r.code) + (desc[r.code] ? '\n(' + r.code + ')' : ''), rowspan: g.end - g.start + 1 });
+        return row.concat([{ t: r.domain, align: 'c' }, { t: r.correct, align: 'c' }, { t: pct(r.p), align: 'c', fill: r.color }, r.level, r.plan]);
+      }),
+      foot: [[{ t: 'AVERAGE / OVERALL', span: 3 }, { t: s.avgCorrect.toFixed(2), align: 'c' }, { t: pct(s.avgP), align: 'c' }, { t: '', span: 2 }]]
+    }, { type: 'h', text: 'Executive Item Analysis Dashboard' }, {
+      type: 'table', widths: [40, 20],
+      head: ['Indicator', 'Result'],
+      rows: [['Class Average Score', { t: s.avgCorrect.toFixed(2), align: 'c' }], ['Overall Mean Mastery', { t: pct(s.avgP), align: 'c' }],
+        ['Mastered Items (≥70%)', { t: s.mastered + ' / ' + rows.length, align: 'c' }]]
+    }, {
+      type: 'table', widths: [34, 22, 14, 14],
+      head: ['Mastery Category', 'Benchmark Range', 'Item Count', '% of Test'],
+      rows: s.dist.map((d, k) => [{ t: d.level + ' (' + d.short + ')', fill: d.color }, ['85% - 100%', '70% - 84%', '50% - 69%', 'Below 50%'][k],
+        { t: d.count, align: 'c' }, { t: pct(d.count / rows.length), align: 'c' }]),
+      foot: [[{ t: 'TOTAL TEST ITEMS', span: 2 }, { t: rows.length, align: 'c' }, { t: '100.0%', align: 'c' }]]
+    }, { type: 'h', text: 'Key Pedagogical Findings & Action Plan' }];
+    f.forEach((t) => out.push({ type: 'p', text: t }));
+    return out;
+  }
+  function approver() {
+    const el = document.getElementById('dep-approver');
+    return (el && el.value) || (() => { try { return localStorage.getItem(LS_APPROVER) || ''; } catch (e) { return ''; } })();
+  }
+
+  return { render, buildXlsx, exportBlocks, approver, _last: () => last };
 })();
 if (typeof window !== 'undefined') window.ItemAnalysisDepEd = ItemAnalysisDepEd;

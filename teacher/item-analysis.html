@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Item Analysis — General Science</title>
-  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-1ff8630" />
-  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-1ff8630" />
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.3.0-aa6f34f" />
+  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.3.0-aa6f34f" />
   <style>
     .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 8px; }
     .form-row label { display:block; font-size:0.8rem; font-weight:600; color:#37474f; margin-bottom:6px; }
@@ -87,25 +87,31 @@
     </div>
 
     <div id="ia-status" style="text-align:center;padding:30px;color:#78909c;">⏳ Loading class data from the cloud…</div>
+    <div class="card" id="ia-export-card" style="padding:20px 24px;margin-bottom:20px;display:none;">
+      <h3 style="margin:0 0 4px;color:#0d47a1;">🖨️ Print / Download Word</h3>
+      <p style="color:#546e7a;margin:0 0 12px;font-size:0.85rem;">Lahat ng table (Competency Mastery, Most &amp; Least Learned, Item Statistics at DepEd format) ay may linya. Piliin ang paper size, layout at margins.</p>
+      <div id="ia-export"></div>
+    </div>
     <div id="ia-results" style="display:none;"></div>
   </main>
 
   <footer class="app-footer"><p>General Science Online Modular Application · <span class="version">v2.0.0</span></p></footer>
 
-  <script src="../config.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/app.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/store.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/security.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/transmutation.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/teacher-auth.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/teacher-cloud.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/retake.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/exam-blueprint.js?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/competency-analysis.js?v=1.3.0-1ff8630"></script>
+  <script src="../config.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/app.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/store.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/security.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/transmutation.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-auth-boot.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/teacher-cloud.js?v=1.3.0-aa6f34f"></script>
+  <script src="../assets/js/retake.js?v=1.0.0"></script>
+  <script src="../assets/js/exam-blueprint.js?v=1.0.0"></script>
+  <script src="../assets/js/competency-analysis.js?v=1.3.0-aa6f34f"></script>
   <script src="../assets/js/vendor/jszip.min.js"></script>
-  <script src="../assets/js/xlsx-lite.js?v=1.3.0-1ff8630"></script>
-  <script src="item-analysis-deped.js?v=1.3.0-1ff8630"></script>
+  <script src="../assets/js/xlsx-lite.js?v=1.3.0"></script>
+  <script src="../assets/js/ia-export.js?v=1.0.0"></script>
+  <script src="item-analysis-deped.js?v=1.3.0"></script>
   <script>
     (function () {
       'use strict';
@@ -119,6 +125,11 @@
         $('btn-logout').addEventListener('click', function () { auth.logout(); });
         $('btn-analyze').addEventListener('click', analyze);
         $('btn-csv').addEventListener('click', exportCsv);
+        IAExport.mount($('ia-export'), {
+          parts: [{ key: 'comp', label: 'Competency Mastery' }, { key: 'ml', label: 'Most & Least Learned' },
+            { key: 'items', label: 'Item Statistics' }, { key: 'deped', label: 'DepEd school format' }, { key: 'sign', label: 'Pirma (signatories)' }],
+          build: buildReport
+        });
         try {
           students = await TeacherCloud.fetchStudents({ withItems: true });
           $('ia-status').textContent = students.length + ' students loaded. Choose an assessment and click Analyze.';
@@ -127,6 +138,15 @@
         }
       });
 
+      // Top 5 most / top 5 least, never the same competency in both lists.
+      // With fewer than 10 competencies the list is split in half (lower half = least learned).
+      function mostLeastIA(comps) {
+        var list = comps.map(function (c) { return { code: c.code, description: c.description, mps: c.mps }; });
+        if (list.length >= 10) return CompetencyAnalysis.mostLeast(list, 5);
+        var asc = list.slice().sort(function (a, b) { return a.mps - b.mps || a.code.localeCompare(b.code); });
+        var nl = Math.ceil(asc.length / 2);
+        return { least: asc.slice(0, nl), most: asc.slice(nl).reverse(), available: list.length };
+      }
       function pill(text, kind) { return '<span class="pill ' + kind + '">' + esc(text) + '</span>'; }
       function pct(v) { return v == null ? '—' : v.toFixed(1) + '%'; }
 
@@ -142,6 +162,7 @@
           last = r;
           render(r);
           $('btn-csv').disabled = false;
+          $('ia-export-card').style.display = r.students ? 'block' : 'none';
           $('ia-status').style.display = 'none';
         } catch (e) {
           $('ia-status').innerHTML = '<span style="color:#c62828;">⚠️ ' + esc(e.message) + '</span>';
@@ -158,7 +179,7 @@
         var lvl = CompetencyAnalysis.mpsLevel(r.summary.mps);
         var flagged = r.items.filter(function (i) { return i.decision && i.decision !== 'Retain'; }).length;
         var comps = r.competencies.filter(function (c) { return c.mps != null; });
-        var ml = CompetencyAnalysis.mostLeast(comps.map(function (c) { return { code: c.code, description: c.description, mps: c.mps }; }), 5);
+        var ml = mostLeastIA(comps);
 
         var html = '<div class="card" style="padding:24px;margin-bottom:20px;">' +
           '<h3 style="margin:0 0 4px;color:#0d47a1;">' + esc(r.title) + '</h3>' +
@@ -182,7 +203,7 @@
             '<div><h4 style="margin:0 0 6px;color:#c62828;">⚠️ Least learned</h4><ol style="margin:0;padding-left:20px;font-size:0.88rem;">' +
               ml.least.map(function (c) { return '<li><span class="code">' + esc(c.code) + ' · ' + pct(c.mps) + '</span>' + esc(c.description) + '</li>'; }).join('') + '</ol></div>' +
           '</div>' +
-          (ml.available < 10 ? '<p class="legend">This assessment covers ' + ml.available + ' competencies, so each one appears in only one list (least learned is filled first). For the Term Exam basis (top 5 least learned from ST1 + ST2), see the TOS Generator.</p>' : '') +
+          (ml.available < 10 ? '<p class="legend">This assessment covers only ' + ml.available + ' competencies, so they are split in half: the lower ' + ml.least.length + ' are least learned and the upper ' + ml.most.length + ' are most learned. For the Term Exam basis (top 5 least learned from ST1 + ST2), see the TOS Generator.</p>' : '') +
         '</div>';
 
         html += '<div class="card" style="padding:24px;"><h3 style="margin:0 0 4px;color:#0d47a1;">Item statistics</h3>' +
@@ -231,6 +252,73 @@
             rows: r.items.map(function (it) { return { no: it.no, code: it.competency, desc: it.competencyText, domain: it.bloomLevel, correct: it.correct }; })
           }).catch(function (e) { var b = document.getElementById('ia-deped'); if (b) b.textContent = 'Error: ' + e.message; });
         }
+      }
+
+      /* ---------- Print / Word report (ia-export.js) ---------- */
+      function buildReport(opt) {
+        var r = last;
+        if (!r || !r.students) return null;
+        var inc = opt.include || {};
+        var on = function (k) { return inc[k] !== false; };
+        var sel = $('ia-assessment'), testName = sel.options[sel.selectedIndex].text;
+        var termNo = String(r.term || $('ia-term').value).replace('term', '');
+        var section = $('ia-section').value, setL = $('ia-set').value;
+        var dl = window.ItemAnalysisDepEd && ItemAnalysisDepEd._last ? ItemAnalysisDepEd._last() : null;
+        var gradeSec = dl && dl.gradeSection ? dl.gradeSection : (section || 'All sections');
+        var dev = CONFIG.DEVELOPER || {};
+        var lvl = function (m) { return m == null ? '' : CompetencyAnalysis.mpsLevel(m); };
+        var p1 = function (v) { return v == null ? '—' : v.toFixed(1) + '%'; };
+        var comps = r.competencies.filter(function (c) { return c.mps != null; });
+        var itemsOf = {}; r.competencies.forEach(function (c) { itemsOf[c.code] = c.itemNos.length; });
+        var ml = mostLeastIA(comps);
+        var mlTable = function (list, fill) {
+          return { type: 'table', widths: [7, 15, 48, 8, 9, 13],
+            head: ['Rank', 'Code', 'Learning Competency', 'Items', 'MPS', 'Mastery Level'],
+            rows: list.length ? list.map(function (c, i) {
+              return [{ t: i + 1, align: 'c' }, c.code, c.description, { t: itemsOf[c.code] || '', align: 'c' }, { t: p1(c.mps), align: 'c', fill: fill, b: true }, lvl(c.mps)];
+            }) : [[{ t: '—', span: 6, align: 'c' }]] };
+        };
+        var blocks = [];
+        if (on('comp')) {
+          blocks.push({ type: 'h', text: 'Competency Mastery (MPS)' });
+          blocks.push({ type: 'table', widths: [14, 50, 14, 9, 13], head: ['Code', 'Learning Competency', 'Item Nos.', 'MPS', 'Mastery Level'],
+            rows: r.competencies.map(function (c) { return [c.code, c.description, { t: c.itemNos.join(', '), align: 'c' }, { t: p1(c.mps), align: 'c' }, lvl(c.mps)]; }) });
+        }
+        if (on('ml')) {
+          blocks.push({ type: 'h', text: 'Most Learned Competencies (Top ' + ml.most.length + ')' });
+          blocks.push(mlTable(ml.most, '#E8F5E9'));
+          blocks.push({ type: 'h', text: 'Least Learned Competencies (Top ' + ml.least.length + ')' });
+          blocks.push(mlTable(ml.least, '#FFEBEE'));
+          if (ml.available < 10) blocks.push({ type: 'p', small: true, italic: true, text: 'This assessment covers only ' + ml.available + ' competencies, so they are split in half: the lower ' + ml.least.length + ' are least learned and the upper ' + ml.most.length + ' are most learned.' });
+        }
+        if (on('items')) {
+          blocks.push({ type: 'h', text: 'Item Statistics' });
+          blocks.push({ type: 'table', widths: [4, 25, 13, 8, 8, 8, 25, 9],
+            head: ['#', 'Question / Competency', 'Bloom', 'Correct', 'p', 'D', 'How students answered (✓ = key)', 'Decision'],
+            rows: r.items.map(function (it) {
+              var opts = it.options.map(function (o) { return (o === it.correctText ? '✓ ' : '') + o + ' — ' + (it.optionCounts[o] || 0); }).join('\n') + (it.blank ? '\n(blank) — ' + it.blank : '');
+              return [{ t: it.no, align: 'c' }, it.text + '\n[' + it.competency + ']', { t: it.bloomLevel, align: 'c' }, { t: it.correct + '/' + it.total, align: 'c' },
+                { t: (it.p == null ? '—' : it.p.toFixed(2)) + '\n' + (it.difficultyLabel || ''), align: 'c' },
+                { t: (it.D == null ? '—' : it.D.toFixed(2)) + '\n' + (it.discriminationLabel || ''), align: 'c' }, opts,
+                { t: it.decision || '—', align: 'c', fill: it.decision === 'Retain' ? '#E8F5E9' : it.decision === 'Revise' ? '#FFF3E0' : it.decision ? '#FFEBEE' : '' }];
+            }) });
+          blocks.push({ type: 'p', small: true, text: 'p = proportion who answered correctly (above 0.80 easy, 0.20–0.80 average, below 0.20 difficult). D = upper 27% minus lower 27% correct (0.40+ very good, 0.30–0.39 good, 0.20–0.29 fair, below 0.20 poor, negative = revise or reject).' });
+        }
+        if (on('deped') && window.ItemAnalysisDepEd && ItemAnalysisDepEd.exportBlocks) blocks = blocks.concat(ItemAnalysisDepEd.exportBlocks());
+        if (on('sign')) blocks.push({ type: 'sign', items: [
+          { role: 'Prepared by:', name: dev.name || '', position: (window.SCHOOL_INFO && SCHOOL_INFO.teacherPosition) || 'Teacher II' },
+          { role: 'Approved by:', name: (window.ItemAnalysisDepEd && ItemAnalysisDepEd.approver ? ItemAnalysisDepEd.approver() : ''), position: 'School Head / Principal' }] });
+        return {
+          header: IAExport.schoolHeader(),
+          title: 'ITEM ANALYSIS REPORT',
+          subtitle: 'General Science · Term ' + termNo + ' ' + testName + ((window.SCHOOL_INFO && SCHOOL_INFO.schoolYear) ? ' · ' + SCHOOL_INFO.schoolYear : ''),
+          meta: [['Learning Area', 'General Science'], ['Assessment', 'Term ' + termNo + ' ' + testName],
+            ['Grade & Section', gradeSec], ['Test Set', setL ? 'Set ' + setL : 'Set A and Set B'],
+            ['Examinees', String(r.students)], ['No. of Items', String(r.summary.items)],
+            ['Class MPS', p1(r.summary.mps) + ' (' + lvl(r.summary.mps) + ')'], ['Date', new Date().toLocaleDateString('en-PH', { year: 'numeric', month: 'long', day: 'numeric' })]],
+          blocks: blocks,
+          fileBase: ('Item Analysis - General Science - Term ' + termNo + ' ' + testName + (section ? ' - ' + section : '') + (setL ? ' - Set ' + setL : ''))
+        };
       }
 
       function exportCsv() {
