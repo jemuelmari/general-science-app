@@ -434,3 +434,42 @@ document.addEventListener('DOMContentLoaded', APP.init);
 
 // Expose on window (a top-level const is not a window property).
 if (typeof window !== "undefined") window.APP = APP;
+
+/* ============================================================
+   UI shell (v1.5.0): tabs + new look on student and teacher pages.
+   Loads assets/css/app-shell.css and assets/js/app-shell.js.
+   Login pages, the landing page and test-taking pages are left alone
+   (test pages only get the new colours, no tabs).
+   ============================================================ */
+(function () {
+  'use strict';
+  if (typeof document === 'undefined' || window.__gsShellBoot) return;
+  window.__gsShellBoot = true;
+  try {
+    var me = document.currentScript || document.querySelector('script[src*="assets/js/app.js"]');
+    if (!me || !me.src) return;
+    var root = me.src.replace(/assets\/js\/app\.js.*$/, '');
+    window.GS_ROLE_OF = function (rel) {
+      if (/(^|\/)login\.html$/.test(rel) || /^(index\.html|teacher-login\.html)?$/.test(rel)) return null;
+      if (/^student\//.test(rel)) return 'student';
+      if (/^teacher\//.test(rel) || /^(instructor|classrecord|diagnostics)\.html$/.test(rel) || /^classrecord\//.test(rel)) return 'teacher';
+      return null;
+    };
+    var rel = location.href.split('#')[0].split('?')[0].replace(root, '').replace(/^\/+/, '');
+    if (!window.GS_ROLE_OF(rel)) return;
+    var html = document.documentElement;
+    html.classList.add('gs-on');
+    if (/^student\/term\d\/assessments\//.test(rel)) html.classList.add('gs-focus');
+    var v = encodeURIComponent((typeof CONFIG !== 'undefined' && CONFIG.VERSION) || '1');
+    var css = document.createElement('link');
+    css.rel = 'stylesheet'; css.href = root + 'assets/css/app-shell.css?v=' + v;
+    document.head.appendChild(css);
+    var js = document.createElement('script');
+    js.src = root + 'assets/js/app-shell.js?v=' + v;
+    js.onerror = function () { html.classList.remove('gs-on'); };   // no shell file: keep the old look
+    (document.body || document.head).appendChild(js);
+    if (!html.querySelector('meta[name="viewport"]')) {
+      var vp = document.createElement('meta'); vp.name = 'viewport'; vp.content = 'width=device-width, initial-scale=1.0'; document.head.appendChild(vp);
+    }
+  } catch (e) { /* the app works without the shell */ }
+})();

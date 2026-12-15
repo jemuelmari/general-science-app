@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d47a1" />
+  <title>Students — Teacher · General Science</title>
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.5.0" />
+  <link rel="stylesheet" href="../assets/css/teacher.css?v=1.5.0" />
+  <style>
+    .st-days { font-size: 12px; color: #5b6576; white-space: nowrap; }
+    @media (max-width: 520px) { .st-days { display: none; } }
+  </style>
+</head>
+<body data-gs-hub="teacher-students" class="gs-wide">
+  <header class="gs-head">
+    <div>
+      <div class="gs-kicker">Grade 11 · General Science</div>
+      <h1>Students</h1>
+    </div>
+    <button type="button" class="gs-iconbtn" id="btn-refresh" aria-label="Refresh"><i data-gs-icon="sync"></i></button>
+  </header>
+
+  <main class="gs-main">
+    <label class="gs-field"><i data-gs-icon="search" data-size="20" style="color:#5b6576;"></i><span class="gs-sr">Search</span>
+      <input type="search" id="q" placeholder="Search name or LRN" autocomplete="off" /></label>
+    <div class="gs-chips" id="sec" style="margin-top:12px;" aria-label="Section"></div>
+    <div class="gs-chips" id="show" style="margin-top:8px;" aria-label="Show">
+      <button type="button" data-v="all" aria-pressed="true">Everyone</button>
+      <button type="button" data-v="help" aria-pressed="false">Need help</button>
+      <button type="button" data-v="idle" aria-pressed="false">No lessons yet</button>
+    </div>
+    <div id="list"><p class="gs-empty">Loading students from the cloud…</p></div>
+    <div class="gs-lbl">More about learners</div>
+    <section class="gs-card gs-list">
+      <a class="gs-row" href="intervention.html"><span class="gs-ic gs-green"><i data-gs-icon="users"></i></span><span class="gs-row-b"><span class="gs-row-t" style="display:block;">Intervention</span><span class="gs-row-s" style="display:block;">Group learners by performance and plan help</span></span><span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span></a>
+      <a class="gs-row" href="activity-tracker.html"><span class="gs-ic gs-blue"><i data-gs-icon="cal"></i></span><span class="gs-row-b"><span class="gs-row-t" style="display:block;">Activity tracker</span><span class="gs-row-s" style="display:block;">Who finished which lesson</span></span><span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span></a>
+      <a class="gs-row" href="normalize-names.html"><span class="gs-ic gs-gray"><i data-gs-icon="pen"></i></span><span class="gs-row-b"><span class="gs-row-t" style="display:block;">Normalize names</span><span class="gs-row-s" style="display:block;">Fix name spelling and format</span></span><span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span></a>
+    </section>
+  </main>
+
+  <script src="../config.js?v=1.5.0"></script>
+  <script src="../assets/js/app.js?v=1.5.0"></script>
+  <script src="../assets/js/store.js?v=1.5.0"></script>
+  <script src="../assets/js/security.js?v=1.5.0"></script>
+  <script src="../assets/js/transmutation.js?v=1.5.0"></script>
+  <script src="../assets/js/teacher-auth.js?v=1.5.0"></script>
+  <script src="../assets/js/teacher-auth-boot.js?v=1.5.0"></script>
+  <script>
+    if (typeof TeacherAuth !== 'undefined') { if (!TeacherAuth.isAuthenticated()) { location.replace('../teacher-login.html?next=teacher/students.html'); throw new Error('login required'); } TeacherAuth.init(); }
+  </script>
+  <script src="../assets/js/teacher-cloud.js?v=1.5.0"></script>
+  <script src="../assets/js/retake.js?v=1.5.0"></script>
+  <script>
+    (function () {
+      'use strict';
+      const esc = (v) => String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const PASS = (typeof CONFIG !== 'undefined' && CONFIG.PASSING_PERCENT) || 70;
+      const SECS = (CONFIG.SECTIONS && CONFIG.SECTIONS.length) ? CONFIG.SECTIONS : ['ACADEMIC A', 'ACADEMIC B'];
+      const LBL = { quiz1: 'Quiz 1', quiz2: 'Quiz 2', quiz3: 'Quiz 3', st1: 'ST 1', st2: 'ST 2', te: 'Term Exam' };
+      let rows = [], sec = '', show = new URLSearchParams(location.search).get('show') || 'all';
+
+      function info(s) {
+        const sc = (s.progress && s.progress.scores) || {};
+        const p = (s.progress && s.progress.progress) || {};
+        const low = [], st = [];
+        let days = 0;
+        ['term1', 'term2', 'term3'].forEach((term) => {
+          days += (p[term] && p[term].completed ? p[term].completed.length : 0);
+          ['quiz1', 'quiz2', 'quiz3', 'st1', 'st2', 'te'].forEach((id) => {
+            const r = TeacherCloud.getGradeRecord(sc, term, id);
+            const pc = r ? TeacherCloud.percentOf(r) : null;
+            if (pc == null) return;
+            if (/^st/.test(id)) st.push(pc);
+            if (pc < PASS) low.push(term.replace('term', 'T') + ' ' + LBL[id] + ' ' + Math.round(pc) + '%');
+          });
+        });
+        const stAvg = st.length ? st.reduce((a, b) => a + b, 0) / st.length : null;
+        return { s, low, days, stAvg, t: (p.term1 && p.term1.completed || []).length + '/' + (p.term2 && p.term2.completed || []).length + '/' + (p.term3 && p.term3.completed || []).length };
+      }
+
+      function render() {
+        const q = (document.getElementById('q').value || '').toLowerCase().trim();
+        let list = rows.filter((r) => (!sec || r.s.section === sec) &&
+          (!q || (r.s.firstName + ' ' + r.s.lastName + ' ' + r.s.lastName + ', ' + r.s.firstName).toLowerCase().includes(q) || String(r.s.lrn || '').includes(q)));
+        const help = list.filter((r) => r.low.length), ok = list.filter((r) => !r.low.length);
+        if (show === 'help') list = help;
+        if (show === 'idle') list = list.filter((r) => !r.days);
+        const one = (r) => {
+          const s = r.s;
+          const ini = esc(((s.firstName || ' ')[0] + (s.lastName || ' ')[0]).toUpperCase());
+          const sub = r.low.length ? r.low.slice(0, 2).join(' · ') + (r.low.length > 2 ? ' · +' + (r.low.length - 2) + ' more' : '')
+            : (r.stAvg != null ? 'ST average ' + Math.round(r.stAvg) + '%' : 'No tests yet');
+          const b = r.low.length ? '<span class="gs-badge gs-red">Remediate</span>' : !r.days ? '<span class="gs-badge gs-amber">No lessons</span>' : '<span class="gs-badge gs-green">On track</span>';
+          return '<a class="gs-row" href="' + (r.low.length ? 'remediation.html' : '../classrecord.html') + '"><span class="gs-ic gs-blue">' + ini + '</span><span class="gs-row-b"><span class="gs-row-t" style="display:block;">' +
+            esc(s.lastName + ', ' + s.firstName) + '</span><span class="gs-row-s" style="display:block;">' + esc(s.section) + ' · ' + esc(sub) + '</span></span>' +
+            '<span class="st-days" title="Days done per term (T1/T2/T3)">' + r.t + '</span>' + b + '</a>';
+        };
+        let html = '';
+        if (show === 'all') {
+          if (help.length) html += '<div class="gs-lbl">Needs attention · ' + help.length + '</div><section class="gs-card gs-list">' + help.map(one).join('') + '</section>';
+          if (ok.length) html += '<div class="gs-lbl">On track · ' + ok.length + '</div><section class="gs-card gs-list">' + ok.map(one).join('') + '</section>';
+        } else if (list.length) {
+          html += '<div class="gs-lbl">' + (show === 'help' ? 'Needs attention' : 'No lessons yet') + ' · ' + list.length + '</div><section class="gs-card gs-list">' + list.map(one).join('') + '</section>';
+        }
+        document.getElementById('list').innerHTML = html || '<p class="gs-empty">No students match.</p>';
+      }
+
+      function chips() {
+        const counts = {};
+        rows.forEach((r) => { counts[r.s.section] = (counts[r.s.section] || 0) + 1; });
+        document.getElementById('sec').innerHTML = '<button type="button" data-v="" aria-pressed="' + (!sec) + '">All · ' + rows.length + '</button>' +
+          SECS.map((x) => '<button type="button" data-v="' + esc(x) + '" aria-pressed="' + (sec === x) + '">' + esc(x.replace(/^ACADEMIC /, 'Academic ')) + ' · ' + (counts[x] || 0) + '</button>').join('');
+        document.querySelectorAll('#sec button').forEach((b) => b.addEventListener('click', () => { sec = b.dataset.v; chips(); render(); }));
+      }
+
+      async function load() {
+        document.getElementById('list').innerHTML = '<p class="gs-empty">Loading students from the cloud…</p>';
+        try {
+          const list = await TeacherCloud.fetchStudents();
+          rows = list.map(info).sort((a, b) => (a.s.lastName || '').localeCompare(b.s.lastName || '') || (a.s.firstName || '').localeCompare(b.s.firstName || ''));
+          chips(); render();
+        } catch (err) {
+          document.getElementById('list').innerHTML = '<p class="gs-empty" style="color:#a3241b;">Could not load students: ' + esc(err.message) + '</p>';
+        }
+      }
+      document.querySelectorAll('#show button').forEach((b) => {
+        b.setAttribute('aria-pressed', String(b.dataset.v === show));
+        b.addEventListener('click', () => { show = b.dataset.v; document.querySelectorAll('#show button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); render(); });
+      });
+      document.getElementById('q').addEventListener('input', render);
+      document.getElementById('btn-refresh').addEventListener('click', load);
+      load();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d47a1" />
+  <title>Tests — General Science</title>
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.5.0" />
+  <link rel="stylesheet" href="../assets/css/student.css?v=1.5.0" />
+</head>
+<body data-gs-hub="student-tests">
+  <header class="gs-head">
+    <div>
+      <div class="gs-kicker" id="kicker">General Science</div>
+      <h1>Tests</h1>
+    </div>
+    <a href="profile.html" class="gs-avatar" id="avatar" aria-label="Open my profile">?</a>
+  </header>
+
+  <main class="gs-main">
+    <div class="gs-seg" role="tablist" aria-label="Term" id="term-seg">
+      <button type="button" role="tab" data-term="term1">Term 1</button>
+      <button type="button" role="tab" data-term="term2">Term 2</button>
+      <button type="button" role="tab" data-term="term3">Term 3</button>
+    </div>
+    <div class="gs-chips" id="filter" style="margin-top:12px;" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="todo" aria-pressed="false">To do</button>
+      <button type="button" data-f="done" aria-pressed="false">Done</button>
+      <button type="button" data-f="retake" aria-pressed="false">Retake</button>
+    </div>
+    <div id="groups"></div>
+  </main>
+
+  <script src="../config.js?v=1.5.0"></script>
+  <script src="../assets/js/app.js?v=1.5.0"></script>
+  <script src="../assets/js/store.js?v=1.5.0"></script>
+  <script src="../assets/js/retake.js?v=1.5.0"></script>
+  <script src="../assets/js/security.js?v=1.5.0"></script>
+  <script src="../assets/js/sync.js?v=1.5.0"></script>
+  <script src="../assets/js/term-access.js?v=1.5.0"></script>
+  <script src="../assets/js/pt-upload.js?v=1.5.0"></script>
+  <script src="../assets/js/curriculum.js?v=1.5.0"></script>
+  <script>
+    (function () {
+      'use strict';
+      const user = Store.getCurrentUser();
+      if (!user) { window.location.replace('login.html'); return; }
+      document.getElementById('avatar').textContent = (user.firstName.charAt(0) + user.lastName.charAt(0)).toUpperCase();
+
+      const esc = (v) => String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const ic = (n, s) => '<i data-gs-icon="' + n + '"' + (s ? ' data-size="' + s + '"' : '') + '></i>';
+      const PASS = (typeof CONFIG !== 'undefined' && CONFIG.PASSING_PERCENT) || 70;
+      const progress = Store.getProgress(user.lrn);
+      const scores = Store.getScores(user.lrn);
+      let access = {}, ptGrades = [], current = new URLSearchParams(location.search).get('term'), filter = 'all';
+
+      function statusOf(termId, a) {
+        const open = access[termId] === 'open';
+        const unlocked = open && Curriculum.weekUnlocked(progress, termId, a.week);
+        const href = termId + '/assessments/' + a.id + '.html';
+        if (a.type === 'pt') {
+          const g = ptGrades.find((r) => r.term === termId && r.ptId === a.id);
+          if (g) return { kind: 'done', icon: 'check', tone: 'gs-green', badge: g.totalScore + ' / 100', sub: 'Graded' + (g.teacherNotes ? ' · has a note from your teacher' : ''), href: unlocked ? href : '' };
+          if (unlocked) return { kind: 'todo', icon: 'upload', tone: 'gs-amber', badge: 'Submit', sub: a.desc, href };
+          return { kind: 'locked', icon: 'lock', tone: 'gs-gray', badge: '', sub: open ? 'Opens after Week ' + a.week : 'Term is locked', href: '' };
+        }
+        const first = Curriculum.record(scores, termId, a);
+        if (first && first.percent != null) {
+          const rr = scores[termId] && scores[termId].retakes ? scores[termId].retakes[a.id] : null;
+          const eff = (typeof Retake !== 'undefined') ? Retake.effective(first, rr) : first;
+          const used = (typeof Retake !== 'undefined') ? Retake.attempts(rr).length : 0;
+          const left = (typeof Retake !== 'undefined') ? Retake.left(rr) : 0;
+          const scoreTxt = 'Score ' + eff.score + ' / ' + eff.total + (used ? ' · ' + used + ' retake' + (used > 1 ? 's' : '') : '');
+          if (eff.percent >= PASS) return { kind: 'done', icon: 'check', tone: 'gs-green', badge: eff.percent + '%', sub: scoreTxt, href: '' };
+          if (left > 0) return { kind: 'retake', icon: 'redo', tone: 'gs-amber', badge: eff.percent + '%', sub: scoreTxt + ' · retake available (' + used + ' of ' + (used + left) + ' used)', href: 'dashboard.html#failed-section' };
+          return { kind: 'done', icon: 'redo', tone: 'gs-red', badge: eff.percent + '%', sub: scoreTxt + ' · no retakes left', href: '' };
+        }
+        if (unlocked) return { kind: 'todo', icon: 'clip', tone: 'gs-blue', badge: 'Start', sub: a.desc, href };
+        return { kind: 'locked', icon: 'lock', tone: 'gs-gray', badge: '', sub: open ? 'Opens after Week ' + a.week : 'Term is locked', href: '' };
+      }
+
+      function row(termId, a) {
+        const s = statusOf(termId, a);
+        if (filter === 'todo' && s.kind !== 'todo') return '';
+        if (filter === 'done' && s.kind !== 'done') return '';
+        if (filter === 'retake' && s.kind !== 'retake') return '';
+        const badge = s.badge ? '<span class="gs-badge ' + s.tone + '">' + esc(s.badge) + '</span>' : (s.href ? '<span class="gs-chev">' + ic('chev', 20) + '</span>' : '');
+        const inner = '<span class="gs-ic ' + s.tone + '">' + ic(s.icon) + '</span><span class="gs-row-b"><span class="gs-row-t" style="display:block;' + (s.kind === 'locked' ? 'color:#8a93a3;' : '') + '">' +
+          esc(a.title) + '</span><span class="gs-row-s" style="display:block;">' + esc(s.sub) + '</span></span>' + badge;
+        return s.href ? '<a class="gs-row" href="' + s.href + '">' + inner + '</a>' : '<div class="gs-row">' + inner + '</div>';
+      }
+
+      function render() {
+        const T = Curriculum.term(current);
+        document.getElementById('kicker').textContent = T.title + ' · ' + T.desc;
+        const groups = [['Written work', 'quizzes'], ['Summative tests', 'st'], ['Performance tasks', 'pt'], ['Term exam', 'te']];
+        let html = '';
+        groups.forEach(([label, type]) => {
+          const rows = T.assessments.filter((a) => a.type === type).map((a) => row(current, a)).join('');
+          if (rows) html += '<div class="gs-lbl">' + label + '</div><section class="gs-card gs-list">' + rows + '</section>';
+        });
+        document.getElementById('groups').innerHTML = html || '<p class="gs-empty">Nothing here for this filter.</p>';
+      }
+
+      function pick(termId) {
+        current = termId;
+        try { history.replaceState(null, '', '?term=' + termId); } catch (e) { /* file:// */ }
+        document.querySelectorAll('#term-seg button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.term === termId)));
+        render();
+      }
+      document.querySelectorAll('#term-seg button').forEach((b) => b.addEventListener('click', () => pick(b.dataset.term)));
+      document.querySelectorAll('#filter button').forEach((b) => b.addEventListener('click', () => {
+        filter = b.dataset.f;
+        document.querySelectorAll('#filter button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        render();
+      }));
+
+      (async function init() {
+        try { access = await TermAccess.get(user.section); } catch (e) { access = {}; }
+        if (!Curriculum.term(current)) {
+          const open = ['term1', 'term2', 'term3'].filter((t) => access[t] === 'open');
+          current = open.length ? open[open.length - 1] : 'term1';
+        }
+        pick(current);
+        try {
+          const res = await PTUpload.pullMyGrades(user.lrn);
+          ptGrades = (res && res.ok && res.records) ? res.records : [];
+          render();
+        } catch (e) { /* offline: PTs show as to submit */ }
+      })();
+    })();
+  </script>
+</body>
+</html>

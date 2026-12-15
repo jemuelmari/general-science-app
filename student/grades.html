@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d47a1" />
+  <title>My Grades — General Science</title>
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.5.0" />
+  <link rel="stylesheet" href="../assets/css/student.css?v=1.5.0" />
+  <style>
+    .bd-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .bd { text-align: center; padding: 10px 4px; border-radius: 12px; background: #f4f6fa; font-size: 12px; font-weight: 600; color: #4d5768; }
+    .bd .e { font-size: 26px; line-height: 1.2; }
+    .bd.off { opacity: .45; filter: grayscale(1); }
+    .comp + .comp { margin-top: 14px; }
+  </style>
+</head>
+<body data-gs-hub="student-grades">
+  <header class="gs-head">
+    <div>
+      <div class="gs-kicker">General Science</div>
+      <h1>My Grades</h1>
+    </div>
+    <a href="profile.html" class="gs-avatar" id="avatar" aria-label="Open my profile">?</a>
+  </header>
+
+  <main class="gs-main">
+    <div class="gs-seg" role="tablist" aria-label="Term" id="term-seg">
+      <button type="button" role="tab" data-term="term1">Term 1</button>
+      <button type="button" role="tab" data-term="term2">Term 2</button>
+      <button type="button" role="tab" data-term="term3">Term 3</button>
+    </div>
+
+    <section class="gs-card" style="text-align:center;padding:22px 16px;margin-top:14px;">
+      <div style="font-size:12px;color:#5b6576;font-weight:600;letter-spacing:.04em;">SUMMATIVE TEST AVERAGE</div>
+      <div class="gs-big" id="big" style="font-size:52px;margin-top:6px;">—</div>
+      <div style="margin-top:8px;" id="big-badge"></div>
+      <div class="gs-note" id="big-sub" style="margin-top:8px;">Take a summative test to see your standing.</div>
+    </section>
+
+    <section class="gs-card" style="margin-top:12px;">
+      <div style="font-weight:700;font-size:16px;">By component</div>
+      <div id="bars"></div>
+      <p class="gs-note" style="margin:12px 0 0;">Your official term grade is computed by your teacher in the class record.</p>
+    </section>
+
+    <div id="review-wrap" class="gs-hidden">
+      <div class="gs-lbl">Competencies to review</div>
+      <section class="gs-card" id="review"></section>
+    </div>
+
+    <div class="gs-lbl">All scores</div>
+    <section class="gs-card gs-list" id="scores"></section>
+
+    <div id="pt-wrap" class="gs-hidden">
+      <div class="gs-lbl">Notes from your teacher (PT)</div>
+      <section class="gs-card gs-list" id="pt-notes"></section>
+    </div>
+
+    <div class="gs-lbl">Badges</div>
+    <section class="gs-card"><div class="bd-grid" id="badges"></div></section>
+  </main>
+
+  <script src="../config.js?v=1.5.0"></script>
+  <script src="../assets/js/app.js?v=1.5.0"></script>
+  <script src="../assets/js/store.js?v=1.5.0"></script>
+  <script src="../assets/js/retake.js?v=1.5.0"></script>
+  <script src="../assets/js/security.js?v=1.5.0"></script>
+  <script src="../assets/js/transmutation.js?v=1.5.0"></script>
+  <script src="../assets/js/sync.js?v=1.5.0"></script>
+  <script src="../assets/js/term-access.js?v=1.5.0"></script>
+  <script src="../assets/js/pt-upload.js?v=1.5.0"></script>
+  <script src="../assets/js/curriculum.js?v=1.5.0"></script>
+  <script>
+    (function () {
+      'use strict';
+      const user = Store.getCurrentUser();
+      if (!user) { window.location.replace('login.html'); return; }
+      document.getElementById('avatar').textContent = (user.firstName.charAt(0) + user.lastName.charAt(0)).toUpperCase();
+
+      const esc = (v) => String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const ic = (n, s) => '<i data-gs-icon="' + n + '"' + (s ? ' data-size="' + s + '"' : '') + '></i>';
+      const PASS = (typeof CONFIG !== 'undefined' && CONFIG.PASSING_PERCENT) || 70;
+      const scores = Store.getScores(user.lrn);
+      const badges = Store.getBadges(user.lrn);
+      let ptGrades = [], comps = {}, current = new URLSearchParams(location.search).get('term');
+
+      const BADGES = [
+        { id: 'physicist', icon: '⚛️', name: 'Physicist' }, { id: 'machine-master', icon: '⚙️', name: 'Machine Master' },
+        { id: 'hydraulics-pro', icon: '💧', name: 'Hydraulics Pro' }, { id: 'chemist', icon: '🧪', name: 'Chemist' },
+        { id: 'reaction-master', icon: '⚗️', name: 'Reaction Master' }, { id: 'cell-explorer', icon: '🔬', name: 'Cell Explorer' },
+        { id: 'systems-pro', icon: '🫀', name: 'Systems Pro' }, { id: 'earth-scientist', icon: '🌏', name: 'Earth Scientist' }
+      ];
+      const earned = new Set([].concat(badges.term1 || [], badges.term2 || [], badges.term3 || []));
+      document.getElementById('badges').innerHTML = BADGES.map((b) =>
+        '<div class="bd' + (earned.has(b.id) ? '' : ' off') + '"><div class="e" aria-hidden="true">' + b.icon + '</div>' + b.name + (earned.has(b.id) ? '' : '<span class="gs-sr"> (not yet earned)</span>') + '</div>').join('');
+
+      function eff(termId, a) {
+        const first = Curriculum.record(scores, termId, a);
+        if (!first || first.percent == null) return null;
+        const rr = scores[termId] && scores[termId].retakes ? scores[termId].retakes[a.id] : null;
+        const e = (typeof Retake !== 'undefined') ? Retake.effective(first, rr) : first;
+        return { first, rr, e };
+      }
+      const avg = (xs) => xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
+      const bar = (label, val, pct, color) => '<div style="margin-top:14px;"><div style="display:flex;justify-content:space-between;font-size:14px;gap:8px;"><span style="font-weight:600;">' + label +
+        '</span><span style="color:#5b6576;">' + val + '</span></div><div class="gs-bar"><div style="width:' + Math.max(0, Math.min(100, pct || 0)) + '%;background:' + color + ';"></div></div></div>';
+
+      function render() {
+        const T = Curriculum.term(current);
+        const ww = [], st = [], pt = [], te = [];
+        let rows = '';
+        T.assessments.forEach((a) => {
+          let txt = 'Not yet', tone = 'gs-gray';
+          if (a.type === 'pt') {
+            const g = ptGrades.find((r) => r.term === current && r.ptId === a.id);
+            if (g) { pt.push(Number(g.totalScore) || 0); txt = g.totalScore + ' / 100'; tone = 'gs-green'; }
+          } else {
+            const r = eff(current, a);
+            if (r) {
+              const p = r.e.percent;
+              ({ quizzes: ww, st: st, te: te })[a.type].push(p);
+              txt = r.e.score + ' / ' + r.e.total + ' · ' + p + '%';
+              tone = p >= PASS ? 'gs-green' : 'gs-amber';
+            }
+          }
+          rows += '<div class="gs-row"><span class="gs-row-b"><span class="gs-row-t" style="display:block;">' + esc(a.title) + '</span></span><span class="gs-badge ' + tone + '">' + txt + '</span></div>';
+        });
+        document.getElementById('scores').innerHTML = rows;
+
+        const sa = avg(st);
+        if (sa == null) {
+          document.getElementById('big').textContent = '—';
+          document.getElementById('big-badge').innerHTML = '';
+          document.getElementById('big-sub').textContent = 'Take a summative test in ' + T.title + ' to see your standing.';
+        } else {
+          const c = Transmutation.classifyStudent(sa);
+          const tone = c.key === 'enrichment' || c.key === 'on-track' ? 'gs-green' : c.key === 'remediation' ? 'gs-amber' : 'gs-red';
+          document.getElementById('big').textContent = Math.round(sa) + '%';
+          document.getElementById('big-badge').innerHTML = '<span class="gs-badge ' + tone + '">' + esc(c.label) + '</span>';
+          document.getElementById('big-sub').textContent = T.title + ' · ' + st.length + ' summative test' + (st.length > 1 ? 's' : '') + ' taken';
+        }
+        const f = (xs, n) => xs.length ? Math.round(avg(xs)) + '% · ' + xs.length + ' of ' + n : 'Not yet taken';
+        document.getElementById('bars').innerHTML =
+          bar('Written Work (quizzes)', f(ww, 3), avg(ww), '#0d47a1') +
+          bar('Summative Tests', f(st, 2), avg(st), '#0d47a1') +
+          bar('Performance Tasks', pt.length ? Math.round(avg(pt)) + '% · ' + pt.length + ' of 3' : 'Not yet graded', avg(pt), '#1b6e36') +
+          bar('Term Exam', te.length ? Math.round(te[0]) + '%' : 'Not yet taken', te[0], '#0d47a1');
+
+        // competencies to review: tests below passing, from the latest attempt
+        let review = '';
+        T.assessments.filter((a) => a.type !== 'pt').forEach((a) => {
+          const r = eff(current, a);
+          if (!r || r.e.percent >= PASS || typeof Retake === 'undefined') return;
+          const atts = Retake.attempts(r.rr);
+          const last = atts.length ? atts[atts.length - 1] : r.first;
+          const res = (last.itemResults || []).filter((x) => x && x.questionId != null).map((x) => ({ id: String(x.questionId), comp: x.competency, ok: !!x.correct }));
+          if (!res.length) return;
+          Retake.weakCompetencies(res).slice(0, 3).forEach((w) => {
+            const c = comps[w.code];
+            review += '<a class="gs-row" href="remediation.html?term=' + current + '&id=' + a.id + '"><span class="gs-ic gs-amber">' + ic('target') + '</span>' +
+              '<span class="gs-row-b"><span class="gs-row-t" style="display:block;">' + esc(c ? (c.shortLabel || c.description || w.code) : w.code) + '</span>' +
+              '<span class="gs-row-s" style="display:block;">' + w.correct + ' of ' + w.total + ' correct in ' + esc(a.title) + ' · tap to practice</span></span>' +
+              '<span class="gs-chev">' + ic('chev', 20) + '</span></a>';
+          });
+        });
+        document.getElementById('review').className = 'gs-card gs-list';
+        document.getElementById('review').innerHTML = review;
+        document.getElementById('review-wrap').classList.toggle('gs-hidden', !review);
+
+        const notes = ptGrades.filter((g) => g.term === current && g.teacherNotes);
+        document.getElementById('pt-notes').innerHTML = notes.map((g) =>
+          '<div class="gs-row" style="align-items:flex-start;"><span class="gs-ic gs-green">' + ic('pen') + '</span><span class="gs-row-b"><span class="gs-row-t" style="display:block;">' +
+          esc(g.ptId.toUpperCase()) + ' · ' + esc(g.totalScore) + ' / 100</span><span class="gs-row-s" style="display:block;">' + esc(g.teacherNotes) + '</span>' +
+          '<span class="gs-row-s" style="display:block;">' + esc(g.gradedBy || 'Teacher') + ' · ' + APP.formatDate(g.gradedAt) + '</span></span></div>').join('');
+        document.getElementById('pt-wrap').classList.toggle('gs-hidden', !notes.length);
+      }
+
+      function pick(termId) {
+        current = termId;
+        try { history.replaceState(null, '', '?term=' + termId); } catch (e) { /* file:// */ }
+        document.querySelectorAll('#term-seg button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.term === termId)));
+        render();
+      }
+      document.querySelectorAll('#term-seg button').forEach((b) => b.addEventListener('click', () => pick(b.dataset.term)));
+
+      (async function init() {
+        let access = {};
+        try { access = await TermAccess.get(user.section); } catch (e) { /* offline */ }
+        if (!Curriculum.term(current)) {
+          const open = ['term1', 'term2', 'term3'].filter((t) => access[t] === 'open');
+          current = open.length ? open[open.length - 1] : 'term1';
+        }
+        try {
+          const cj = await (await fetch('../data/competencies.json', { cache: 'no-cache' })).json();
+          ['term1', 'term2', 'term3'].forEach((t) => ((cj[t] || {}).competencies || []).forEach((c) => { comps[c.code] = c; }));
+        } catch (e) { /* codes only */ }
+        pick(current);
+        try {
+          const res = await PTUpload.pullMyGrades(user.lrn);
+          ptGrades = (res && res.ok && res.records) ? res.records : [];
+          render();
+        } catch (e) { /* offline */ }
+      })();
+    })();
+  </script>
+</body>
+</html>

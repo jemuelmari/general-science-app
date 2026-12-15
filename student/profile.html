@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d47a1" />
   <title>My Profile — General Science</title>
   <link rel="stylesheet" href="../assets/css/main.css" />
   <link rel="stylesheet" href="../assets/css/student.css" />
@@ -27,7 +28,7 @@
       font-family: inherit;
       font-size: 0.95rem;
       border: 1.5px solid #cfd8dc;
-      border-radius: 10px;
+      border-radius: 12px;
       background: #fff;
       color: #1a1a1a;
       transition: all 0.15s ease;
@@ -55,30 +56,27 @@
     .profile-btn-primary {
       width: 100%;
       padding: 14px 20px;
-      background: linear-gradient(135deg, #0d47a1, #1565c0);
+      background: #0d47a1;
       color: #fff;
       border: none;
-      border-radius: 10px;
+      border-radius: 12px;
       font-family: inherit;
       font-size: 1rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
-      box-shadow: 0 4px 12px rgba(13, 71, 161, 0.25);
+      
     }
 
-    .profile-btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(13, 71, 161, 0.35);
-    }
+    .profile-btn-primary:hover { background: #062b5f; }
 
     .profile-btn-outline {
       width: 100%;
       padding: 12px 20px;
       background: transparent;
       color: #0d47a1;
-      border: 2px solid #0d47a1;
-      border-radius: 10px;
+      border: 1px solid #0d47a1;
+      border-radius: 12px;
       font-family: inherit;
       font-size: 0.95rem;
       font-weight: 600;
@@ -89,50 +87,48 @@
     .profile-btn-outline:hover {
       background: #e3f2fd;
     }
+      details.gs-card > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    details.gs-card > summary::-webkit-details-marker { display: none; }
+    details.gs-card[open] > summary { margin-bottom: 14px; }
+    details.gs-card[open] > summary .gs-chev { transform: rotate(90deg); }
+    #sync-output .code { font: 700 22px monospace; letter-spacing: 1px; text-align: center; padding: 12px; background: #f4f6fa; border-radius: 12px; margin: 10px 0; }
+    .kv { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; padding: 6px 0; }
+    .kv span:last-child { font-weight: 600; text-align: right; }
   </style>
 </head>
-<body>
-
-  <header class="app-header">
-    <div class="container flex-between">
-      <div>
-        <h1>👤 My Profile</h1>
-        <span class="version">v1.0.0</span>
-      </div>
-      <a href="dashboard.html" class="btn btn-outline" style="color:#fff;border-color:#fff;font-size:0.85rem;">← Dashboard</a>
+<body data-gs-hub="student-me">
+  <header class="gs-head">
+    <div>
+      <div class="gs-kicker">Account</div>
+      <h1>Me</h1>
     </div>
   </header>
 
-  <main class="container" style="max-width:640px;padding-top:24px;padding-bottom:64px;">
-
-    <!-- Profile header card -->
-    <div class="card" id="profile-header">
-      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
-        <div id="profile-avatar" style="
-          width:72px;height:72px;border-radius:50%;
-          display:flex;align-items:center;justify-content:center;
-          font-size:1.6rem;font-weight:800;color:#fff;
-          background:linear-gradient(135deg,#0d47a1,#00acc1);
-          box-shadow:0 4px 12px rgba(13,71,161,0.25);
-          flex-shrink:0;
-        ">?</div>
-        <div style="flex:1;min-width:200px;">
-          <div id="profile-name" style="font-size:1.2rem;font-weight:700;color:var(--color-primary-dark);"></div>
-          <div id="profile-meta" class="text-muted text-small" style="margin-top:4px;"></div>
-        </div>
+  <main class="gs-main">
+    <section class="gs-card" id="profile-header" style="display:flex;align-items:center;gap:14px;">
+      <div id="profile-avatar" class="gs-avatar" style="width:56px;height:56px;font-size:20px;">?</div>
+      <div style="flex:1;min-width:0;">
+        <div id="profile-name" style="font-weight:700;font-size:17px;"></div>
+        <div id="profile-meta" class="gs-note" style="margin-top:2px;"></div>
       </div>
-    </div>
+    </section>
 
-    <!-- Edit form -->
-    <div class="card">
-      <div class="card-header">
-        <span class="card-title">✏️ Edit Your Details</span>
-      </div>
+    <div class="gs-lbl">Learning</div>
+    <section class="gs-card gs-list">
+      <a class="gs-row" href="tests.html" id="rem-link"><span class="gs-ic gs-amber"><i data-gs-icon="target"></i></span>
+        <span class="gs-row-b"><span class="gs-row-t" style="display:block;">Remediation practice</span><span class="gs-row-s" id="rem-sub" style="display:block;">Practice the competencies you missed · not graded</span></span>
+        <span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span></a>
+      <a class="gs-row" href="grades.html"><span class="gs-ic gs-blue"><i data-gs-icon="award"></i></span>
+        <span class="gs-row-b"><span class="gs-row-t" style="display:block;">Badges and scores</span><span class="gs-row-s" style="display:block;">Everything you earned this school year</span></span>
+        <span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span></a>
+    </section>
 
-      <p class="text-muted text-small" style="margin-bottom:16px;">
-        You can update your name, grade level, section, and sex. Your <strong>LRN cannot be changed</strong> since it is your unique identifier.
-      </p>
-
+    <div class="gs-lbl">Account</div>
+    <details class="gs-card" id="edit-box">
+      <summary><span class="gs-ic gs-gray"><i data-gs-icon="pen"></i></span>
+        <span class="gs-row-b"><span class="gs-row-t" style="display:block;">Edit my details</span><span class="gs-row-s" style="display:block;">Name, sex, grade level and section</span></span>
+        <span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span></summary>
+      <p class="gs-note" style="margin:0 0 16px;">Your <strong>LRN cannot be changed</strong> because it is your unique identifier.</p>
       <form id="profile-form">
 
         <div class="profile-form-group">
@@ -211,31 +207,143 @@
         <div id="profile-error" class="alert alert-danger hidden" style="margin-top:16px;"></div>
         <div id="profile-success" class="alert alert-success hidden" style="margin-top:16px;"></div>
       </form>
-    </div>
+    </details>
 
-    <!-- Danger zone -->
-    <div class="card" style="border-left:4px solid #c62828;">
-      <div class="card-header">
-        <span class="card-title" style="color:#c62828;">⚠️ Account Actions</span>
+    <div class="gs-lbl" id="sync">Sync and backup</div>
+    <section class="gs-card">
+      <div style="display:flex;gap:12px;align-items:center;">
+        <span class="gs-ic gs-green" id="sync-ic"><i data-gs-icon="sync"></i></span>
+        <div style="flex:1;min-width:0;"><div class="gs-row-t" id="sync-title">Sync</div><div class="gs-row-s" id="sync-sub">Checking…</div></div>
       </div>
-      <p class="text-muted text-small" style="margin-bottom:12px;">
-        This action cannot be undone.
-      </p>
-      <button type="button" id="btn-logout-clean" class="profile-btn-outline" style="color:#c62828;border-color:#c62828;">
-        🚪 Log Out (with data prompt)
-      </button>
-    </div>
+      <div style="margin-top:10px;">
+        <div class="kv"><span>Connection</span><span id="sync-connection-status">—</span></div>
+        <div class="kv"><span>Waiting to send</span><span id="sync-queue-size">0</span></div>
+        <div class="kv"><span>Failed</span><span id="sync-failed-size">0</span></div>
+        <div class="kv"><span>Last sync</span><span id="sync-last-sync">—</span></div>
+      </div>
+      <div id="sync-error-msg" class="gs-note" style="display:none;margin-top:8px;padding:8px 10px;background:#fde7e5;color:#a3241b;border-radius:10px;"></div>
+      <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;">
+        <button type="button" class="gs-btn primary" style="flex:1;" id="sync-now-btn">Sync now</button>
+        <button type="button" class="gs-btn soft" style="flex:1;" id="sync-retry-btn">Retry failed</button>
+      </div>
+      <p class="gs-note" style="margin:16px 0 8px;">Send your progress to your teacher another way, or keep a backup file for another device.</p>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button type="button" class="gs-btn ghost" id="btn-sync-code"><i data-gs-icon="key" data-size="18"></i> Make a sync code</button>
+        <button type="button" class="gs-btn ghost" id="btn-export-json"><i data-gs-icon="download" data-size="18"></i> Download backup file</button>
+        <button type="button" class="gs-btn ghost" id="btn-import-json"><i data-gs-icon="upload" data-size="18"></i> Restore from backup</button>
+        <input type="file" id="import-file" accept="application/json" class="hidden" />
+      </div>
+      <div id="sync-output" style="margin-top:12px;"></div>
+    </section>
 
+    <button type="button" id="btn-logout-clean" class="gs-btn danger full" style="margin-top:18px;"><i data-gs-icon="logout" data-size="18"></i> Log out</button>
+    <p class="gs-foot">General Science App · <span id="app-ver"></span><br>Developed by Jemuel C. Mari, Teacher II</p>
   </main>
 
-  <footer class="app-footer">
-    <p>General Science Online Modular Application · <span class="version">v1.0.0</span></p>
-  </footer>
+  <script src="../config.js?v=1.5.0"></script>
+  <script src="../assets/js/app.js?v=1.5.0"></script>
+  <script src="../assets/js/store.js?v=1.5.0"></script>
+  <script src="../assets/js/retake.js?v=1.5.0"></script>
+  <script src="../assets/js/security.js?v=1.5.0"></script>
+  <script src="../assets/js/sync.js?v=1.5.0"></script>
+  <script src="../assets/js/sync-auto.js?v=1.5.0"></script>
+  <script src="../assets/js/backup.js?v=1.5.0"></script>
+  <script src="profile.js?v=1.5.0"></script>
+  <script>
+    (function () {
+      'use strict';
+      const user = Store.getCurrentUser();
+      if (!user) return;
+      document.getElementById('app-ver').textContent = 'v' + ((typeof CONFIG !== 'undefined' && CONFIG.VERSION) || '');
+      if (location.hash === '#sync') setTimeout(() => document.getElementById('sync').scrollIntoView(), 50);
 
-  <script src="../config.js?v=1.3.0-1ff8630?v=1.3.0-1ff8630?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/app.js?v=1.3.0-1ff8630?v=1.3.0-1ff8630?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/store.js?v=1.3.0-1ff8630?v=1.3.0-1ff8630?v=1.3.0-1ff8630"></script>
-  <script src="../assets/js/backup.js"></script>
-  <script src="profile.js"></script>
+      /* remediation: point to the first test below passing */
+      try {
+        const PASS = (typeof CONFIG !== 'undefined' && CONFIG.PASSING_PERCENT) || 70;
+        const sc = Store.getScores(user.lrn), low = [];
+        ['term1', 'term2', 'term3'].forEach((term) => {
+          const t = sc[term] || {};
+          const chk = (id, first) => {
+            if (!first || first.percent == null) return;
+            const e = (typeof Retake !== 'undefined') ? Retake.effective(first, t.retakes && t.retakes[id]) : first;
+            if (e.percent < PASS) low.push({ term, id });
+          };
+          chk('te', (t.te && t.te.te) || (t.te && t.te.percent != null ? t.te : null));
+          ['quizzes', 'st'].forEach((k) => Object.keys(t[k] || {}).forEach((id) => chk(id, t[k][id])));
+        });
+        if (low.length) {
+          document.getElementById('rem-link').href = 'remediation.html?term=' + low[0].term + '&id=' + low[0].id;
+          document.getElementById('rem-sub').textContent = low.length + ' test' + (low.length > 1 ? 's' : '') + ' to practice · not graded';
+        } else {
+          document.getElementById('rem-sub').textContent = 'Nothing to practice right now · great job!';
+        }
+      } catch (e) { /* ignore */ }
+
+      /* sync status */
+      if (typeof SyncAuto !== 'undefined') {
+        SyncAuto.onStatus(function (s) {
+          const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+          let title = 'All synced', sub = 'Your scores reach your teacher automatically.', tone = 'gs-green';
+          if (!s.backendEnabled) { title = 'Sync is not set up'; sub = 'Use a backup file to send your progress.'; tone = 'gs-gray'; }
+          else if (!s.online) { title = 'Offline'; sub = 'Your work is saved here and sends when you are back online.'; tone = 'gs-gray'; }
+          else if (s.status === 'failed') { title = 'Sync failed'; sub = 'Tap Retry failed, or try again later.'; tone = 'gs-red'; }
+          else if (s.queueSize > 0 || s.status === 'pending') { title = 'Waiting to sync'; sub = s.queueSize + ' item(s) will be sent soon.'; tone = 'gs-amber'; }
+          document.getElementById('sync-ic').className = 'gs-ic ' + tone;
+          set('sync-title', title); set('sync-sub', sub);
+          set('sync-connection-status', s.online ? 'Online' : 'Offline');
+          set('sync-queue-size', s.queueSize); set('sync-failed-size', s.failed);
+          set('sync-last-sync', s.lastSync ? APP.formatDate(s.lastSync) : 'Never');
+          const err = document.getElementById('sync-error-msg');
+          err.style.display = s.lastError ? 'block' : 'none';
+          err.textContent = s.lastError || '';
+        });
+        document.getElementById('sync-now-btn').addEventListener('click', async function () {
+          const btn = this; btn.disabled = true; btn.textContent = 'Syncing…';
+          try {
+            const r = await SyncAuto.flushNow();
+            if (r.pushed > 0) APP.toast('✅ Synced ' + r.pushed + ' attempt(s)', 'success');
+            else if (r.reason) APP.toast('Sync skipped: ' + r.reason, 'info');
+            else APP.toast('Nothing to sync', 'info');
+          } catch (e) { APP.toast('Sync failed: ' + e.message, 'danger'); }
+          finally { btn.disabled = false; btn.textContent = 'Sync now'; }
+        });
+        document.getElementById('sync-retry-btn').addEventListener('click', async function () {
+          const btn = this; btn.disabled = true;
+          try { await SyncAuto.retryFailed(); APP.toast('Retry queued', 'info'); }
+          catch (e) { APP.toast('Retry failed: ' + e.message, 'danger'); }
+          finally { btn.disabled = false; }
+        });
+      }
+
+      /* sync code + backup (moved from the old dashboard) */
+      const codeBtn = document.getElementById('btn-sync-code');
+      codeBtn.addEventListener('click', async () => {
+        codeBtn.disabled = true;
+        try {
+          const result = await Sync.generateSyncCode(user.lrn, null);
+          const out = document.getElementById('sync-output');
+          out.innerHTML = '<div class="gs-note">Send this code to your teacher' + (result.mode === 'backend' ? ' — it works on any device.' : ' — it only works on THIS device.') + '</div><div class="code"></div>';
+          out.querySelector('.code').textContent = result.code;
+          APP.toast('Sync code made!', 'success');
+        } catch (e) { APP.toast('Failed: ' + e.message, 'danger'); }
+        finally { codeBtn.disabled = false; }
+      });
+      document.getElementById('btn-export-json').addEventListener('click', async () => {
+        try { const fn = await Sync.exportAsFile(user.lrn, null); APP.toast('Saved: ' + fn, 'success'); }
+        catch (e) { APP.toast('Export failed: ' + e.message, 'danger'); }
+      });
+      document.getElementById('btn-import-json').addEventListener('click', () => document.getElementById('import-file').click());
+      document.getElementById('import-file').addEventListener('change', async (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        try {
+          const data = await Backup.uploadBackup(file);
+          APP.toast('Backup restored for ' + data.user.firstName + '!', 'success');
+          setTimeout(() => location.reload(), 900);
+        } catch (err) { APP.toast('Import failed: ' + err.message, 'danger'); }
+        e.target.value = '';
+      });
+    })();
+  </script>
 </body>
 </html>

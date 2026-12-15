@@ -2,397 +2,188 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Teacher Dashboard — General Science</title>
-  <link rel="stylesheet" href="assets/css/main.css?v=1.3.0-1ff8630" />
-  <link rel="stylesheet" href="assets/css/teacher.css?v=1.3.0-1ff8630" />
-  <style>
-    /* HERO */
-    .teacher-hero {
-      background: linear-gradient(135deg, #0d47a1 0%, #1565c0 60%, #00acc1 100%);
-      border-radius: 18px; padding: 32px 24px; color: #fff; margin-bottom: 24px;
-      box-shadow: 0 8px 24px rgba(13,71,161,0.25); position: relative; overflow: hidden;
-    }
-    .teacher-hero::before {
-      content: ''; position: absolute; top: -80px; right: -80px;
-      width: 250px; height: 250px; border-radius: 50%;
-      background: rgba(255,255,255,0.08);
-    }
-    .teacher-hero-content { position: relative; z-index: 1; }
-    .teacher-hero-text h1 { font-size: clamp(1.5rem, 4vw, 2rem); margin: 0 0 6px; font-weight: 800; }
-    .teacher-hero-text p { margin: 0 0 16px; opacity: 0.95; font-size: clamp(0.85rem, 2vw, 1rem); }
-    .teacher-hero-meta { display: flex; flex-wrap: wrap; gap: 10px; }
-    .teacher-hero-stat {
-      display: flex; align-items: center; gap: 8px;
-      background: rgba(255,255,255,0.15); padding: 8px 14px;
-      border-radius: 999px; font-size: 0.85rem; backdrop-filter: blur(10px);
-    }
-
-    /* STATS GRID */
-    .stats-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 16px; margin-bottom: 24px;
-    }
-    .stat-card {
-      background: #fff; border-radius: 14px; padding: 20px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-      display: flex; align-items: center; gap: 16px; border-left: 4px solid #0d47a1;
-    }
-    .stat-icon { font-size: 2rem; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: #e3f2fd; border-radius: 12px; flex-shrink: 0; }
-    .stat-value { font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 800; color: #1a1a1a; line-height: 1; }
-    .stat-label { font-size: 0.75rem; color: #5f6368; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-top: 4px; }
-
-    /* ACTION GRID */
-    .action-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-bottom: 32px; }
-    .action-card {
-      background: #fff; border-radius: 14px; padding: 20px; text-decoration: none; color: inherit;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.05); transition: all 0.15s ease;
-      display: flex; flex-direction: column; gap: 8px; position: relative; border-top: 4px solid transparent;
-    }
-    .action-card:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.1); }
-    .action-icon { font-size: 2rem; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: #f5f7fa; border-radius: 12px; margin-bottom: 4px; }
-    .action-card h3 { font-size: 1rem; font-weight: 700; color: #1a1a1a; margin: 0; }
-    .action-card p { font-size: 0.82rem; color: #5f6368; line-height: 1.5; margin: 0; }
-    .action-badge { position: absolute; top: 14px; right: 14px; padding: 3px 10px; border-radius: 999px; font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; }
-
-    /* ROSTER TABLE */
-    .section-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
-    .section-title { font-size: clamp(1.1rem, 2.5vw, 1.3rem); font-weight: 700; color: #0d47a1; margin: 0; }
-    .roster-filters { display: flex; gap: 10px; flex-wrap: wrap; }
-    .roster-filters select, .roster-filters input { padding: 8px 12px; border: 1.5px solid #cfd8dc; border-radius: 8px; font-family: inherit; font-size: 0.85rem; }
-    .table-responsive { width: 100%; overflow-x: auto; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); background: #fff; }
-    .modern-table { width: 100%; min-width: 700px; border-collapse: collapse; font-size: 0.85rem; }
-    .modern-table th { background: #f5f7fa; text-align: left; padding: 12px 16px; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.5px; color: #5f6368; font-weight: 700; border-bottom: 2px solid #e0e0e0; white-space: nowrap; }
-    .modern-table td { padding: 12px 16px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
-
-    @media (max-width: 768px) {
-      .teacher-hero { padding: 24px 18px; }
-      .action-grid { grid-template-columns: 1fr; }
-      .stat-card { padding: 16px; }
-      .roster-filters select, .roster-filters input { font-size: 16px; }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d47a1" />
+  <title>Teacher Home — General Science</title>
+  <link rel="stylesheet" href="assets/css/main.css?v=1.5.0" />
+  <link rel="stylesheet" href="assets/css/teacher.css?v=1.5.0" />
 </head>
-<body>
-
-  <header class="app-header teacher-header">
-    <div class="container flex-between">
-      <div>
-        <h1>👩‍🏫 Teacher Dashboard</h1>
-        <span class="version">v1.0.10</span>
-      </div>
-      <nav class="teacher-nav">
-        <a href="instructor.html">🏠 Dashboard</a>
-        <a href="classrecord.html">📊 Class Record</a>
-        <a href="teacher/pt-submissions.html" style="color:#ffd54f;border-color:#ffd54f;">📋 PT Submissions</a>
-        <a href="teacher/pt-reupload-requests.html" style="color:#ffd54f;border-color:#ffd54f;">🔄 PT Re-uploads</a>
-        <button id="btn-logout">🚪 Logout</button>
-      </nav>
+<body data-gs-hub="teacher-home" class="gs-wide">
+  <header class="gs-head">
+    <div>
+      <div class="gs-kicker" id="kicker">Grade 11 · General Science</div>
+      <h1 id="hello">Good day!</h1>
     </div>
+    <button type="button" class="gs-iconbtn" id="btn-refresh" aria-label="Refresh"><i data-gs-icon="sync"></i></button>
   </header>
 
-  <main class="container" style="padding-top:24px;padding-bottom:64px;">
+  <main class="gs-main">
+    <div class="gs-stats">
+      <a class="gs-stat" href="teacher/students.html"><b id="stat-total">—</b><span>Students</span></a>
+      <a class="gs-stat" href="teacher/exams.html"><b id="stat-check" style="color:#8a4b06;">—</b><span>To check</span></a>
+      <a class="gs-stat" href="teacher/students.html?show=help"><b id="stat-help" style="color:#a3241b;">—</b><span>Need help</span></a>
+      <a class="gs-stat" href="teacher/activity-tracker.html"><b id="stat-progress" style="color:#1b6e36;">—</b><span>Avg lesson progress</span></a>
+    </div>
 
-    <div class="teacher-hero">
-      <div class="teacher-hero-content">
-        <div class="teacher-hero-text">
-          <h1>Welcome back, Teacher! 👋</h1>
-          <p>General Science · Grade 11 · Academic A &amp; B</p>
-          <div class="teacher-hero-meta">
-            <div class="teacher-hero-stat"><span>👥</span><div><strong id="stat-total">0</strong> students</div></div>
-            <div class="teacher-hero-stat"><span>📘</span><div><strong>3</strong> terms</div></div>
-            <div class="teacher-hero-stat"><span>📝</span><div><strong>9</strong> assessments per term</div></div>
-          </div>
-        </div>
+    <div class="gs-two">
+      <div>
+        <div class="gs-lbl">To do</div>
+        <section class="gs-card gs-list">
+          <a class="gs-row" href="teacher/pt-submissions.html"><span class="gs-ic gs-amber"><i data-gs-icon="upload"></i></span>
+            <span class="gs-row-b"><span class="gs-row-t" style="display:block;">PT submissions</span><span class="gs-row-s" id="todo-pt" style="display:block;">Checking…</span></span><span id="b-pt"></span></a>
+          <a class="gs-row" href="teacher/retake-requests.html"><span class="gs-ic gs-blue"><i data-gs-icon="redo"></i></span>
+            <span class="gs-row-b"><span class="gs-row-t" style="display:block;">Retake requests</span><span class="gs-row-s" id="todo-rt" style="display:block;">Checking…</span></span><span id="b-rt"></span></a>
+          <a class="gs-row" href="teacher/pt-reupload-requests.html"><span class="gs-ic gs-gray"><i data-gs-icon="file"></i></span>
+            <span class="gs-row-b"><span class="gs-row-t" style="display:block;">PT re-upload requests</span><span class="gs-row-s" id="todo-ru" style="display:block;">Checking…</span></span><span id="b-ru"></span></a>
+          <a class="gs-row" href="teacher/sync-center.html"><span class="gs-ic gs-green"><i data-gs-icon="sync"></i></span>
+            <span class="gs-row-b"><span class="gs-row-t" style="display:block;">Sync center</span><span class="gs-row-s" style="display:block;">Import codes, files or Google Sheets</span></span><span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span></a>
+        </section>
+      </div>
+      <div>
+        <div class="gs-lbl">Needs attention</div>
+        <section class="gs-card gs-list" id="attention"><p class="gs-empty">Loading students…</p></section>
       </div>
     </div>
 
-    <div class="stats-grid" id="quick-stats">
-      <div class="stat-card">
-        <div class="stat-icon">👥</div>
-        <div><div class="stat-value" id="stat-total-students">0</div><div class="stat-label">Total Students</div></div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">✍️</div>
-        <div><div class="stat-value" id="stat-active-learners">0</div><div class="stat-label">Active Learners</div></div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">📈</div>
-        <div><div class="stat-value" id="stat-avg-progress">0%</div><div class="stat-label">Avg Progress</div></div>
-      </div>
-    </div>
+    <div class="gs-lbl">Quick actions</div>
+    <nav class="gs-qa" aria-label="Quick actions">
+      <a href="teacher/tos-generator.html"><span class="gs-ic gs-blue"><i data-gs-icon="ruler"></i></span>Table of Specification</a>
+      <a href="teacher/print-exam.html"><span class="gs-ic gs-blue"><i data-gs-icon="printer"></i></span>Print exam</a>
+      <a href="teacher/paper-answers.html"><span class="gs-ic gs-blue"><i data-gs-icon="pen"></i></span>Paper answers</a>
+      <a href="teacher/score-entry.html"><span class="gs-ic gs-blue"><i data-gs-icon="clip"></i></span>Score entry</a>
+      <a href="teacher/item-analysis.html"><span class="gs-ic gs-green"><i data-gs-icon="analyze"></i></span>Item analysis</a>
+      <a href="teacher/remediation.html"><span class="gs-ic gs-green"><i data-gs-icon="target"></i></span>Remediation</a>
+      <a href="classrecord.html"><span class="gs-ic gs-blue"><i data-gs-icon="table"></i></span>Class record</a>
+      <a href="teacher/deped-ecr.html"><span class="gs-ic gs-blue"><i data-gs-icon="file"></i></span>Fill DepEd ECR</a>
+    </nav>
 
-    <div class="dash-section-title" style="color:#0d47a1;display:flex;align-items:center;gap:10px;margin:28px 0 14px;font-size:1.1rem;font-weight:700;">
-      <span style="display:inline-block;width:4px;height:20px;background:linear-gradient(180deg,#0d47a1,#00acc1);border-radius:2px;"></span>
-      🧰 Teacher Tools
-    </div>
-
-    <!-- FULL ACTION GRID -->
-    <div class="action-grid">
-      <a class="action-card" href="teacher/term-control.html" style="border-top-color:#0d47a1;">
-        <div class="action-icon" style="background:#e3f2fd;">🔓</div>
-        <h3>Term Access Control</h3>
-        <p>Open or lock each term per section — students can't enter locked terms</p>
-      </a>
-
-      <a class="action-card" href="teacher/pt-submissions.html" style="border-top-color:#00695c;background:linear-gradient(135deg,#e0f2f1,#ffffff);">
-        <div class="action-icon" style="background:#e0f2f1;">📋</div>
-        <h3>PT Submissions</h3>
-        <p>View student performance task submissions, grade with rubrics, and send scores back to students</p>
-        <span class="action-badge" style="background:#e0f2f1;color:#00695c;">New</span>
-      </a>
-
-      <a class="action-card" href="teacher/sync-center.html">
-        <div class="action-icon">🔄</div>
-        <h3>Sync Center</h3>
-        <p>Import student progress via sync codes, JSON files, or Google Sheets</p>
-      </a>
-
-      <a class="action-card" href="teacher/evidence.html" style="border-top-color:#0d47a1;background:linear-gradient(135deg,#e3f2fd,#ffffff);">
-        <div class="action-icon" style="background:#e3f2fd;">📄</div>
-        <h3>Exam Evidence</h3>
-        <p>Generate printable Word (.docx) proof of exam per student — with answers, correct answers, score, and signature blocks</p>
-        <span class="action-badge" style="background:#e3f2fd;color:#0d47a1;">New</span>
-      </a>
-
-      <a class="action-card" href="teacher/score-entry.html" style="border-top-color:#6a1b9a;background:linear-gradient(135deg,#f3e5f5,#ffffff);">
-        <div class="action-icon" style="background:#f3e5f5;">✍️</div>
-        <h3>Score Entry (Paper &amp; Pen)</h3>
-        <p>Type the scores of students who took a quiz, ST, Term Exam or PT on paper — or correct a score. Counts everywhere in the gradebook.</p>
-        <span class="action-badge" style="background:#f3e5f5;color:#4a148c;">New</span>
-      </a>
-
-      <a class="action-card" href="teacher/remediation.html" style="border-top-color:#c62828;background:linear-gradient(135deg,#ffebee,#ffffff);">
-        <div class="action-icon" style="background:#ffebee;">🩺</div>
-        <h3>Remediation</h3>
-        <p>Students below passing per test, with the competencies they missed. Give a retake code or print individual retake papers — same TOS, new questions on their weak competencies (max 2 retakes).</p>
-        <span class="action-badge" style="background:#ffebee;color:#b71c1c;">New</span>
-      </a>
-
-      <a class="action-card" href="teacher/paper-answers.html" style="border-top-color:#2e7d32;background:linear-gradient(135deg,#e8f5e9,#ffffff);">
-        <div class="action-icon" style="background:#e8f5e9;">📝</div>
-        <h3>Paper Answers</h3>
-        <p>Type the letters each student answered on a paper exam (Set A/B). Scores are checked automatically and appear in Item Analysis like online answers.</p>
-        <span class="action-badge" style="background:#e8f5e9;color:#1b5e20;">New</span>
-      </a>
-
-      <a class="action-card" href="teacher/print-exam.html" style="border-top-color:#2e7d32;background:linear-gradient(135deg,#e8f5e9,#ffffff);">
-        <div class="action-icon" style="background:#e8f5e9;">🖨️</div>
-        <h3>Print Exam Copies</h3>
-        <p>Print the actual quiz, ST and Term Exam questions (Set A / Set B) for students without internet — or save as editable Word (.docx) first</p>
-        <span class="action-badge" style="background:#e8f5e9;color:#1b5e20;">New</span>
-      </a>
-
-      <a class="action-card" href="teacher/retake-requests.html" style="border-top-color:#ed6c02;background:linear-gradient(135deg,#fff8e1,#ffffff);">
-        <div class="action-icon" style="background:#fff3e0;">🔑</div>
-        <h3>Retake Requests</h3>
-        <p>Review student retake requests, generate codes, and send them via chat</p>
-        <span class="action-badge" style="background:#fff3e0;color:#e65100;">New</span>
-      </a>
-
-      <a class="action-card" href="teacher/deped-ecr.html" style="border-top-color:#2e7d32;background:linear-gradient(135deg,#e8f5e9,#ffffff);">
-        <div class="action-icon" style="background:#e8f5e9;">📗</div>
-        <h3>Fill DepEd ECR</h3>
-        <p>Upload the official SHS ECR (.xlsx) — the app types in every quiz, PT, ST and TE score, then download the same DepEd file</p>
-        <span class="action-badge" style="background:#e8f5e9;color:#1b5e20;">New</span>
-      </a>
-
-      <a class="action-card" href="teacher/tos-generator.html" style="border-top-color:#ed6c02;background:linear-gradient(135deg,#fff8e1,#ffffff);">
-        <div class="action-icon" style="background:#fff3e0;">📐</div>
-        <h3>Table of Specification</h3>
-        <p>Auto-generate TOS for Summative Tests and Term Exams with Bloom's distribution and answer keys — print, PDF or Word (.docx)</p>
-      </a>
-
-      <a class="action-card" href="teacher/item-analysis.html">
-        <div class="action-icon">🔬</div>
-        <h3>Item Analysis</h3>
-        <p>Analyze quiz results per item, plus the DepEd school-format Item Analysis (Excel download / copy)</p>
-      </a>
-
-      <a class="action-card" href="teacher/intervention.html">
-        <div class="action-icon">🎯</div>
-        <h3>Intervention</h3>
-        <p>Classify students by performance and generate targeted intervention plans</p>
-      </a>
-
-      <a class="action-card" href="teacher/activity-tracker.html">
-        <div class="action-icon">📋</div>
-        <h3>Activity Tracker</h3>
-        <p>Monitor weekly lesson completion and activity pass rates</p>
-      </a>
-
-      <a class="action-card" href="teacher/assessment-tracker.html">
-        <div class="action-icon">📈</div>
-        <h3>Assessment Tracker</h3>
-        <p>Track quizzes, STs, PTs, and Term Exam submissions at a glance</p>
-      </a>
-
-      <a class="action-card" href="teacher/locked-assessments.html">
-        <div class="action-icon">🔒</div>
-        <h3>Locked Assessments</h3>
-        <p>Review and unlock assessments that students failed or were locked out of</p>
-      </a>
-
-      <a class="action-card" href="teacher/normalize-names.html">
-        <div class="action-icon">📝</div>
-        <h3>Normalize Names</h3>
-        <p>Fix student name formatting (ALL CAPS last name, Title Case first name)</p>
-      </a>
-
-      <a class="action-card" href="classrecord.html">
-        <div class="action-icon">📊</div>
-        <h3>Class Record</h3>
-        <p>Complete gradebook with transmutation, reports, and item analytics</p>
-      </a>
-
-      <a class="action-card" href="classrecord/grading-sheet.html" style="border-top-color:#0d47a1;background:linear-gradient(135deg,#e3f2fd,#ffffff);">
-        <div class="action-icon" style="background:#e3f2fd;">📄</div>
-        <h3>Grading Sheet</h3>
-        <p>Detailed grade computation per learner: Written Works, Performance Tasks, Term Assessment, and transmuted grade</p>
-      </a>
-
-      <a class="action-card" href="classrecord/reports.html" style="border-top-color:#0d47a1;background:linear-gradient(135deg,#e3f2fd,#ffffff);">
-        <div class="action-icon" style="background:#e3f2fd;">📈</div>
-        <h3>Class Reports</h3>
-        <p>Class performance report and mean percentage score (MPS) per assessment, printable and exportable</p>
-      </a>
-
-      <a class="action-card" href="diagnostics.html" style="border-top-color:#2e7d32;background:linear-gradient(135deg,#f1f8f4,#ffffff);">
-        <div class="action-icon" style="background:#e8f5e9;">🔬</div>
-        <h3>Self-Diagnostic</h3>
-        <p>Run a full health check on the app — detects missing files, broken JSON, backend issues, and more</p>
-        <span class="action-badge" style="background:#e8f5e9;color:#1b5e20;">Run anytime</span>
-      </a>
-    </div>
-
-    <div class="section-header">
-      <h2 class="section-title">👥 Student Roster</h2>
-      <div class="roster-filters">
-        <select id="roster-section">
-          <option value="">All Sections</option>
-          <option value="ACADEMIC A">ACADEMIC A</option>
-          <option value="ACADEMIC B">ACADEMIC B</option>
-        </select>
-        <input type="text" id="roster-search" placeholder="Search by name or LRN…" />
-        <button id="btn-refresh-roster" class="btn btn-primary" style="padding:8px 16px;font-size:0.85rem;border-radius:8px;background:#0d47a1;color:#fff;border:none;font-weight:700;cursor:pointer;">🔄 Refresh</button>
-      </div>
-    </div>
-
-    <div class="table-responsive">
-      <table class="modern-table">
-        <thead>
-          <tr><th>Student</th><th>LRN</th><th>Section</th><th>Sex</th><th>T1 Days</th><th>T2 Days</th><th>T3 Days</th><th>Actions</th></tr>
-        </thead>
-        <tbody id="roster-body">
-          <tr><td colspan="8" style="text-align:center;padding:40px;color:#90a4ae;">Loading students from cloud…</td></tr>
-        </tbody>
-      </table>
-    </div>
-
+    <div class="gs-lbl">Term</div>
+    <a href="teacher/term-control.html" class="gs-card" style="display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;">
+      <span class="gs-ic gs-green"><i data-gs-icon="key"></i></span>
+      <span class="gs-row-b"><span class="gs-row-t" style="display:block;" id="term-title">Term access</span><span class="gs-row-s" style="display:block;" id="term-sub">Open or lock each term per section</span></span>
+      <span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span>
+    </a>
   </main>
 
-  <footer class="app-footer"><p>General Science Online Modular Application · <span class="version">v1.0.10</span></p></footer>
-
-  <script src="config.js?v=1.3.0-1ff8630"></script>
-  <script src="assets/js/app.js?v=1.3.0-1ff8630"></script>
-  <script src="assets/js/store.js?v=1.3.0-1ff8630"></script>
-  <script src="assets/js/security.js?v=1.3.0-1ff8630"></script>
-  <script src="assets/js/transmutation.js?v=1.3.0-1ff8630"></script>
-  <script src="assets/js/teacher-auth.js?v=1.3.0-1ff8630"></script>
-  <script src="assets/js/teacher-auth-boot.js?v=1.3.0-1ff8630"></script>
-  <script src="assets/js/teacher-cloud.js?v=1.3.0-1ff8630"></script>
-  <script src="assets/js/retake.js?v=1.3.0-1ff8630"></script>
+  <script src="config.js?v=1.5.0"></script>
+  <script src="assets/js/app.js?v=1.5.0"></script>
+  <script src="assets/js/store.js?v=1.5.0"></script>
+  <script src="assets/js/security.js?v=1.5.0"></script>
+  <script src="assets/js/transmutation.js?v=1.5.0"></script>
+  <script src="assets/js/sync.js?v=1.5.0"></script>
+  <script src="assets/js/teacher-auth.js?v=1.5.0"></script>
+  <script src="assets/js/teacher-auth-boot.js?v=1.5.0"></script>
   <script>
-    (function() {
+    if (typeof TeacherAuth !== 'undefined') { if (!TeacherAuth.isAuthenticated()) { location.replace('teacher-login.html?next=instructor.html'); throw new Error('login required'); } TeacherAuth.init(); }
+  </script>
+  <script src="assets/js/teacher-cloud.js?v=1.5.0"></script>
+  <script src="assets/js/retake.js?v=1.5.0"></script>
+  <script src="assets/js/pt-grade.js?v=1.5.0"></script>
+  <script src="assets/js/term-access.js?v=1.5.0"></script>
+  <script>
+    (function () {
       'use strict';
+      const esc = (v) => String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const $ = (id) => document.getElementById(id);
+      const PASS = (typeof CONFIG !== 'undefined' && CONFIG.PASSING_PERCENT) || 70;
+      const h = new Date().getHours();
+      $('hello').textContent = h < 12 ? 'Good morning!' : h < 18 ? 'Good afternoon!' : 'Good evening!';
+      const badge = (n, tone) => n ? '<span class="gs-badge ' + tone + '">' + n + '</span>' : '<span class="gs-chev"><i data-gs-icon="chev" data-size="20"></i></span>';
+      let toCheck = { pt: 0, rt: 0, ru: 0 };
+      function setCheck() {
+        const n = toCheck.pt + toCheck.rt + toCheck.ru;
+        $('stat-check').textContent = n;
+        const tryBadge = () => { if (window.GS && GS.badge) GS.badge('exams', toCheck.pt + toCheck.rt + toCheck.ru); else setTimeout(tryBadge, 300); };
+        tryBadge();
+      }
 
-      let allStudents = [];
+      /* students below passing in any quiz, ST or TE (grade record = first attempt + retakes) */
+      function lowTests(s) {
+        const sc = (s.progress && s.progress.scores) || {};
+        const out = [];
+        ['term1', 'term2', 'term3'].forEach((term) => {
+          ['quiz1', 'quiz2', 'quiz3', 'st1', 'st2', 'te'].forEach((id) => {
+            const r = TeacherCloud.getGradeRecord(sc, term, id);
+            const p = r ? TeacherCloud.percentOf(r) : null;
+            if (p != null && p < PASS) out.push({ term, id, p: Math.round(p) });
+          });
+        });
+        return out;
+      }
+      const LBL = { quiz1: 'Quiz 1', quiz2: 'Quiz 2', quiz3: 'Quiz 3', st1: 'ST 1', st2: 'ST 2', te: 'Term Exam' };
 
       async function loadStudents() {
-        const tbody = document.getElementById('roster-body');
-        tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;padding:40px;">⏳ Fetching students from cloud…</td></tr>';
-
         try {
-          allStudents = await TeacherCloud.fetchStudents();
-          
-          if (!allStudents.length) {
-            tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;padding:40px;">📭 No students found.</td></tr>';
-          } else {
-            renderStats();
-            renderRoster();
-          }
-        } catch (err) {
-          tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;padding:40px;color:#c62828;">❌ ${err.message}</td></tr>`;
-        }
-      }
-
-      function renderStats() {
-        const total = allStudents.length;
-        let active = 0;
-        let totalProgress = 0;
-        
-        allStudents.forEach(s => {
-          let daysDone = 0;
-          const p = s.progress?.progress || {};
-          ['term1', 'term2', 'term3'].forEach(t => {
-             if (p[t] && p[t].completed) {
-               daysDone += p[t].completed.length;
-             }
+          const list = await TeacherCloud.fetchStudents();
+          let days = 0, help = [];
+          list.forEach((s) => {
+            const p = (s.progress && s.progress.progress) || {};
+            ['term1', 'term2', 'term3'].forEach((t) => { days += (p[t] && p[t].completed ? p[t].completed.length : 0); });
+            const low = lowTests(s);
+            if (low.length) help.push({ s, low });
           });
-          if (daysDone > 0) active++;
-          totalProgress += daysDone;
-        });
-        
-        const avg = total > 0 ? Math.round((totalProgress / (total * 120)) * 100) : 0;
-        
-        document.getElementById('stat-total-students').textContent = total;
-        document.getElementById('stat-total').textContent = total;
-        document.getElementById('stat-active-learners').textContent = active;
-        document.getElementById('stat-avg-progress').textContent = avg + '%';
+          $('stat-total').textContent = list.length;
+          $('stat-help').textContent = help.length;
+          $('stat-progress').textContent = list.length ? Math.round(days / (list.length * 120) * 100) + '%' : '0%';
+          help.sort((a, b) => b.low.length - a.low.length);
+          $('attention').innerHTML = help.length ? help.slice(0, 5).map(({ s, low }) => {
+            const ini = esc(((s.firstName || ' ')[0] + (s.lastName || ' ')[0]).toUpperCase());
+            const what = low.slice(0, 2).map((x) => x.term.replace('term', 'T') + ' ' + LBL[x.id] + ' ' + x.p + '%').join(' · ');
+            return '<a class="gs-row" href="teacher/remediation.html"><span class="gs-ic gs-blue">' + ini + '</span><span class="gs-row-b"><span class="gs-row-t" style="display:block;">' +
+              esc(s.lastName + ', ' + s.firstName) + '</span><span class="gs-row-s" style="display:block;">' + esc(s.section) + ' · ' + esc(what) + '</span></span><span class="gs-badge gs-red">' + low.length + ' below</span></a>';
+          }).join('') + (help.length > 5 ? '<a class="gs-row" href="teacher/students.html?show=help" style="justify-content:center;color:#0d47a1;font-weight:600;font-size:14px;">See all ' + help.length + '</a>' : '')
+            : '<p class="gs-empty">Everyone is at or above passing. 🎉</p>';
+        } catch (err) {
+          $('attention').innerHTML = '<p class="gs-empty" style="color:#a3241b;">Could not load students: ' + esc(err.message) + '</p>';
+        }
       }
 
-      function renderRoster() {
-        const tbody = document.getElementById('roster-body');
-        const sectionFilter = document.getElementById('roster-section').value;
-        const searchFilter = (document.getElementById('roster-search').value || '').toLowerCase();
-
-        let filtered = allStudents;
-        if (sectionFilter) filtered = filtered.filter(s => s.section === sectionFilter);
-        if (searchFilter) {
-          filtered = filtered.filter(s => 
-            (s.firstName + ' ' + s.lastName).toLowerCase().includes(searchFilter) || 
-            (s.lrn || '').includes(searchFilter)
-          );
-        }
-
-        if (!filtered.length) {
-          tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;padding:40px;">No students match your filters.</td></tr>';
-          return;
-        }
-
-        tbody.innerHTML = filtered.map(s => {
-          const p = s.progress?.progress || {};
-          const t1 = p.term1?.completed?.length || 0;
-          const t2 = p.term2?.completed?.length || 0;
-          const t3 = p.term3?.completed?.length || 0;
-          
-          const fullName = APP.escapeHtml(`${s.lastName}, ${s.firstName}`);
-          const initials = APP.escapeHtml(`${(s.firstName||' ')[0]}${(s.lastName||' ')[0]}`);
-
-          return `<tr>
-            <td><div style="display:flex; align-items:center; gap:10px;"><div style="width:32px; height:32px; border-radius:50%; background:#0d47a1; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:0.8rem;">${initials}</div><div><div style="font-weight:600;">${fullName}</div></div></div></td>
-            <td style="font-family:monospace;">${APP.escapeHtml(s.lrn)}</td><td>${APP.escapeHtml(s.section)}</td><td>${APP.escapeHtml(s.sex || '—')}</td>
-            <td>${t1}</td><td>${t2}</td><td>${t3}</td>
-            <td><a href="classrecord.html" class="btn btn-sm btn-outline" style="font-size:0.75rem; padding:4px 8px;">View</a></td>
-          </tr>`;
-        }).join('');
+      async function loadTodo() {
+        // PT submissions without a grade
+        try {
+          const [subs, grades] = await Promise.all([PTGrade.listSubmissions({ includeLegacy: false }), PTGrade.pullGrades({})]);
+          if (subs && subs.ok) {
+            const g = (grades && grades.ok && grades.records) || [];
+            const graded = new Set(g.map((x) => x.lrn + '|' + x.term + '|' + x.ptId));
+            const seen = new Set(), waiting = [];
+            (subs.records || []).forEach((x) => { const k = x.lrn + '|' + x.term + '|' + x.ptId; if (!graded.has(k) && !seen.has(k)) { seen.add(k); waiting.push(x); } });
+            toCheck.pt = waiting.length;
+            $('todo-pt').textContent = waiting.length ? waiting.length + ' waiting for a grade' : 'All graded';
+            $('b-pt').innerHTML = badge(waiting.length, 'gs-amber');
+          } else $('todo-pt').textContent = 'Could not check';
+        } catch (e) { $('todo-pt').textContent = 'Could not check'; }
+        try {
+          const r = await Sync.getUnlockRequests({});
+          const n = r && r.ok ? (r.records || []).filter((x) => x.status === 'pending').length : 0;
+          toCheck.rt = n;
+          $('todo-rt').textContent = r && r.ok ? (n ? n + ' waiting for a code' : 'No pending requests') : 'Could not check';
+          $('b-rt').innerHTML = badge(n, 'gs-blue');
+        } catch (e) { $('todo-rt').textContent = 'Could not check'; }
+        try {
+          const r = await PTGrade.getReuploadRequests({});
+          const n = r && r.ok ? (r.records || []).filter((x) => x.status === 'pending').length : 0;
+          toCheck.ru = n;
+          $('todo-ru').textContent = r && r.ok ? (n ? n + ' waiting' : 'No pending requests') : 'Could not check';
+          $('b-ru').innerHTML = badge(n, 'gs-gray');
+        } catch (e) { $('todo-ru').textContent = 'Could not check'; }
+        setCheck();
       }
 
-      document.getElementById('btn-refresh-roster').addEventListener('click', loadStudents);
-      document.getElementById('roster-section').addEventListener('change', renderRoster);
-      document.getElementById('roster-search').addEventListener('input', renderRoster);
-      document.getElementById('btn-logout').addEventListener('click', () => TeacherAuth.logout());
-      loadStudents();
+      async function loadTerms() {
+        try {
+          const secs = (CONFIG.SECTIONS && CONFIG.SECTIONS.length) ? CONFIG.SECTIONS : ['ACADEMIC A', 'ACADEMIC B'];
+          const all = await Promise.all(secs.map((s) => TermAccess.get(s)));
+          const open = new Set();
+          all.forEach((a) => ['term1', 'term2', 'term3'].forEach((t) => { if (a && a[t] === 'open') open.add(t); }));
+          const names = [...open].sort().map((t) => t.replace('term', 'Term '));
+          $('term-title').textContent = names.length ? names.join(' and ') + (names.length > 1 ? ' are open' : ' is open') : 'All terms are locked';
+          $('term-sub').textContent = 'Tap to open or lock a term per section';
+        } catch (e) { /* keep default text */ }
+      }
+
+      function loadAll() { loadStudents(); loadTodo(); loadTerms(); }
+      $('btn-refresh').addEventListener('click', loadAll);
+      loadAll();
     })();
   </script>
 </body>

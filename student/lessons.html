@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d47a1" />
+  <title>Lessons — General Science</title>
+  <link rel="stylesheet" href="../assets/css/main.css?v=1.5.0" />
+  <link rel="stylesheet" href="../assets/css/student.css?v=1.5.0" />
+  <style>
+    .wk-days { margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+    .wk-day { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 10px; background: #f4f6fa; color: #0f1b2d; font-size: 14px; text-decoration: none; }
+    .wk-day.now { background: #e3ecfb; font-weight: 600; }
+    .wk-day.off { color: #8a93a3; }
+    .wk + .wk { margin-top: 10px; }
+    .wk-head { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+    .wk-num { font-size: 12px; color: #5b6576; font-weight: 600; letter-spacing: .03em; }
+  </style>
+</head>
+<body data-gs-hub="student-lessons">
+  <header class="gs-head">
+    <div>
+      <div class="gs-kicker">General Science</div>
+      <h1>Lessons</h1>
+    </div>
+    <a href="profile.html" class="gs-avatar" id="avatar" aria-label="Open my profile">?</a>
+  </header>
+
+  <main class="gs-main">
+    <div class="gs-seg" role="tablist" aria-label="Term" id="term-seg">
+      <button type="button" role="tab" data-term="term1">Term 1</button>
+      <button type="button" role="tab" data-term="term2">Term 2</button>
+      <button type="button" role="tab" data-term="term3">Term 3</button>
+    </div>
+    <p class="gs-note" id="term-sub" style="margin:12px 2px;">Loading…</p>
+    <div id="term-banner"></div>
+    <div id="weeks"></div>
+  </main>
+
+  <script src="../config.js?v=1.5.0"></script>
+  <script src="../assets/js/app.js?v=1.5.0"></script>
+  <script src="../assets/js/store.js?v=1.5.0"></script>
+  <script src="../assets/js/security.js?v=1.5.0"></script>
+  <script src="../assets/js/sync.js?v=1.5.0"></script>
+  <script src="../assets/js/term-access.js?v=1.5.0"></script>
+  <script src="../assets/js/curriculum.js?v=1.5.0"></script>
+  <script>
+    (function () {
+      'use strict';
+      const user = Store.getCurrentUser();
+      if (!user) { window.location.replace('login.html'); return; }
+      document.getElementById('avatar').textContent = (user.firstName.charAt(0) + user.lastName.charAt(0)).toUpperCase();
+
+      const esc = (v) => String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const ic = (n, s) => '<i data-gs-icon="' + n + '"' + (s ? ' data-size="' + s + '"' : '') + '></i>';
+      const progress = Store.getProgress(user.lrn);
+      let access = null;
+      let current = new URLSearchParams(location.search).get('term');
+
+      function pick(termId) {
+        current = termId;
+        try { history.replaceState(null, '', '?term=' + termId); } catch (e) { /* file:// */ }
+        document.querySelectorAll('#term-seg button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.term === termId)));
+        render();
+      }
+
+      function render() {
+        const T = Curriculum.term(current);
+        const done = Curriculum.completed(progress, current).length;
+        const open = access && access[current] === 'open';
+        document.getElementById('term-sub').textContent = T.desc + ' · ' + done + ' of 40 days done';
+
+        const banner = document.getElementById('term-banner');
+        banner.innerHTML = open ? '' :
+          '<section class="gs-card" style="display:flex;gap:12px;align-items:flex-start;margin-bottom:12px;">' +
+          '<span class="gs-ic gs-gray">' + ic('lock') + '</span><div style="flex:1;"><div class="gs-row-t">' + T.title + ' is locked by your teacher</div>' +
+          '<div class="gs-row-s">' + (done ? 'You can look back at what you finished, but you cannot continue yet.' : 'It opens when your teacher starts this term.') + '</div>' +
+          (done ? '<a class="gs-btn soft small" style="margin-top:10px;" href="' + current + '/index.html?readonly=1">View my past progress</a>' : '') + '</div></section>';
+
+        let html = '';
+        for (let w = 1; w <= 10; w++) {
+          const d = Curriculum.daysDone(progress, current, w);
+          const unlocked = open && Curriculum.weekUnlocked(progress, current, w);
+          const isNow = unlocked && d < 4;
+          let mark, badge = '';
+          if (d === 4) { mark = '<span class="gs-ic gs-green">' + ic('check') + '</span>'; badge = '<span class="gs-badge gs-green">Done</span>'; }
+          else if (isNow) { mark = '<span class="gs-ic gs-solid">' + w + '</span>'; badge = '<span class="gs-badge gs-blue">' + (d ? d + ' of 4' : 'Start') + '</span>'; }
+          else mark = '<span class="gs-ic gs-gray">' + ic('lock') + '</span>';
+          const head = '<span class="gs-row-b"><span class="wk-num" style="display:block;">WEEK ' + w + '</span>' +
+            '<span class="gs-row-t" style="display:block;' + (unlocked || d === 4 ? '' : 'color:#8a93a3;') + '">' + esc(T.weekTitles[w]) + '</span>' +
+            (isNow ? '<span class="gs-row-s" style="display:block;">' + esc(T.weekTopics[w] || '') + '</span>' : '') + '</span>' + badge;
+          let days = '';
+          if (isNow) {
+            days = '<div class="wk-days">' + [1, 2, 3, 4].map((n) => {
+              const c = Curriculum.completed(progress, current).includes(current + '-w' + w + '-d' + n);
+              const prev = n === 1 || Curriculum.completed(progress, current).includes(current + '-w' + w + '-d' + (n - 1));
+              const isNext = !c && prev;
+              const icon = c ? '<span style="color:#1b6e36;display:flex;">' + ic('check', 18) + '</span>' : isNext ? '<span style="color:#0d47a1;display:flex;">' + ic('play', 16) + '</span>' : '<span style="color:#8a93a3;display:flex;">' + ic('lock', 16) + '</span>';
+              const label = 'Day ' + n + (c ? ' · done' : isNext ? ' · next' : '');
+              return (c || isNext)
+                ? '<a class="wk-day' + (isNext ? ' now' : '') + '" href="' + current + '/week' + w + '/day.html?d=' + n + '">' + icon + '<span>' + label + '</span></a>'
+                : '<div class="wk-day off">' + icon + '<span>' + label + '</span></div>';
+            }).join('') + '</div>';
+          }
+          const link = unlocked || (open && d === 4);
+          html += '<section class="gs-card wk" style="padding:14px 16px;">' +
+            (link ? '<a class="wk-head" href="' + current + '/week' + w + '/index.html">' + mark + head + '</a>' : '<div class="wk-head">' + mark + head + '</div>') +
+            days + '</section>';
+        }
+        document.getElementById('weeks').innerHTML = html;
+      }
+
+      document.querySelectorAll('#term-seg button').forEach((b) => b.addEventListener('click', () => pick(b.dataset.term)));
+
+      (async function init() {
+        try { access = await TermAccess.get(user.section); } catch (e) { access = {}; }
+        if (!Curriculum.term(current)) {
+          const open = ['term1', 'term2', 'term3'].filter((t) => access[t] === 'open');
+          current = open.length ? open[open.length - 1] : 'term1';
+        }
+        pick(current);
+      })();
+    })();
+  </script>
+</body>
+</html>
